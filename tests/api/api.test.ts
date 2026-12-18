@@ -91,3 +91,15 @@ describe('sepet ve sipariş uçları', () => {
     expect(ok.body.data.ticket).toMatch(/^TLP\d+$/)
   })
 })
+
+describe('şans çarkı uçları', () => {
+  it('GET /wheel misafire dilimleri verir, canSpin null', async () => {
+    const r = await get('/wheel')
+    expect(r.status).toBe(200)
+    expect(r.body.data.slices.length).toBeGreaterThan(0)
+    expect(r.body.data.canSpin).toBeNull()
+  })
+  it('POST /wheel/spin giriş olmadan 401', async () => {
+    expect((await post('/wheel/spin', {})).status).toBe(401)
+  })
+})
