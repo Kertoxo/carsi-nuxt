@@ -10,6 +10,7 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
 <template>
   <header class="hd">
     <div class="hd__top container">
+      <NuxtLink to="/cark" class="hd__wheel">Şans Çarkı</NuxtLink>
       <NuxtLink to="/kampanyalar">Kampanyalar</NuxtLink>
       <NuxtLink to="/yardim">Yardım &amp; Destek</NuxtLink>
       <NuxtLink to="/hakkimizda">Hakkımızda</NuxtLink>
@@ -55,6 +56,7 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
 .hd__burger { display: none; }
 .hd__logo { flex: none; }
 .hd__search { flex: 1; max-width: 620px; margin: 0 auto; }
+.hd__wheel { color: var(--c-primary); font-weight: 600; }
 .hd__theme { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
 .hd__theme:hover { color: var(--c-primary); }
 .hd__actions { display: flex; align-items: center; gap: 22px; flex: none; }

@@ -78,6 +78,7 @@ export default defineNuxtConfig({
 
     // --- CSR: kullanıcıya özel, giriş gerektirir, SEO gerekmez ---
     '/sepet': CSR,
+    '/cark': CSR,
     '/odeme/**': CSR,
     '/siparis-onay/**': CSR,
     '/hesabim/**': CSR,
