@@ -1,9 +1,6 @@
 <script setup lang="ts">
 // Satır içi SVG ikon seti (Feather ikonlarından uyarlanmıştır — MIT lisansı)
-export type IconName =
-  | 'search' | 'user' | 'heart' | 'heart-fill' | 'cart' | 'close' | 'chevron-left' | 'chevron-right' | 'chevron-down'
-  | 'star' | 'truck' | 'check' | 'minus' | 'plus' | 'trash' | 'menu' | 'filter' | 'package' | 'map-pin' | 'logout'
-  | 'eye' | 'info' | 'alert' | 'gift' | 'home' | 'phone' | 'mail' | 'lock' | 'clock' | 'zap' | 'tag' | 'edit' | 'message' | 'shield' | 'grid'
+import type { IconName } from '~/types/ui'
 
 const props = withDefaults(defineProps<{ name: IconName; size?: number; strokeWidth?: number; label?: string }>(), {
   size: 20,

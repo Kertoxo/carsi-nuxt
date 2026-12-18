@@ -40,3 +40,9 @@ export interface FilterState {
   freeShipping: boolean
   inStock: boolean
 }
+
+/** AtomsIcon'un desteklediği ikon adları */
+export type IconName =
+  | 'search' | 'user' | 'heart' | 'heart-fill' | 'cart' | 'close' | 'chevron-left' | 'chevron-right' | 'chevron-down'
+  | 'star' | 'truck' | 'check' | 'minus' | 'plus' | 'trash' | 'menu' | 'filter' | 'package' | 'map-pin' | 'logout'
+  | 'eye' | 'info' | 'alert' | 'gift' | 'home' | 'phone' | 'mail' | 'lock' | 'clock' | 'zap' | 'tag' | 'edit' | 'message' | 'shield' | 'grid'
