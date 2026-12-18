@@ -6,26 +6,25 @@ const fill = (i: number): number => Math.max(0, Math.min(1, props.value - (i - 1
 </script>
 
 <template>
-  <span class="rating" :role="interactive ? 'radiogroup' : 'img'" :aria-label="interactive ? 'Puan seçin' : `5 üzerinden ${value.toLocaleString('tr-TR')} puan`">
-    <component
-      :is="interactive ? 'button' : 'span'"
-      v-for="i in 5" :key="i" class="rating__star" :type="interactive ? 'button' : undefined"
-      :aria-label="interactive ? `${i} yıldız` : undefined" :role="interactive ? 'radio' : undefined" :aria-checked="interactive ? value === i : undefined"
-      :style="{ width: `${size}px`, height: `${size}px` }" @click="interactive && emit('select', i)"
+  <!-- Salt okunur: tek satır metin yıldız + yüzde dolgu (kart başına 10 SVG yerine 1 öğe) -->
+  <span
+    v-if="!interactive" class="rating rating--ro" role="img" :aria-label="`5 üzerinden ${value.toLocaleString('tr-TR')} puan`"
+    :style="{ '--p': `${Math.max(0, Math.min(5, value)) * 20}%`, fontSize: `${size + 2}px` }"
+  >★★★★★</span>
+  <span v-else class="rating" role="radiogroup" aria-label="Puan seçin">
+    <button
+      v-for="i in 5" :key="i" type="button" class="rating__star" :aria-label="`${i} yıldız`" role="radio" :aria-checked="value === i"
+      :style="{ width: `${size}px`, height: `${size}px` }" @click="emit('select', i)"
     >
-      <svg viewBox="0 0 24 24" :width="size" :height="size" aria-hidden="true">
-        <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#e0e0e0" />
-      </svg>
-      <span class="rating__fill" :style="{ width: `${fill(i)}%` }">
-        <svg viewBox="0 0 24 24" :width="size" :height="size" aria-hidden="true">
-          <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="var(--c-star)" />
-        </svg>
-      </span>
-    </component>
+      <svg viewBox="0 0 24 24" :width="size" :height="size" aria-hidden="true" :class="{ on: fill(i) >= 100 }"><use href="#i-star" /></svg>
+    </button>
   </span>
 </template>
 
 <style scoped>
+.rating--ro { display: inline-block; line-height: 1; letter-spacing: 1px; font-family: Arial, sans-serif; background: linear-gradient(90deg, var(--c-star) var(--p), var(--c-border) var(--p)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rating__star svg { fill: var(--c-border); }
+.rating__star svg.on { fill: var(--c-star); }
 .rating { display: inline-flex; gap: 1px; vertical-align: middle; }
 .rating__star { position: relative; display: inline-block; padding: 0; border: 0; background: none; }
 button.rating__star { cursor: pointer; }

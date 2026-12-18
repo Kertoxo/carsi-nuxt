@@ -14,6 +14,7 @@ useSeoMeta({ title: () => (is404.value ? 'Sayfa Bulunamadı' : 'Hata'), robots: 
 </script>
 
 <template>
+  <AtomsIconSprite />
   <NuxtLayout name="default">
     <div class="container err">
       <p class="err__code" aria-hidden="true">{{ error.statusCode }}</p>
@@ -34,7 +35,7 @@ useSeoMeta({ title: () => (is404.value ? 'Sayfa Bulunamadı' : 'Hata'), robots: 
 
 <style scoped>
 .err { min-height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 48px 16px; }
-.err__code { margin: 0; font-size: 96px; font-weight: 700; line-height: 1; color: var(--c-primary); }
+.err__code { margin: 0; font-size: 96px; font-weight: 700; line-height: 1; color: var(--c-primary-text); }
 .err h1 { margin: 0; font-size: 24px; }
 .err__txt { margin: 0; color: var(--c-text-2); max-width: 460px; }
 .err__search { display: flex; gap: 8px; width: 100%; max-width: 420px; margin-top: 8px; }

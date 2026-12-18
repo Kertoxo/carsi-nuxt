@@ -10,6 +10,7 @@ onMounted(detectSystem)
 </script>
 
 <template>
+  <AtomsIconSprite />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
