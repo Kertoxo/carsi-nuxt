@@ -1,0 +1,48 @@
+rules_version = '2';
+// Çarşı Firestore güvenlik kuralları
+// - Kullanıcı yalnızca kendi profilini, adreslerini, sepetini ve favorilerini okuyup yazabilir.
+// - Siparişler ve değerlendirmeler yalnızca sunucu (Express + firebase-admin) tarafından yazılır:
+//   fiyat, stok ve "satın aldı mı" kontrolü istemciye bırakılmaz.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.firstName is string && request.resource.data.firstName.size() <= 40
+        && request.resource.data.lastName is string && request.resource.data.lastName.size() <= 40;
+      allow delete: if false;
+
+      match /addresses/{addressId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.line is string && request.resource.data.line.size() <= 250
+          && request.resource.data.title is string && request.resource.data.title.size() <= 30;
+      }
+    }
+
+    match /carts/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && request.resource.data.items is list && request.resource.data.items.size() <= 50;
+    }
+
+    match /favorites/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && request.resource.data.productIds is list && request.resource.data.productIds.size() <= 500;
+    }
+
+    match /orders/{orderId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create, update: if false;
+    }
+  }
+}
