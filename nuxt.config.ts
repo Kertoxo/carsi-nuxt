@@ -32,6 +32,8 @@ export default defineNuxtConfig({
     public: {
       // Express katalog API'si (server-api/). Tarayıcı ve SSR aynı adresi kullanır.
       apiBase: 'http://localhost:3001/api',
+      // Kanonik bağlantılar ve paylaşım için sitenin tam adresi (NUXT_PUBLIC_SITE_URL)
+      siteUrl: 'http://localhost:3000',
       firebase: {
         apiKey: '',
         authDomain: '',
@@ -54,6 +56,23 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#f27a1a' }
       ],
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+    }
+  },
+
+  vite: {
+    // Tüm bileşen stilleri tek CSS dosyasında (ilk açılışta 25 küçük, render'ı engelleyen istek yerine 1)
+    build: { cssCodeSplit: false }
+  },
+
+  hooks: {
+    // Statik dosyaların gzip/brotli kopyaları üretilir (üretimde metin sıkıştırma).
+    // Nuxt 3'te `nitro` alanının tipleri çözülemediği için ayar bu kancayla veriliyor.
+    'nitro:config': (config) => { Object.assign(config, { compressPublicAssets: true }) },
+    // Firebase SDK parçaları (~700 KB) ilk açılışta önden indirilmesin: yalnızca giriş/sepet senkronu gerektiğinde yüklenir
+    'build:manifest': (manifest) => {
+      for (const [id, chunk] of Object.entries(manifest)) {
+        if (/firebase|@firebase/.test(id)) { chunk.prefetch = false; chunk.preload = false }
+      }
     }
   },
 

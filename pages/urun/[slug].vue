@@ -78,7 +78,7 @@ useSeoMeta({
 })
 // Ürün yapılandırılmış verisi (Google zengin sonuç)
 useHead({
-  link: [{ rel: 'canonical', href: canonical.value }],
+  link: [{ rel: 'canonical', href: `${useRuntimeConfig().public.siteUrl}${canonical.value}` }],
   script: p ? [{ type: 'application/ld+json', innerHTML: JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: p.brandName }, image: p.images,
     description: p.description, aggregateRating: { '@type': 'AggregateRating', ratingValue: p.rating, reviewCount: p.reviewCount },
