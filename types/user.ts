@@ -103,4 +103,5 @@ export interface Review {
   createdAt: string
 }
 
-export type ReviewInput = Pick<Review, 'productId' | 'productName' | 'rating' | 'text'>
+/** İstemcinin gönderdiği değerlendirme; ürün adı ve yazar sunucuda eklenir */
+export type ReviewInput = Pick<Review, 'productId' | 'rating' | 'text'>

@@ -6,6 +6,7 @@ import { firebaseConfigured } from './firebase'
 import { errorHandler, notFound } from './lib/errors'
 import { catalog } from './routes/catalog'
 import { orders } from './routes/orders'
+import { reviews } from './routes/reviews'
 
 export function createApp(): express.Express {
   const app = express()
@@ -22,6 +23,7 @@ export function createApp(): express.Express {
   })
   app.use('/api', catalog)
   app.use('/api', orders)
+  app.use('/api', reviews)
   app.use((_req, _res, next) => next(notFound('Uç')))
   app.use(errorHandler)
   return app

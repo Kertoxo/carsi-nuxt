@@ -1,6 +1,6 @@
 // Hesap verileri: adresler (users/{uid}/addresses), siparişler (orders, yalnızca okunur), yorumlar (reviews).
 import {
-  addDoc, collection, deleteDoc, doc, getDocs, orderBy, query, setDoc, updateDoc, where, writeBatch
+  addDoc, collection, deleteDoc, doc, getDocs, orderBy, query, setDoc, where, writeBatch
 } from 'firebase/firestore'
 import type { Address, AddressInput, Order, Review, ReviewInput } from '~/types/user'
 
@@ -66,14 +66,23 @@ export const useAccountStore = defineStore('account', () => {
     reviews.value = snap.docs.map((d) => ({ ...(d.data() as Omit<Review, 'id'>), id: d.id }))
   }
 
-  async function addReview(input: ReviewInput): Promise<void> {
-    const { db, uid, name } = fb()
+  /** Değerlendirme Express üzerinden yazılır: sunucu satın alma kontrolü yapar */
+  async function addReview(input: ReviewInput): Promise<Review> {
+    const { name } = fb()
     const parts = name.split(' ')
     // Ad soyadın yalnızca baş harfi gösterilir: "Ayşe Y."
-    const authorName = parts.length > 1 ? `${parts[0]} ${parts[parts.length - 1]![0]}.` : name.split('@')[0] ?? 'Müşteri'
-    // Belge kimliği uid_ürün: kişi başına ürün başına tek yorum (kurallarda da kontrol edilir)
-    await setDoc(doc(db, 'reviews', `${uid}_${input.productId}`), { ...input, uid, authorName, createdAt: new Date().toISOString() })
-    await loadReviews()
+    const authorName = parts.length > 1 ? `${parts[0]} ${parts[parts.length - 1]!.charAt(0)}.` : (name.split('@')[0] ?? 'Müşteri')
+    const token = await useAuthStore().idToken()
+    const r = await useApi().request<Review>('/reviews', { method: 'POST', body: { ...input, authorName }, token })
+    reviews.value = [r, ...reviews.value.filter((x) => x.id !== r.id)]
+    return r
+  }
+
+  async function canReview(productId: number): Promise<boolean> {
+    const token = await useAuthStore().idToken()
+    if (!token) return false
+    const r = await useApi().request<{ canReview: boolean }>('/reviews/eligibility', { query: { productId }, token }).catch(() => ({ canReview: false }))
+    return r.canReview
   }
 
   async function removeReview(id: string): Promise<void> {
@@ -82,17 +91,11 @@ export const useAccountStore = defineStore('account', () => {
     reviews.value = reviews.value.filter((r) => r.id !== id)
   }
 
-  async function updateReview(id: string, patch: Pick<Review, 'rating' | 'text'>): Promise<void> {
-    const { db } = fb()
-    await updateDoc(doc(db, 'reviews', id), patch)
-    await loadReviews()
-  }
-
   function reset(): void {
     addresses.value = []
     orders.value = []
     reviews.value = []
   }
 
-  return { addresses, orders, reviews, loading, loadAddresses, saveAddress, removeAddress, loadOrders, replaceOrder, loadReviews, addReview, removeReview, updateReview, reset }
+  return { addresses, orders, reviews, loading, loadAddresses, saveAddress, removeAddress, loadOrders, replaceOrder, loadReviews, addReview, canReview, removeReview, reset }
 })
