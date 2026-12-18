@@ -28,7 +28,7 @@ const LINKS = [
 .lst__nav { display: flex; flex-direction: column; border: 1px solid var(--c-border); border-radius: var(--radius-lg); overflow: hidden; }
 .lst__nav h2 { margin: 0; padding: 14px 16px; font-size: 15px; background: var(--c-bg-2); }
 .lst__nav a { padding: 12px 16px; border-top: 1px solid var(--c-border); color: var(--c-text); font-size: 14px; }
-.lst__nav a.on { color: var(--c-primary); font-weight: 600; background: var(--c-primary-soft); }
+.lst__nav a.on { color: var(--c-primary-text); font-weight: 600; background: var(--c-primary-soft); }
 .lst__body { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 24px 28px; min-width: 0; line-height: 1.65; }
 @media (max-width: 860px) { .lst { grid-template-columns: 1fr; } .lst__nav { flex-direction: row; overflow-x: auto; } .lst__nav h2 { display: none; } .lst__nav a { border-top: 0; white-space: nowrap; } }
 </style>

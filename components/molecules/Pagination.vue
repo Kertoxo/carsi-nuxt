@@ -27,7 +27,7 @@ const pages = computed<(number | '…')[]>(() => {
 <style scoped>
 .pg { display: flex; justify-content: center; align-items: center; gap: 6px; padding: 24px 0; }
 .pg__btn { min-width: 36px; height: 36px; padding: 0 8px; border: 1px solid var(--c-border); background: var(--c-surface); border-radius: var(--radius); cursor: pointer; font: inherit; display: grid; place-items: center; }
-.pg__btn:hover:not(:disabled) { border-color: var(--c-primary); color: var(--c-primary); }
+.pg__btn:hover:not(:disabled) { border-color: var(--c-primary); color: var(--c-primary-text); }
 .pg__btn--on { background: var(--c-primary); border-color: var(--c-primary); color: #fff; font-weight: 600; }
 .pg__btn--on:hover:not(:disabled) { color: #fff; }
 .pg__btn:disabled { opacity: .4; cursor: not-allowed; }

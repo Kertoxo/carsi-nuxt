@@ -43,7 +43,7 @@ const expanded = ref<string | null>(null)
 <style scoped>
 .mm__user { display: flex; flex-direction: column; gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--c-border); margin-bottom: 8px; }
 .mm__user p { margin: 0; }
-.mm__user a { color: var(--c-primary); font-weight: 600; }
+.mm__user a { color: var(--c-primary-text); font-weight: 600; }
 .mm__list { list-style: none; margin: 0; padding: 0; }
 .mm__row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--c-border); }
 .mm__row a { padding: 12px 0; font-weight: 600; flex: 1; }

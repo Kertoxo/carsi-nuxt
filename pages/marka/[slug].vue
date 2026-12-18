@@ -51,6 +51,6 @@ const onAdd = (p: ProductSummary): Promise<void> => addFromCard(p)
 .brand__info h1 { margin: 0; font-size: 24px; }
 .brand__meta { display: flex; align-items: center; gap: 14px; margin: 0; font-size: 13px; color: var(--c-text-2); flex-wrap: wrap; }
 .brand__desc, .brand__cats { margin: 0; font-size: 13px; color: var(--c-text-2); }
-.brand__cats a { color: var(--c-primary); margin-left: 6px; }
+.brand__cats a { color: var(--c-primary-text); margin-left: 6px; }
 @media (max-width: 640px) { .brand__head { flex-direction: column; align-items: flex-start; } }
 </style>

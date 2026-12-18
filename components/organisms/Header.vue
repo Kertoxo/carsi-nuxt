@@ -26,7 +26,7 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
       </div>
       <nav class="hd__actions" aria-label="Hesap">
         <div v-if="ready && user" class="hd__user">
-          <NuxtLink to="/hesabim" class="hd__act"><AtomsIcon name="user" /><span class="hd__lbl">Hesabım</span></NuxtLink>
+          <NuxtLink to="/hesabim" class="hd__act" aria-label="Hesabım"><AtomsIcon name="user" /><span class="hd__lbl">Hesabım</span></NuxtLink>
           <div class="hd__menu">
             <p class="hd__hello">{{ user.displayName || user.email }}</p>
             <NuxtLink to="/hesabim/siparislerim">Siparişlerim</NuxtLink>
@@ -36,11 +36,11 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
             <button type="button" @click="emit('logout')"><AtomsIcon name="logout" :size="16" />Çıkış Yap</button>
           </div>
         </div>
-        <button v-else type="button" class="hd__act" @click="emit('login')"><AtomsIcon name="user" /><span class="hd__lbl">Giriş Yap</span></button>
-        <NuxtLink to="/hesabim/favorilerim" class="hd__act hd__fav">
+        <button v-else type="button" class="hd__act" aria-label="Giriş Yap" @click="emit('login')"><AtomsIcon name="user" /><span class="hd__lbl">Giriş Yap</span></button>
+        <NuxtLink to="/hesabim/favorilerim" class="hd__act hd__fav" :aria-label="favCount ? `Favorilerim, ${favCount} ürün` : 'Favorilerim'">
           <span class="hd__ico"><AtomsIcon name="heart" /><span v-if="ready && favCount" class="hd__count">{{ favCount }}</span></span><span class="hd__lbl">Favorilerim</span>
         </NuxtLink>
-        <button type="button" class="hd__act" aria-haspopup="dialog" @click="emit('openCart')">
+        <button type="button" class="hd__act" aria-haspopup="dialog" :aria-label="cartCount ? `Sepetim, ${cartCount} ürün` : 'Sepetim'" @click="emit('openCart')">
           <span class="hd__ico"><AtomsIcon name="cart" /><span v-if="ready && cartCount" class="hd__count">{{ cartCount }}</span></span><span class="hd__lbl">Sepetim</span>
         </button>
       </nav>
@@ -51,25 +51,25 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
 <style scoped>
 .hd { background: var(--c-surface); }
 .hd__top { display: flex; justify-content: flex-end; gap: 20px; padding-top: 6px; padding-bottom: 2px; font-size: 11px; color: var(--c-text-2); }
-.hd__top a:hover { color: var(--c-primary); }
+.hd__top a:hover { color: var(--c-primary-text); }
 .hd__main { display: flex; align-items: center; gap: 24px; padding-top: 10px; padding-bottom: 12px; }
 .hd__burger { display: none; }
 .hd__logo { flex: none; }
 .hd__search { flex: 1; max-width: 620px; margin: 0 auto; }
-.hd__wheel { color: var(--c-primary); font-weight: 600; }
+.hd__wheel { color: var(--c-primary-text); font-weight: 600; }
 .hd__theme { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
-.hd__theme:hover { color: var(--c-primary); }
+.hd__theme:hover { color: var(--c-primary-text); }
 .hd__actions { display: flex; align-items: center; gap: 22px; flex: none; }
 .hd__act { display: flex; align-items: center; gap: 6px; border: 0; background: none; font: inherit; font-size: 13px; color: var(--c-text); cursor: pointer; padding: 6px 0; }
-.hd__act:hover { color: var(--c-primary); }
+.hd__act:hover { color: var(--c-primary-text); }
 .hd__ico { position: relative; display: inline-flex; }
 .hd__count { position: absolute; top: -7px; right: -9px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px; background: var(--c-primary); color: #fff; font-size: 11px; font-weight: 700; display: grid; place-items: center; }
 .hd__user { position: relative; }
 .hd__menu { display: none; position: absolute; top: 100%; right: -20px; z-index: 50; min-width: 220px; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px 0; }
 .hd__user:hover .hd__menu, .hd__user:focus-within .hd__menu { display: flex; flex-direction: column; }
 .hd__menu a, .hd__menu button { padding: 9px 16px; font-size: 13px; text-align: left; border: 0; background: none; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px; }
-.hd__menu a:hover, .hd__menu button:hover { background: var(--c-primary-soft); color: var(--c-primary); }
-.hd__hello { margin: 0; padding: 6px 16px 10px; font-weight: 700; font-size: 13px; border-bottom: 1px solid var(--c-border); color: var(--c-primary); overflow: hidden; text-overflow: ellipsis; }
+.hd__menu a:hover, .hd__menu button:hover { background: var(--c-primary-soft); color: var(--c-primary-text); }
+.hd__hello { margin: 0; padding: 6px 16px 10px; font-weight: 700; font-size: 13px; border-bottom: 1px solid var(--c-border); color: var(--c-primary-text); overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 1023px) {
   .hd__top { display: none; }
   .hd__main { flex-wrap: wrap; gap: 10px 12px; }

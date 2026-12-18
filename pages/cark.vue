@@ -116,7 +116,7 @@ useSeoMeta({ title: 'Şans Çarkı', description: 'Her gün çarkı çevir, indi
 .wh__lead { margin: 0 0 28px; color: var(--c-text-2); }
 .wh__cta { margin-top: 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .wh__wait { margin: 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center; color: var(--c-text-2); }
-.wh__link { color: var(--c-primary); font-weight: 600; }
+.wh__link { color: var(--c-primary-text); font-weight: 600; }
 .wh__load { display: grid; place-items: center; padding: 64px; }
 .wh__odds { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 18px; }
 .wh__odds h2 { margin: 0 0 4px; font-size: 16px; }
@@ -127,7 +127,7 @@ useSeoMeta({ title: 'Şans Çarkı', description: 'Her gün çarkı çevir, indi
 .wh__dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; border: 1px solid var(--c-border); }
 .wh__res { display: flex; flex-direction: column; gap: 12px; text-align: center; }
 .wh__res p { margin: 0; }
-.wh__code { align-self: center; display: inline-flex; gap: 8px; align-items: center; font: inherit; font-size: 22px; font-weight: 700; letter-spacing: 2px; color: var(--c-primary); background: var(--c-primary-soft); border: 2px dashed var(--c-primary); border-radius: var(--radius); padding: 10px 18px; cursor: pointer; }
+.wh__code { align-self: center; display: inline-flex; gap: 8px; align-items: center; font: inherit; font-size: 22px; font-weight: 700; letter-spacing: 2px; color: var(--c-primary-text); background: var(--c-primary-soft); border: 2px dashed var(--c-primary); border-radius: var(--radius); padding: 10px 18px; cursor: pointer; }
 .wh__small { font-size: 12px; color: var(--c-text-2); }
 @media (max-width: 900px) { .wh__grid { grid-template-columns: 1fr; } }
 </style>

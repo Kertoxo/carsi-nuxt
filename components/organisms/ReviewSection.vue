@@ -51,7 +51,7 @@ const all = computed(() => [
 .rs__big { font-size: 32px; color: var(--c-text); }
 .rs__form { padding: 14px 0; border-bottom: 1px solid var(--c-border); }
 .rs__note { margin: 0; display: flex; align-items: center; gap: 4px; color: var(--c-text-2); font-size: 14px; }
-.rs__note--ok { color: #0a8f45; }
+.rs__note--ok { color: var(--c-success-text); }
 .rs__write { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
 .rs__write h3 { margin: 0; font-size: 16px; }
 .rs__err { margin: 0; color: var(--c-danger); font-size: 13px; }

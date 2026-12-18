@@ -46,7 +46,7 @@ useSeoMeta({ title: 'Siparişlerim', robots: 'noindex' })
 .ord__search { width: 260px; }
 .ord__tabs { display: flex; gap: 8px; margin-bottom: 16px; overflow-x: auto; }
 .ord__tab { padding: 8px 14px; border: 1px solid var(--c-border); border-radius: 20px; background: var(--c-surface); font: inherit; font-size: 13px; cursor: pointer; white-space: nowrap; }
-.ord__tab--on { border-color: var(--c-primary); color: var(--c-primary); background: var(--c-primary-soft); font-weight: 600; }
+.ord__tab--on { border-color: var(--c-primary); color: var(--c-primary-text); background: var(--c-primary-soft); font-weight: 600; }
 .ord__list { display: flex; flex-direction: column; gap: 10px; }
 .ord__none { color: var(--c-text-2); }
 @media (max-width: 640px) { .ord__search { width: 100%; } }

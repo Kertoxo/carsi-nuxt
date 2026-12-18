@@ -12,7 +12,7 @@ const emit = defineEmits<{ click: [e: MouseEvent] }>()
 
 <style scoped>
 .ib { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 0; background: transparent; color: var(--c-text); cursor: pointer; border-radius: var(--radius); transition: color .15s, background .15s; }
-.ib:hover { color: var(--c-primary); }
+.ib:hover { color: var(--c-primary-text); }
 .ib--round { border-radius: 50%; background: var(--c-surface); box-shadow: 0 1px 4px rgba(0,0,0,.15); }
-.ib--active { color: var(--c-primary); }
+.ib--active { color: var(--c-primary-text); }
 </style>

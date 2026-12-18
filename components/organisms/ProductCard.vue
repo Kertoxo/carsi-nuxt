@@ -46,7 +46,7 @@ const out = computed(() => props.product.stock <= 0)
 .pc__title { margin: 0; font-size: 13px; font-weight: 400; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 35px; }
 .pc__title b { font-weight: 700; }
 .pc__rating { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--c-muted); }
-.pc__fast { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: #0a8f45; font-weight: 600; }
+.pc__fast { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: var(--c-success-text); font-weight: 600; }
 .pc__add { padding: 0 12px 12px; display: none; }
 .pc:hover .pc__add, .pc:focus-within .pc__add { display: block; }
 .pc--out .pc__media :deep(img) { filter: grayscale(.6); }

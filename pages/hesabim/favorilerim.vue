@@ -21,7 +21,8 @@ useSeoMeta({ title: 'Favorilerim', robots: 'noindex' })
     <MoleculesEmptyState v-else-if="!ids.length" icon="heart" title="Favori listen boş" text="Beğendiğin ürünlerdeki kalp simgesine dokunarak favorilerine ekleyebilirsin.">
       <AtomsButton to="/">Ürünleri Keşfet</AtomsButton>
     </MoleculesEmptyState>
-    <OrganismsProductGrid v-else :products="products" :favorites="ids" @favorite="toggle" @add="onAdd" @quick-view="ui.openModal('quickView', { productId: $event })" />
+    <h2 v-if="ids.length" class="sr-only">Favori ürünler</h2>
+    <OrganismsProductGrid v-if="ids.length && !(status === 'pending' && !data)" :products="products" :favorites="ids" @favorite="toggle" @add="onAdd" @quick-view="ui.openModal('quickView', { productId: $event })" />
   </section>
 </template>
 

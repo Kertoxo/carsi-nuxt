@@ -33,7 +33,7 @@ useHead({ script: [{ type: 'application/ld+json', innerHTML: JSON.stringify({ '@
 
 <style scoped>
 .faq h1 { margin: 0 0 14px; font-size: 26px; }
-.faq h2 { font-size: 16px; margin: 20px 0 6px; color: var(--c-primary-dark); }
+.faq h2 { font-size: 16px; margin: 20px 0 6px; color: var(--c-primary-text); }
 .faq__search { display: block; max-width: 420px; }
-.faq__none a { color: var(--c-primary); }
+.faq__none a { color: var(--c-primary-text); }
 </style>

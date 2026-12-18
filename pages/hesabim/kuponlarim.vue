@@ -61,7 +61,7 @@ useSeoMeta({ title: 'İndirim Kuponlarım', robots: 'noindex' })
 .kp__item { display: grid; grid-template-columns: 76px 1fr auto auto; gap: 14px; align-items: center; border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 10px 14px 10px 10px; }
 .kp__item--off { opacity: .6; }
 .kp__val { height: 60px; border-radius: var(--radius); background: var(--c-primary); color: #fff; font-weight: 700; font-size: 18px; display: grid; place-items: center; }
-.kp__val--pub { background: var(--c-primary-soft); color: var(--c-primary); }
+.kp__val--pub { background: var(--c-primary-soft); color: var(--c-primary-text); }
 .kp__body { display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--c-text-2); }
 .kp__body b { color: var(--c-text); font-size: 14px; }
 .kp__h2 { font-size: 16px; margin: 24px 0 12px; }

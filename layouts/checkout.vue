@@ -49,7 +49,7 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
 .lc__head { background: var(--c-surface); border-bottom: 1px solid var(--c-border); }
 .lc__head-in { display: flex; align-items: center; gap: 32px; padding-top: 16px; padding-bottom: 16px; }
 .lc__steps { flex: 1; max-width: 560px; margin: 0 auto; }
-.lc__secure { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #0a8f45; font-weight: 600; }
+.lc__secure { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--c-success-text); font-weight: 600; }
 .lc__main { padding-top: 24px; padding-bottom: 48px; }
 @media (max-width: 760px) { .lc__head-in { flex-wrap: wrap; gap: 12px; } .lc__steps { order: 3; flex-basis: 100%; } .lc__secure { margin-left: auto; } }
 </style>

@@ -48,5 +48,5 @@ const onAdd = (p: ProductSummary): Promise<void> => addFromCard(p)
 .cat__title { font-size: 22px; margin: 0 0 12px; }
 .cat__subs { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 16px; scrollbar-width: none; }
 .cat__sub { flex: none; padding: 7px 14px; border: 1px solid var(--c-border); border-radius: 18px; font-size: 13px; }
-.cat__sub:hover, .cat__sub--on { border-color: var(--c-primary); color: var(--c-primary); background: var(--c-primary-soft); }
+.cat__sub:hover, .cat__sub--on { border-color: var(--c-primary); color: var(--c-primary-text); background: var(--c-primary-soft); }
 </style>

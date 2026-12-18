@@ -28,5 +28,5 @@ useSeoMeta({ title: 'Değerlendirmelerim', robots: 'noindex' })
 
 <style scoped>
 .rv { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-.rv__prod { font-weight: 600; color: var(--c-primary); font-size: 14px; }
+.rv__prod { font-weight: 600; color: var(--c-primary-text); font-size: 14px; }
 </style>

@@ -30,7 +30,7 @@ const tone = computed(() => ({ 'Hazırlanıyor': 'orange', 'Kargoya Verildi': 'b
 .oc__meta { display: flex; gap: 24px; margin: 0; font-size: 13px; flex-wrap: wrap; }
 .oc__meta dt { color: var(--c-text-2); }
 .oc__meta dd { margin: 2px 0 0; font-weight: 600; }
-.oc__total { color: var(--c-primary); }
+.oc__total { color: var(--c-primary-text); }
 .oc__go { color: var(--c-muted); }
 @media (max-width: 640px) { .oc { grid-template-columns: 1fr auto; } .oc__thumbs { grid-column: 1 / -1; } .oc__go { display: none; } }
 </style>

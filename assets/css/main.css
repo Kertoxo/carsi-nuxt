@@ -3,9 +3,12 @@
   --c-primary: #f27a1a;
   --c-primary-dark: #d96b12;
   --c-primary-soft: #fef4ec;
+  /* Metin için koyu turuncu: beyaz/açık zeminde WCAG AA (≥4.5:1). Marka turuncusu dolgu ve kenarlarda kalır. */
+  --c-primary-text: #b04f05;
+  --c-success-text: #087a3b;
   --c-text: #333;
   --c-text-2: #666;
-  --c-muted: #999;
+  --c-muted: #737373;
   --c-border: #e6e6e6;
   --c-bg: #fff;
   --c-bg-2: #f5f5f5;
@@ -28,9 +31,11 @@
   --c-primary: #ff8a2b;
   --c-primary-dark: #ffa257;
   --c-primary-soft: #3a2714;
+  --c-primary-text: #ff9b4d;
+  --c-success-text: #4ade80;
   --c-text: #e8e8e8;
   --c-text-2: #b3b3b3;
-  --c-muted: #8a8a8a;
+  --c-muted: #9a9a9a;
   --c-border: #34363b;
   --c-bg: #141518;
   --c-bg-2: #1c1d21;

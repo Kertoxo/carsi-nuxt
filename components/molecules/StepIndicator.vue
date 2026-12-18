@@ -22,8 +22,8 @@ defineProps<{ steps: { label: string; to: string }[]; current: number; reached: 
 .st__link { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; color: var(--c-muted); font-size: 14px; }
 .st__num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--c-border); background: var(--c-surface); font-size: 13px; }
 .st__item--on .st__link { color: var(--c-text); }
-.st__item--on .st__num { border-color: var(--c-primary); color: var(--c-primary); }
-.st__item--done .st__link { color: var(--c-primary); }
+.st__item--on .st__num { border-color: var(--c-primary); color: var(--c-primary-text); }
+.st__item--done .st__link { color: var(--c-primary-text); }
 .st__item--done .st__num { background: var(--c-primary); border-color: var(--c-primary); color: #fff; }
 @media (max-width: 640px) { .st__item::after { display: none; } .st__link { flex-direction: column; gap: 4px; font-size: 12px; } }
 </style>

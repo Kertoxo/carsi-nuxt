@@ -36,7 +36,7 @@ const TABS = computed(() => [
 .pt { border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); }
 .pt__head { display: flex; border-bottom: 1px solid var(--c-border); overflow-x: auto; }
 .pt__tab { padding: 14px 20px; border: 0; background: none; font: inherit; font-weight: 600; color: var(--c-text-2); cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
-.pt__tab--on { color: var(--c-primary); border-bottom-color: var(--c-primary); }
+.pt__tab--on { color: var(--c-primary-text); border-bottom-color: var(--c-primary); }
 .pt__body { padding: 20px; }
 .pt__info p { margin: 0 0 12px; line-height: 1.6; }
 .pt__info ul { margin: 0; padding-left: 18px; color: var(--c-text-2); line-height: 1.8; }

@@ -16,7 +16,7 @@ const emit = defineEmits<{ toggle: [] }>()
 .acc { border: 1px solid var(--c-border); border-radius: var(--radius); background: var(--c-surface); }
 .acc + .acc { margin-top: 8px; }
 .acc__head { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border: 0; background: none; font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
-.acc__chev { transition: transform .2s; color: var(--c-primary); }
+.acc__chev { transition: transform .2s; color: var(--c-primary-text); }
 .acc__chev--up { transform: rotate(180deg); }
 .acc__body { padding: 0 16px 14px; color: var(--c-text-2); line-height: 1.6; }
 </style>

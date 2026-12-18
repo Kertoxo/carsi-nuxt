@@ -27,9 +27,9 @@ watch(() => props.applied, (v) => { if (v) code.value = '' })
 </template>
 
 <style scoped>
-.ci__toggle { display: flex; align-items: center; gap: 6px; border: 0; background: none; color: var(--c-primary); font: inherit; font-weight: 600; cursor: pointer; padding: 4px 0; }
+.ci__toggle { display: flex; align-items: center; gap: 6px; border: 0; background: none; color: var(--c-primary-text); font: inherit; font-weight: 600; cursor: pointer; padding: 4px 0; }
 .ci__form { display: flex; gap: 8px; margin-top: 8px; }
 .ci__form :deep(.input) { height: 40px; }
 .ci__err { color: var(--c-danger); font-size: 12px; margin: 6px 0 0; }
-.ci__applied { display: flex; align-items: center; gap: 8px; color: #0a8f45; font-size: 14px; }
+.ci__applied { display: flex; align-items: center; gap: 8px; color: var(--c-success-text); font-size: 14px; }
 </style>

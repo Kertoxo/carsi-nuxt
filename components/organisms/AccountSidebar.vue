@@ -34,11 +34,11 @@ const LINKS: { to: string; label: string; icon: IconName }[] = [
 .as__user div { display: flex; flex-direction: column; min-width: 0; }
 .as__user small { color: var(--c-muted); }
 .as__user b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.as__avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--c-primary-soft); color: var(--c-primary); display: grid; place-items: center; font-weight: 700; font-size: 18px; flex: none; }
+.as__avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--c-primary-soft); color: var(--c-primary-text); display: grid; place-items: center; font-weight: 700; font-size: 18px; flex: none; }
 .as nav { display: flex; flex-direction: column; padding: 8px 0; }
 .as__link { display: flex; align-items: center; gap: 10px; padding: 11px 16px; font-size: 14px; border: 0; background: none; font-family: inherit; text-align: left; cursor: pointer; border-left: 3px solid transparent; }
-.as__link:hover { color: var(--c-primary); }
-.as__link--on { color: var(--c-primary); border-left-color: var(--c-primary); background: var(--c-primary-soft); font-weight: 600; }
+.as__link:hover { color: var(--c-primary-text); }
+.as__link--on { color: var(--c-primary-text); border-left-color: var(--c-primary); background: var(--c-primary-soft); font-weight: 600; }
 .as__out { color: var(--c-text-2); }
 @media (max-width: 860px) {
   .as nav { flex-direction: row; overflow-x: auto; padding: 0; }

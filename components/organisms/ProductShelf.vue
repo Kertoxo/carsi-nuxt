@@ -30,8 +30,8 @@ const scroll = (d: 1 | -1): void => { track.value?.scrollBy({ left: d * track.va
 .sh { margin: 28px 0; }
 .sh__head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
 .sh__title { font-size: 20px; margin: 0; }
-.sh__cd { color: var(--c-primary); }
-.sh__all { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; color: var(--c-primary); font-weight: 600; font-size: 13px; }
+.sh__cd { color: var(--c-primary-text); }
+.sh__all { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; color: var(--c-primary-text); font-weight: 600; font-size: 13px; }
 .sh__wrap { position: relative; }
 .sh__track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 4 * 14px) / 5); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
 .sh__track::-webkit-scrollbar { display: none; }

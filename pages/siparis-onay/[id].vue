@@ -40,10 +40,10 @@ useSeoMeta({ title: 'Siparişin Alındı', description: 'Sipariş onayı.', robo
 .so { max-width: 860px; padding: 24px 16px 40px; }
 .so__load { display: grid; place-items: center; padding: 64px; }
 .so__hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 24px; }
-.so__check { width: 64px; height: 64px; border-radius: 50%; background: #0a8f45; color: #fff; display: grid; place-items: center; }
+.so__check { width: 64px; height: 64px; border-radius: 50%; background: #087a3b; color: #fff; display: grid; place-items: center; }
 .so__hero h1 { margin: 8px 0 0; font-size: 24px; }
 .so__hero p { margin: 0; color: var(--c-text-2); }
-.so__hero a { color: var(--c-primary); }
+.so__hero a { color: var(--c-primary-text); }
 .so__card { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; }
 .so__btns { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
 </style>

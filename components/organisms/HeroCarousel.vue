@@ -46,9 +46,12 @@ onBeforeUnmount(stop)
 .hero__nav { position: absolute; top: 50%; transform: translateY(-50%); }
 .hero__nav--l { left: 12px; }
 .hero__nav--r { right: 12px; }
-.hero__dots { position: absolute; bottom: 12px; left: 0; right: 0; display: flex; justify-content: center; gap: 6px; }
-.hero__dot { width: 8px; height: 8px; border-radius: 4px; border: 0; background: rgba(255,255,255,.5); cursor: pointer; padding: 0; transition: width .2s; }
-.hero__dot--on { width: 24px; background: #fff; }
+.hero__dots { position: absolute; bottom: 4px; left: 0; right: 0; display: flex; justify-content: center; gap: 0; }
+/* Dokunma alanı 24×24 (erişilebilirlik), görünen nokta ::before */
+.hero__dot { width: 24px; height: 24px; border: 0; background: none; cursor: pointer; padding: 0; display: grid; place-items: center; }
+.hero__dot::before { content: ''; width: 8px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.55); transition: width .2s; }
+.hero__dot--on { width: 32px; }
+.hero__dot--on::before { width: 24px; background: #fff; }
 @media (max-width: 768px) {
   .hero__slide { grid-template-columns: 1fr; padding: 24px 20px 36px; min-height: 220px; }
   .hero__img { display: none; }

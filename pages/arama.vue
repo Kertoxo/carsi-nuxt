@@ -37,5 +37,5 @@ const onAdd = (p: ProductSummary): Promise<void> => addFromCard(p)
 
 <style scoped>
 .srch__fix { background: var(--c-primary-soft); padding: 12px 16px; border-radius: var(--radius); margin: 0 0 16px; }
-.srch__fix a { color: var(--c-primary); text-decoration: underline; }
+.srch__fix a { color: var(--c-primary-text); text-decoration: underline; }
 </style>

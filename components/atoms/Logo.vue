@@ -9,6 +9,6 @@ withDefaults(defineProps<{ size?: number; light?: boolean }>(), { size: 32, ligh
 
 <style scoped>
 .logo { font-weight: 700; letter-spacing: -.04em; color: var(--c-text); line-height: 1; font-family: var(--font); }
-.logo__dot { color: var(--c-primary); }
+.logo__dot { color: var(--c-primary-text); }
 .logo--light { color: #fff; }
 </style>

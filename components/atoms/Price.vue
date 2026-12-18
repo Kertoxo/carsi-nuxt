@@ -14,7 +14,7 @@ s.price { font-weight: 400; }
 .price--md { font-size: 16px; }
 .price--lg { font-size: 22px; }
 .price--xl { font-size: 26px; }
-.price--primary { color: var(--c-primary); }
+.price--primary { color: var(--c-primary-text); }
 .price--text { color: var(--c-text); }
 .price--muted { color: var(--c-muted); font-size: .8em; }
 </style>

@@ -117,7 +117,7 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
 .site { min-height: 100vh; display: flex; flex-direction: column; background: var(--c-surface); }
 .site__main { flex: 1; }
 .site__reg { text-align: center; margin: 16px 0 0; font-size: 14px; }
-.site__reg a { color: var(--c-primary); font-weight: 700; }
+.site__reg a { color: var(--c-primary-text); font-weight: 700; }
 .skip { position: absolute; left: -9999px; top: 0; }
 .skip:focus { left: 8px; top: 8px; z-index: 3000; background: var(--c-surface); padding: 8px 12px; border-radius: var(--radius); box-shadow: var(--shadow); }
 </style>

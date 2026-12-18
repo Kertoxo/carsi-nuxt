@@ -20,6 +20,6 @@ const emit = defineEmits<{ select: [] }>()
 .oc--on .oc__dot { border-color: var(--c-primary); box-shadow: inset 0 0 0 4px var(--c-primary); }
 .oc__body { display: flex; flex-direction: column; gap: 2px; flex: 1; }
 .oc__body small { color: var(--c-text-2); }
-.oc__aside { font-weight: 700; color: var(--c-primary); white-space: nowrap; }
+.oc__aside { font-weight: 700; color: var(--c-primary-text); white-space: nowrap; }
 .oc:has(input:focus-visible) { outline: 2px solid var(--c-primary); outline-offset: 2px; }
 </style>

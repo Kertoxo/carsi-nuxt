@@ -18,6 +18,6 @@ defineProps<{ items: BreadcrumbItem[] }>()
 <style scoped>
 .bc ol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; list-style: none; margin: 0; padding: 12px 0; font-size: 12px; color: var(--c-text-2); }
 .bc li { display: inline-flex; align-items: center; gap: 6px; }
-.bc a:hover { color: var(--c-primary); }
+.bc a:hover { color: var(--c-primary-text); }
 .bc [aria-current] { color: var(--c-text); font-weight: 600; }
 </style>

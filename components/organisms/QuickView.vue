@@ -44,6 +44,6 @@ function add(): void {
 .qv__rate { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--c-text-2); }
 .qv__buy { display: flex; align-items: center; gap: 10px; }
 .qv__add { flex: 1; }
-.qv__more { color: var(--c-primary); font-weight: 600; display: inline-flex; align-items: center; gap: 2px; }
+.qv__more { color: var(--c-primary-text); font-weight: 600; display: inline-flex; align-items: center; gap: 2px; }
 @media (max-width: 640px) { .qv { grid-template-columns: 1fr; } .qv__img { max-width: 220px; } }
 </style>

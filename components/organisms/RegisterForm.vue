@@ -63,6 +63,6 @@ function onSubmit(): void {
 .rf__str span { flex: 1; height: 4px; border-radius: 2px; background: var(--c-border); }
 .rf__str[data-s="1"] span.on { background: var(--c-danger); }
 .rf__str[data-s="2"] span.on { background: #f5a623; }
-.rf__str[data-s="3"] span.on, .rf__str[data-s="4"] span.on { background: #0a8f45; }
+.rf__str[data-s="3"] span.on, .rf__str[data-s="4"] span.on { background: #087a3b; }
 .rf__str small { width: 70px; text-align: right; color: var(--c-text-2); }
 </style>

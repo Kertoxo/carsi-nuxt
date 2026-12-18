@@ -46,13 +46,13 @@ defineProps<{ categories: Category[] }>()
 <style scoped>
 .ft { background: var(--c-surface); border-top: 1px solid var(--c-border); margin-top: 48px; }
 .ft__perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-top: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--c-border); }
-.ft__perks > div { display: flex; align-items: center; gap: 12px; color: var(--c-primary); }
+.ft__perks > div { display: flex; align-items: center; gap: 12px; color: var(--c-primary-text); }
 .ft__perks span { display: flex; flex-direction: column; color: var(--c-text); font-size: 13px; }
 .ft__perks small { color: var(--c-text-2); }
 .ft__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding-top: 28px; padding-bottom: 28px; }
 .ft__cols section { display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--c-text-2); }
 .ft__cols h2 { font-size: 15px; color: var(--c-text); margin: 0 0 4px; }
-.ft__cols a:hover { color: var(--c-primary); }
+.ft__cols a:hover { color: var(--c-primary-text); }
 .ft__bottom { background: var(--c-bg-2); }
 .ft__bottom-in { display: flex; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px; font-size: 12px; color: var(--c-text-2); }
 .ft__bottom p { margin: 0; }

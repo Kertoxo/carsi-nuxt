@@ -59,5 +59,5 @@ useSeoMeta({ title: 'Kullanıcı Bilgilerim', robots: 'noindex' })
 .prof__two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .prof__save { align-self: flex-start; }
 .prof__txt { margin: 0 0 12px; color: var(--c-text-2); font-size: 14px; }
-.prof__ok { margin: 0; color: #0a8f45; display: flex; gap: 6px; align-items: center; }
+.prof__ok { margin: 0; color: var(--c-success-text); display: flex; gap: 6px; align-items: center; }
 </style>

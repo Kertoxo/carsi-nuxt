@@ -42,6 +42,7 @@ const activeTags = computed(() => {
         <AtomsTag v-for="t in activeTags" :key="t.key" removable active @remove="emit('filters', t.next)">{{ t.label }}</AtomsTag>
         <AtomsButton variant="link" size="sm" @click="emit('clear')">Tümünü temizle</AtomsButton>
       </div>
+      <h2 class="sr-only">Ürünler</h2>
       <MoleculesEmptyState v-if="!loading && !products.length" icon="search" title="Aradığın kriterlere uygun ürün bulunamadı" text="Filtreleri azaltmayı ya da farklı bir arama yapmayı deneyebilirsin.">
         <slot name="empty" />
         <AtomsButton v-if="activeTags.length" variant="outline" @click="emit('clear')">Filtreleri temizle</AtomsButton>

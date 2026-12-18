@@ -14,5 +14,5 @@ defineProps<{ name: string; image: string; to: string }>()
 .cbub__img { width: 80px; height: 80px; border-radius: 50%; overflow: hidden; border: 2px solid var(--c-primary); padding: 3px; background: var(--c-surface); }
 .cbub__img :deep(.img) { border-radius: 50%; height: 100%; }
 .cbub__name { font-size: 12px; line-height: 1.25; }
-.cbub:hover .cbub__name { color: var(--c-primary); }
+.cbub:hover .cbub__name { color: var(--c-primary-text); }
 </style>

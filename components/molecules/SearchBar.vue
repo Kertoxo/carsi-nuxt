@@ -23,5 +23,5 @@ const emit = defineEmits<{ submit: [q: string]; focus: []; escape: []; arrow: [d
 .sb:focus-within { border-color: var(--c-primary); background: var(--c-surface); }
 .sb__input { flex: 1; height: 40px; padding: 0 14px; border: 0; background: transparent; font: inherit; font-size: 14px; outline: none; min-width: 0; }
 .sb__input::-webkit-search-cancel-button { display: none; }
-.sb__btn { border: 0; background: none; color: var(--c-primary); padding: 0 12px; height: 40px; cursor: pointer; }
+.sb__btn { border: 0; background: none; color: var(--c-primary-text); padding: 0 12px; height: 40px; cursor: pointer; }
 </style>

@@ -93,7 +93,7 @@ const idx = (kind: 'p' | 'c' | 'b', i: number): number => {
 .sbx__label { margin: 0 0 8px; font-weight: 700; font-size: 13px; }
 .sbx__chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .sbx__chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--c-border); border-radius: 18px; background: var(--c-surface); font: inherit; font-size: 13px; cursor: pointer; }
-.sbx__chip:hover, .sbx__chip--on { border-color: var(--c-primary); color: var(--c-primary); }
+.sbx__chip:hover, .sbx__chip--on { border-color: var(--c-primary); color: var(--c-primary-text); }
 .sbx__list { list-style: none; margin: 0; padding: 0; }
 .sbx__item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: none; border-radius: var(--radius); font: inherit; text-align: left; cursor: pointer; }
 .sbx__item:hover, .sbx__item--on { background: var(--c-primary-soft); }
@@ -103,9 +103,9 @@ const idx = (kind: 'p' | 'c' | 'b', i: number): number => {
 .sbx__link { display: flex; align-items: center; gap: 8px; padding: 8px 6px; border: 0; background: none; font: inherit; font-size: 13px; text-align: left; cursor: pointer; border-radius: var(--radius); }
 .sbx__link:hover { background: var(--c-primary-soft); }
 .sbx__link small { color: var(--c-muted); }
-.sbx__all { width: 100%; margin-top: 8px; padding: 10px; border: 0; background: var(--c-bg-2); border-radius: var(--radius); font: inherit; font-weight: 600; color: var(--c-primary); cursor: pointer; }
+.sbx__all { width: 100%; margin-top: 8px; padding: 10px; border: 0; background: var(--c-bg-2); border-radius: var(--radius); font: inherit; font-weight: 600; color: var(--c-primary-text); cursor: pointer; }
 .sbx__fix { margin: 0 0 8px; font-size: 13px; }
-.sbx__fixbtn { border: 0; background: none; color: var(--c-primary); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.sbx__fixbtn { border: 0; background: none; color: var(--c-primary-text); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
 .sbx__none { margin: 6px 0; color: var(--c-text-2); font-size: 13px; }
 .sbx__loading { display: grid; place-items: center; padding: 12px; }
 </style>

@@ -36,8 +36,8 @@ const emit = defineEmits<{ submit: [] }>()
 .cs__rows div { display: flex; justify-content: space-between; font-size: 14px; }
 .cs__rows dt { color: var(--c-text-2); }
 .cs__rows dd { margin: 0; font-weight: 600; }
-.cs__save dd { color: #0a8f45; }
-.cs__free { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 12px; background: var(--c-primary-soft); color: var(--c-primary-dark); padding: 8px 10px; border-radius: var(--radius); }
+.cs__save dd { color: var(--c-success-text); }
+.cs__free { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 12px; background: var(--c-primary-soft); color: var(--c-primary-text); padding: 8px 10px; border-radius: var(--radius); }
 .cs__total { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--c-border); padding-top: 12px; font-weight: 700; }
 .cs__secure { margin: 0; text-align: center; font-size: 12px; color: var(--c-muted); display: flex; justify-content: center; align-items: center; gap: 4px; }
 </style>

@@ -71,7 +71,7 @@ const canCancel = computed(() => props.showCancel && props.order.status === 'Haz
 .od__sum { margin: 8px 0 0; font-size: 14px; }
 .od__sum div { display: flex; justify-content: space-between; padding: 3px 0; }
 .od__sum dd { margin: 0; }
-.od__total { font-weight: 700; border-top: 1px solid var(--c-border); margin-top: 4px; padding-top: 6px !important; color: var(--c-primary); }
+.od__total { font-weight: 700; border-top: 1px solid var(--c-border); margin-top: 4px; padding-top: 6px !important; color: var(--c-primary-text); }
 .od__btns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
 @media (max-width: 640px) { .od__info { grid-template-columns: 1fr; } .od__head { flex-direction: column; } }
 </style>
