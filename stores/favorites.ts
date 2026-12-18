@@ -1,5 +1,5 @@
 // Favoriler: Firestore favorites/{uid}. Trendyol'daki gibi favori eklemek için giriş gerekir.
-import { doc, getDoc, setDoc } from 'firebase/firestore'
+import { firebaseConfigured, firestore, getFirebase } from '~/services/firebase'
 import type { FavoritesDoc } from '~/types/user'
 
 export const useFavoritesStore = defineStore('favorites', () => {
@@ -9,9 +9,8 @@ export const useFavoritesStore = defineStore('favorites', () => {
   async function attach(userId: string | null): Promise<void> {
     uid = userId
     ids.value = []
-    const f = useNuxtApp().$firebase
-    if (!userId || !f) return
-    const snap = await getDoc(doc(f.db, 'favorites', userId)).catch(() => null)
+    if (!userId || !firebaseConfigured()) return
+    const snap = await Promise.all([getFirebase(), firestore()]).then(([{ db }, fs]) => fs.getDoc(fs.doc(db, 'favorites', userId))).catch(() => null)
     ids.value = snap?.exists() ? (snap.data() as FavoritesDoc).productIds : []
   }
 
@@ -19,15 +18,16 @@ export const useFavoritesStore = defineStore('favorites', () => {
 
   /** Eklendiyse true, çıkarıldıysa false döner. Giriş yoksa hata fırlatır (sayfa giriş modalını açar). */
   async function toggle(id: number): Promise<boolean> {
-    const f = useNuxtApp().$firebase
-    if (!uid || !f) throw new Error('LOGIN_REQUIRED')
+    const userId = uid
+    if (!userId || !firebaseConfigured()) throw new Error('LOGIN_REQUIRED')
     const added = !has(id)
     const next = added ? [id, ...ids.value] : ids.value.filter((x) => x !== id)
     const prev = ids.value
     ids.value = next
     try {
       const d: FavoritesDoc = { productIds: next, updatedAt: new Date().toISOString() }
-      await setDoc(doc(f.db, 'favorites', uid), d)
+      const [{ db }, fs] = await Promise.all([getFirebase(), firestore()])
+      await fs.setDoc(fs.doc(db, 'favorites', userId), d)
     } catch (e) {
       ids.value = prev
       throw e

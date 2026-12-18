@@ -1,6 +1,6 @@
 // Sepet: satırlar istemcide (misafir: localStorage, üye: Firestore carts/{uid}); FİYAT ise her zaman
 // Express /api/cart/quote ucundan gelir. İstemci fiyat hesaplamaz, yalnızca gösterir.
-import { doc, getDoc, setDoc } from 'firebase/firestore'
+import { firebaseConfigured, firestore, getFirebase } from '~/services/firebase'
 import type { Quote } from '~/types/api'
 import type { CartDoc, CartItem } from '~/types/user'
 
@@ -28,11 +28,9 @@ export const useCartStore = defineStore('cart', () => {
   async function persist(): Promise<void> {
     if (!import.meta.client) return
     if (uid) {
-      const f = useNuxtApp().$firebase
-      if (f) {
-        const d: CartDoc = { items: items.value, couponCode: couponCode.value, updatedAt: new Date().toISOString() }
-        await setDoc(doc(f.db, 'carts', uid), d).catch(() => undefined)
-      }
+      const userId = uid
+      const d: CartDoc = { items: items.value, couponCode: couponCode.value, updatedAt: new Date().toISOString() }
+      await Promise.all([getFirebase(), firestore()]).then(([{ db }, fs]) => fs.setDoc(fs.doc(db, 'carts', userId), d)).catch(() => undefined)
     } else {
       try { localStorage.setItem(LOCAL_KEY, JSON.stringify(items.value)) } catch { /* yok say */ }
     }
@@ -41,9 +39,8 @@ export const useCartStore = defineStore('cart', () => {
   /** Oturum değişince çağrılır. Girişte misafir sepeti üye sepetiyle birleştirilir. */
   async function attach(userId: string | null): Promise<void> {
     if (!import.meta.client) return
-    const f = useNuxtApp().$firebase
-    if (userId && f) {
-      const snap = await getDoc(doc(f.db, 'carts', userId)).catch(() => null)
+    if (userId && firebaseConfigured()) {
+      const snap = await Promise.all([getFirebase(), firestore()]).then(([{ db }, fs]) => fs.getDoc(fs.doc(db, 'carts', userId))).catch(() => null)
       const remote = snap?.exists() ? (snap.data() as CartDoc) : null
       const merged = new Map<string, CartItem>()
       for (const it of [...(remote?.items ?? []), ...readLocal()]) {

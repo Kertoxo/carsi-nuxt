@@ -1,7 +1,5 @@
 // Hesap verileri: adresler (users/{uid}/addresses), siparişler (orders, yalnızca okunur), yorumlar (reviews).
-import {
-  addDoc, collection, deleteDoc, doc, getDoc, getDocs, orderBy, query, setDoc, where, writeBatch
-} from 'firebase/firestore'
+import { firestore, getFirebase } from '~/services/firebase'
 import type { Address, AddressInput, Order, PersonalCoupon, Review, ReviewInput } from '~/types/user'
 
 export const useAccountStore = defineStore('account', () => {
@@ -11,46 +9,48 @@ export const useAccountStore = defineStore('account', () => {
   const coupons = ref<PersonalCoupon[]>([])
   const loading = ref(false)
 
-  const fb = () => {
-    const f = useNuxtApp().$firebase
+  /** Oturumdaki kullanıcı + Firestore (SDK tembel yüklenir) */
+  const fb = async () => {
     const u = useAuthStore().user
-    if (!f || !u) throw new Error('Giriş yapılmamış')
-    return { db: f.db, uid: u.uid, name: u.displayName || u.email }
+    if (!u) throw new Error('Giriş yapılmamış')
+    const [{ db }, fs] = await Promise.all([getFirebase(), firestore()])
+    return { db, fs, uid: u.uid }
   }
+  const displayName = (): string => { const u = useAuthStore().user; return u?.displayName || u?.email || 'Müşteri' }
 
   async function loadAddresses(): Promise<void> {
-    const { db, uid } = fb()
-    const snap = await getDocs(collection(db, 'users', uid, 'addresses'))
+    const { db, fs, uid } = await fb()
+    const snap = await fs.getDocs(fs.collection(db, 'users', uid, 'addresses'))
     addresses.value = snap.docs.map((d) => ({ ...(d.data() as AddressInput), id: d.id })).sort((a, b) => Number(b.isDefault) - Number(a.isDefault))
   }
 
   async function saveAddress(input: AddressInput, id?: string): Promise<void> {
-    const { db, uid } = fb()
-    const col = collection(db, 'users', uid, 'addresses')
+    const { db, fs, uid } = await fb()
+    const col = fs.collection(db, 'users', uid, 'addresses')
     const makeDefault = input.isDefault || addresses.value.length === 0
     if (makeDefault) {
       // Tek varsayılan adres: diğerlerinin işaretini kaldır
-      const batch = writeBatch(db)
-      addresses.value.filter((a) => a.isDefault && a.id !== id).forEach((a) => batch.update(doc(col, a.id), { isDefault: false }))
+      const batch = fs.writeBatch(db)
+      addresses.value.filter((a) => a.isDefault && a.id !== id).forEach((a) => batch.update(fs.doc(col, a.id), { isDefault: false }))
       await batch.commit()
     }
     const data = { ...input, isDefault: makeDefault }
-    if (id) await setDoc(doc(col, id), data)
-    else await addDoc(col, data)
+    if (id) await fs.setDoc(fs.doc(col, id), data)
+    else await fs.addDoc(col, data)
     await loadAddresses()
   }
 
   async function removeAddress(id: string): Promise<void> {
-    const { db, uid } = fb()
-    await deleteDoc(doc(db, 'users', uid, 'addresses', id))
+    const { db, fs, uid } = await fb()
+    await fs.deleteDoc(fs.doc(db, 'users', uid, 'addresses', id))
     await loadAddresses()
   }
 
   async function loadOrders(): Promise<void> {
-    const { db, uid } = fb()
+    const { db, fs, uid } = await fb()
     loading.value = true
     try {
-      const snap = await getDocs(query(collection(db, 'orders'), where('uid', '==', uid), orderBy('createdAt', 'desc')))
+      const snap = await fs.getDocs(fs.query(fs.collection(db, 'orders'), fs.where('uid', '==', uid), fs.orderBy('createdAt', 'desc')))
       orders.value = snap.docs.map((d) => d.data() as Order)
     } finally {
       loading.value = false
@@ -61,8 +61,8 @@ export const useAccountStore = defineStore('account', () => {
   async function getOrder(id: string): Promise<Order | null> {
     const cached = orders.value.find((o) => o.id === id)
     if (cached) return cached
-    const { db, uid } = fb()
-    const snap = await getDoc(doc(db, 'orders', id))
+    const { db, fs, uid } = await fb()
+    const snap = await fs.getDoc(fs.doc(db, 'orders', id))
     if (!snap.exists()) return null
     const o = snap.data() as Order
     return o.uid === uid ? o : null
@@ -74,20 +74,20 @@ export const useAccountStore = defineStore('account', () => {
 
   /** Çarktan kazanılan kişisel kuponlar (Firestore coupons, uid filtresi — kurallar yalnızca sahibine okutur) */
   async function loadCoupons(): Promise<void> {
-    const { db, uid } = fb()
-    const snap = await getDocs(query(collection(db, 'coupons'), where('uid', '==', uid), orderBy('createdAt', 'desc')))
+    const { db, fs, uid } = await fb()
+    const snap = await fs.getDocs(fs.query(fs.collection(db, 'coupons'), fs.where('uid', '==', uid), fs.orderBy('createdAt', 'desc')))
     coupons.value = snap.docs.map((d) => d.data() as PersonalCoupon)
   }
 
   async function loadReviews(): Promise<void> {
-    const { db, uid } = fb()
-    const snap = await getDocs(query(collection(db, 'reviews'), where('uid', '==', uid), orderBy('createdAt', 'desc')))
+    const { db, fs, uid } = await fb()
+    const snap = await fs.getDocs(fs.query(fs.collection(db, 'reviews'), fs.where('uid', '==', uid), fs.orderBy('createdAt', 'desc')))
     reviews.value = snap.docs.map((d) => ({ ...(d.data() as Omit<Review, 'id'>), id: d.id }))
   }
 
   /** Değerlendirme Express üzerinden yazılır: sunucu satın alma kontrolü yapar */
   async function addReview(input: ReviewInput): Promise<Review> {
-    const { name } = fb()
+    const name = displayName()
     const parts = name.split(' ')
     // Ad soyadın yalnızca baş harfi gösterilir: "Ayşe Y."
     const authorName = parts.length > 1 ? `${parts[0]} ${parts[parts.length - 1]!.charAt(0)}.` : (name.split('@')[0] ?? 'Müşteri')
@@ -105,8 +105,8 @@ export const useAccountStore = defineStore('account', () => {
   }
 
   async function removeReview(id: string): Promise<void> {
-    const { db } = fb()
-    await deleteDoc(doc(db, 'reviews', id))
+    const { db, fs } = await fb()
+    await fs.deleteDoc(fs.doc(db, 'reviews', id))
     reviews.value = reviews.value.filter((r) => r.id !== id)
   }
 
