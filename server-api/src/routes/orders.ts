@@ -2,12 +2,13 @@
 // Sipariş: fiyat istemciden alınmaz; Express JSON katalogdan yeniden hesaplar, stok düşer (RAM),
 // sipariş firebase-admin ile Firestore'a yazılır. İstemcinin orders koleksiyonuna yazma izni yoktur (firestore.rules).
 import { Router } from 'express'
+import type { Timestamp } from 'firebase-admin/firestore'
 import type { ApiResponse, CartLineInput, Quote } from '../../../types/api'
-import type { AddressInput, Order } from '../../../types/user'
+import type { AddressInput, Order, PersonalCoupon } from '../../../types/user'
 import { db, productById } from '../data'
 import { adminDb, verifyUser } from '../firebase'
 import { HttpError } from '../lib/errors'
-import { MAX_QTY, quote } from '../lib/quote'
+import { MAX_QTY, normalizeCode, quote } from '../lib/quote'
 
 export const orders = Router()
 
@@ -28,6 +29,17 @@ function parseItems(body: unknown): CartLineInput[] {
   })
 }
 
+/** Çark kuponu: yalnızca sahibine aitse döner (başkasının kodu "bulunamadı" sayılır) */
+const couponTimes = new WeakMap<PersonalCoupon, Timestamp>()
+async function personalCoupon(uid: string, code: unknown): Promise<PersonalCoupon | null> {
+  if (typeof code !== 'string' || !normalizeCode(code).startsWith('CARK-')) return null
+  const snap = await adminDb().collection('coupons').doc(normalizeCode(code)).get()
+  const c = snap.exists ? (snap.data() as PersonalCoupon) : null
+  if (!c || c.uid !== uid) return null
+  if (snap.updateTime) couponTimes.set(c, snap.updateTime)
+  return c
+}
+
 async function userHasOrders(uid: string): Promise<boolean> {
   const snap = await adminDb().collection('orders').where('uid', '==', uid).limit(5).get()
   return snap.docs.some((d) => d.get('status') !== 'İptal Edildi')
@@ -38,15 +50,16 @@ orders.post('/cart/quote', async (req, res) => {
   const items = parseItems(req.body)
   const body = req.body as { couponCode?: unknown; shippingId?: unknown }
   let hasOrders = false
+  let personal: PersonalCoupon | null = null
   if (req.headers.authorization && typeof body.couponCode === 'string') {
     try {
       const { uid } = await verifyUser(req.headers.authorization)
-      hasOrders = await userHasOrders(uid)
+      ;[hasOrders, personal] = await Promise.all([userHasOrders(uid), personalCoupon(uid, body.couponCode)])
     } catch {
       /* misafir gibi devam */
     }
   }
-  const data = quote(items, typeof body.couponCode === 'string' ? body.couponCode : undefined, typeof body.shippingId === 'string' ? body.shippingId : undefined, { hasOrders })
+  const data = quote(items, typeof body.couponCode === 'string' ? body.couponCode : undefined, typeof body.shippingId === 'string' ? body.shippingId : undefined, { hasOrders, personal })
   const out: ApiResponse<Quote> = { data }
   res.json(out)
 })
@@ -75,8 +88,8 @@ orders.post('/orders', async (req, res) => {
   if (!/^\d{4}$/.test(cardLast4)) throw new HttpError('VALIDATION', 'Kart bilgisi geçersiz')
   const installments = [1, 2, 3, 6].includes(Number(pay.installments)) ? Number(pay.installments) : 1
 
-  const hasOrders = await userHasOrders(uid)
-  const q = quote(items, typeof body.couponCode === 'string' ? body.couponCode : undefined, typeof body.shippingId === 'string' ? body.shippingId : undefined, { hasOrders })
+  const [hasOrders, personal] = await Promise.all([userHasOrders(uid), personalCoupon(uid, body.couponCode)])
+  const q = quote(items, typeof body.couponCode === 'string' ? body.couponCode : undefined, typeof body.shippingId === 'string' ? body.shippingId : undefined, { hasOrders, personal })
   const missing = q.lines.filter((l) => !l.available)
   if (missing.length) throw new HttpError('OUT_OF_STOCK', `Stokta yeterli ürün yok: ${missing.map((l) => l.name).join(', ')}`)
   if (q.couponError) throw new HttpError('COUPON_INVALID', q.couponError)
@@ -115,10 +128,20 @@ orders.post('/orders', async (req, res) => {
     trackingNumber: `CK${Math.floor(now.getTime() / 1000)}`
   }
   try {
-    await ref.set(order)
+    // Sipariş ve kişisel kuponun "kullanıldı" işareti birlikte yazılır (biri olmadan diğeri olmaz)
+    const batch = adminDb().batch()
+    batch.set(ref, order)
+    // Ön koşul: kupon okunduğundan beri değişmediyse yaz → aynı kupon iki eşzamanlı siparişte kullanılamaz
+    if (personal && q.coupon?.code === personal.code) {
+      const at = couponTimes.get(personal)
+      batch.update(adminDb().collection('coupons').doc(personal.code), { used: true, usedOrderId: ref.id }, ...(at ? [{ lastUpdateTime: at }] : []))
+    }
+    await batch.commit()
   } catch (e) {
     // Yazılamadıysa stoğu geri ver
     for (const l of q.lines) productById.get(l.productId)!.stock += l.quantity
+    // gRPC 9 = FAILED_PRECONDITION: kupon bu arada başka bir siparişte kullanıldı
+    if ((e as { code?: number }).code === 9) throw new HttpError('COUPON_INVALID', 'Bu kupon daha önce kullanıldı')
     throw e
   }
   const out: ApiResponse<Order> = { data: order }

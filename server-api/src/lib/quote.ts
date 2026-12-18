@@ -1,6 +1,7 @@
 // Sepet teklifi: fiyatı, kampanyayı, kuponu ve kargoyu SUNUCU hesaplar. İstemcinin gönderdiği fiyata bakılmaz.
 import type { CartLineInput, Quote, QuoteLine } from '../../../types/api'
 import type { Coupon } from '../../../types/catalog'
+import type { PersonalCoupon } from '../../../types/user'
 import { db, productById } from '../data'
 import { priced } from './catalog'
 import { round2 } from './pricing'
@@ -13,10 +14,20 @@ export const normalizeCode = (code: string): string => code.trim().toLocaleUpper
 export interface CouponContext {
   /** Kullanıcının daha önce (iptal edilmemiş) siparişi var mı — HOSGELDIN gibi ilk sipariş kuponları için */
   hasOrders: boolean
+  /** Koda karşılık gelen, bu kullanıcıya ait kişisel kupon (çark). Sunucu Firestore'dan okuyup verir. */
+  personal?: PersonalCoupon | null
 }
 
 export function checkCoupon(code: string, subtotal: number, now: Date, cctx: CouponContext): { coupon: Coupon } | { error: string } {
-  const c = db.coupons.find((x) => x.code === normalizeCode(code))
+  const norm = normalizeCode(code)
+  const p = cctx.personal
+  if (p && p.code === norm) {
+    if (p.used) return { error: 'Bu kupon daha önce kullanıldı' }
+    if (now >= new Date(p.expiresAt)) return { error: 'Kuponun süresi doldu' }
+    if (subtotal < p.minTotal) return { error: `Bu kupon ${p.minTotal} TL ve üzeri sepetlerde geçerli` }
+    return { coupon: p }
+  }
+  const c = db.coupons.find((x) => x.code === norm)
   // Var olmayan ile süresi dolmuş/başlamamış aynı mesajı alır: kupon listesi dışarı sızmasın
   if (!c || (c.start && now < new Date(c.start)) || (c.end && now >= new Date(c.end))) return { error: 'Kupon bulunamadı' }
   if (c.firstOrder && cctx.hasOrders) return { error: 'Bu kupon yalnızca ilk siparişte geçerli' }

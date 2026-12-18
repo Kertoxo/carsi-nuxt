@@ -39,6 +39,17 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Çark kuponları ve çevirme kayıtları: yalnızca sunucu yazar, sahibi okur
+    match /coupons/{code} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+
+    match /wheelSpins/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
     match /reviews/{reviewId} {
       allow read: if true;
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
