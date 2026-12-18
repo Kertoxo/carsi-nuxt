@@ -90,7 +90,10 @@ export type ProductSummary = Pick<
   Product,
   'id' | 'slug' | 'name' | 'brandId' | 'brandName' | 'categoryId' | 'price' | 'oldPrice' | 'images' | 'rating' |
   'reviewCount' | 'stock' | 'freeShipping' | 'fastDelivery' | 'campaign'
->
+> & {
+  /** Beden/renk gibi seçim gerektiriyor mu (karttan sepete eklerken hızlı önizleme açılır) */
+  hasVariants: boolean
+}
 
 export interface ProductDetail extends Product {
   sampleReviews: SampleReview[]

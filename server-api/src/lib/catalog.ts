@@ -15,8 +15,8 @@ export function priced(p: ProductRecord, now = new Date()): Product {
 }
 
 export function toSummary(p: Product): ProductSummary {
-  const { id, slug, name, brandId, brandName, categoryId, price, oldPrice, images, rating, reviewCount, stock, freeShipping, fastDelivery, campaign } = p
-  return { id, slug, name, brandId, brandName, categoryId, price, oldPrice, images: images.slice(0, 2), rating, reviewCount, stock, freeShipping, fastDelivery, campaign }
+  const { id, slug, name, brandId, brandName, categoryId, price, oldPrice, images, rating, reviewCount, stock, freeShipping, fastDelivery, campaign, variants } = p
+  return { id, slug, name, brandId, brandName, categoryId, price, oldPrice, images: images.slice(0, 2), rating, reviewCount, stock, freeShipping, fastDelivery, campaign, hasVariants: variants.length > 0 }
 }
 
 export function detail(id: number): ProductDetail | null {
