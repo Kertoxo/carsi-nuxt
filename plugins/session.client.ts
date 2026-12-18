@@ -8,6 +8,7 @@ export default defineNuxtPlugin({
     const favorites = useFavoritesStore()
     const account = useAccountStore()
     useCatalogStore().loadRecent()
+    useCompareStore().load()
     auth.init(async (user) => {
       account.reset()
       await Promise.all([cart.attach(user?.uid ?? null), favorites.attach(user?.uid ?? null)])
