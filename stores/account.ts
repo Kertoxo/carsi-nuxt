@@ -2,12 +2,13 @@
 import {
   addDoc, collection, deleteDoc, doc, getDoc, getDocs, orderBy, query, setDoc, where, writeBatch
 } from 'firebase/firestore'
-import type { Address, AddressInput, Order, Review, ReviewInput } from '~/types/user'
+import type { Address, AddressInput, Order, PersonalCoupon, Review, ReviewInput } from '~/types/user'
 
 export const useAccountStore = defineStore('account', () => {
   const addresses = ref<Address[]>([])
   const orders = ref<Order[]>([])
   const reviews = ref<Review[]>([])
+  const coupons = ref<PersonalCoupon[]>([])
   const loading = ref(false)
 
   const fb = () => {
@@ -71,6 +72,13 @@ export const useAccountStore = defineStore('account', () => {
     orders.value = orders.value.some((x) => x.id === o.id) ? orders.value.map((x) => (x.id === o.id ? o : x)) : [o, ...orders.value]
   }
 
+  /** Çarktan kazanılan kişisel kuponlar (Firestore coupons, uid filtresi — kurallar yalnızca sahibine okutur) */
+  async function loadCoupons(): Promise<void> {
+    const { db, uid } = fb()
+    const snap = await getDocs(query(collection(db, 'coupons'), where('uid', '==', uid), orderBy('createdAt', 'desc')))
+    coupons.value = snap.docs.map((d) => d.data() as PersonalCoupon)
+  }
+
   async function loadReviews(): Promise<void> {
     const { db, uid } = fb()
     const snap = await getDocs(query(collection(db, 'reviews'), where('uid', '==', uid), orderBy('createdAt', 'desc')))
@@ -106,7 +114,8 @@ export const useAccountStore = defineStore('account', () => {
     addresses.value = []
     orders.value = []
     reviews.value = []
+    coupons.value = []
   }
 
-  return { addresses, orders, reviews, loading, loadAddresses, saveAddress, removeAddress, loadOrders, getOrder, replaceOrder, loadReviews, addReview, canReview, removeReview, reset }
+  return { addresses, orders, reviews, coupons, loading, loadCoupons, loadAddresses, saveAddress, removeAddress, loadOrders, getOrder, replaceOrder, loadReviews, addReview, canReview, removeReview, reset }
 })

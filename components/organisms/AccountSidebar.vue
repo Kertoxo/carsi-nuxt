@@ -7,6 +7,7 @@ const LINKS: { to: string; label: string; icon: IconName }[] = [
   { to: '/hesabim/siparislerim', label: 'Siparişlerim', icon: 'package' },
   { to: '/hesabim/degerlendirmelerim', label: 'Değerlendirmelerim', icon: 'star' },
   { to: '/hesabim/favorilerim', label: 'Favorilerim', icon: 'heart' },
+  { to: '/hesabim/kuponlarim', label: 'İndirim Kuponlarım', icon: 'tag' },
   { to: '/hesabim/adreslerim', label: 'Adres Bilgilerim', icon: 'map-pin' },
   { to: '/hesabim', label: 'Kullanıcı Bilgilerim', icon: 'user' }
 ]
