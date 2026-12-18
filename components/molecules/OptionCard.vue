@@ -14,7 +14,7 @@ const emit = defineEmits<{ select: [] }>()
 </template>
 
 <style scoped>
-.oc { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--c-border); border-radius: var(--radius-lg); cursor: pointer; background: #fff; }
+.oc { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--c-border); border-radius: var(--radius-lg); cursor: pointer; background: var(--c-surface); }
 .oc--on { border-color: var(--c-primary); box-shadow: 0 0 0 1px var(--c-primary); }
 .oc__dot { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid #bbb; flex: none; }
 .oc--on .oc__dot { border-color: var(--c-primary); box-shadow: inset 0 0 0 4px var(--c-primary); }

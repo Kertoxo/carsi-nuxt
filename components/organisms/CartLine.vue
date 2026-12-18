@@ -25,7 +25,7 @@ const emit = defineEmits<{ quantity: [n: number]; remove: [] }>()
 </template>
 
 <style scoped>
-.cl { position: relative; display: flex; gap: 14px; padding: 16px; border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: #fff; }
+.cl { position: relative; display: flex; gap: 14px; padding: 16px; border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); }
 .cl--compact { padding: 12px 0; border: 0; border-bottom: 1px solid var(--c-border); border-radius: 0; }
 .cl__img { width: 100px; flex: none; border-radius: var(--radius); overflow: hidden; }
 .cl--compact .cl__img { width: 72px; }

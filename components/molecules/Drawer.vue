@@ -31,7 +31,7 @@ onBeforeUnmount(() => { if (import.meta.client) { document.body.style.overflow =
 
 <style scoped>
 .drw { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.45); }
-.drw__panel { position: absolute; top: 0; bottom: 0; width: 100%; background: #fff; display: flex; flex-direction: column; box-shadow: 0 0 40px rgba(0,0,0,.2); }
+.drw__panel { position: absolute; top: 0; bottom: 0; width: 100%; background: var(--c-surface); display: flex; flex-direction: column; box-shadow: 0 0 40px rgba(0,0,0,.2); }
 .drw__panel--right { right: 0; }
 .drw__panel--left { left: 0; }
 .drw__head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--c-border); }

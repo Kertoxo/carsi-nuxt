@@ -54,7 +54,7 @@ useSeoMeta({ title: 'Ödeme Bilgileri', description: 'Kart bilgilerini gir ve si
 </template>
 
 <style scoped>
-.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: #fff; }
+.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: var(--c-surface); }
 .step h1 { font-size: 20px; margin: 0 0 16px; }
-.step__err { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--radius); background: #fdecec; color: var(--c-danger); display: flex; gap: 8px; align-items: center; }
+.step__err { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--radius); background: var(--c-danger-soft); color: var(--c-danger); display: flex; gap: 8px; align-items: center; }
 </style>

@@ -13,7 +13,7 @@ const emit = defineEmits<{ toggle: [] }>()
 </template>
 
 <style scoped>
-.acc { border: 1px solid var(--c-border); border-radius: var(--radius); background: #fff; }
+.acc { border: 1px solid var(--c-border); border-radius: var(--radius); background: var(--c-surface); }
 .acc + .acc { margin-top: 8px; }
 .acc__head { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border: 0; background: none; font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
 .acc__chev { transition: transform .2s; color: var(--c-primary); }

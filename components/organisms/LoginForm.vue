@@ -27,7 +27,7 @@ const onSubmit = (): void => { if (validate()) emit('submit', { ...v }) }
 
 <style scoped>
 .lf { display: flex; flex-direction: column; gap: 16px; }
-.lf__err { margin: 0; display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-radius: var(--radius); background: #fdeaea; color: var(--c-danger); font-size: 13px; }
+.lf__err { margin: 0; display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-radius: var(--radius); background: var(--c-danger-soft); color: var(--c-danger); font-size: 13px; }
 .lf__pw { position: relative; }
 .lf__eye { position: absolute; right: 4px; top: 4px; }
 .lf__forgot { align-self: flex-end; font-size: 13px; color: var(--c-primary); margin-top: -6px; }

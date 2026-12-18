@@ -33,7 +33,7 @@ const TABS = computed(() => [
 </template>
 
 <style scoped>
-.pt { border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: #fff; }
+.pt { border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); }
 .pt__head { display: flex; border-bottom: 1px solid var(--c-border); overflow-x: auto; }
 .pt__tab { padding: 14px 20px; border: 0; background: none; font: inherit; font-weight: 600; color: var(--c-text-2); cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
 .pt__tab--on { color: var(--c-primary); border-bottom-color: var(--c-primary); }

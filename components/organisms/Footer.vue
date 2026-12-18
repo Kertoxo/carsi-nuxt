@@ -44,7 +44,7 @@ defineProps<{ categories: Category[] }>()
 </template>
 
 <style scoped>
-.ft { background: #fff; border-top: 1px solid var(--c-border); margin-top: 48px; }
+.ft { background: var(--c-surface); border-top: 1px solid var(--c-border); margin-top: 48px; }
 .ft__perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-top: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--c-border); }
 .ft__perks > div { display: flex; align-items: center; gap: 12px; color: var(--c-primary); }
 .ft__perks span { display: flex; flex-direction: column; color: var(--c-text); font-size: 13px; }

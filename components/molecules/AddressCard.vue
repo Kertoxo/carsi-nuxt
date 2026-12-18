@@ -22,7 +22,7 @@ const emit = defineEmits<{ edit: []; remove: []; select: [] }>()
 </template>
 
 <style scoped>
-.ac { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 14px 16px; background: #fff; display: flex; flex-direction: column; gap: 4px; }
+.ac { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 14px 16px; background: var(--c-surface); display: flex; flex-direction: column; gap: 4px; }
 .ac--selectable { cursor: pointer; }
 .ac--sel { border-color: var(--c-primary); box-shadow: 0 0 0 1px var(--c-primary); }
 .ac__head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }

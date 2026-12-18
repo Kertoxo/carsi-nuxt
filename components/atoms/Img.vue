@@ -25,5 +25,5 @@ onMounted(() => { if (el.value && el.value.complete && el.value.naturalWidth ===
 <style scoped>
 .img { display: block; width: 100%; overflow: hidden; background: var(--c-bg-2); }
 .img img { width: 100%; height: 100%; display: block; }
-.img__ph { width: 100%; height: 100%; display: grid; place-items: center; color: #c8c8c8; background: linear-gradient(135deg, #f7f7f7, #eee); }
+.img__ph { width: 100%; height: 100%; display: grid; place-items: center; color: var(--c-muted); background: linear-gradient(135deg, var(--c-bg-2), var(--c-border)); }
 </style>

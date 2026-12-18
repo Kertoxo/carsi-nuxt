@@ -46,7 +46,7 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
 
 <style scoped>
 .lc { min-height: 100vh; background: var(--c-bg-2); }
-.lc__head { background: #fff; border-bottom: 1px solid var(--c-border); }
+.lc__head { background: var(--c-surface); border-bottom: 1px solid var(--c-border); }
 .lc__head-in { display: flex; align-items: center; gap: 32px; padding-top: 16px; padding-bottom: 16px; }
 .lc__steps { flex: 1; max-width: 560px; margin: 0 auto; }
 .lc__secure { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #0a8f45; font-weight: 600; }

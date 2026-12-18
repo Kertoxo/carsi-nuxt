@@ -17,7 +17,7 @@ const emit = defineEmits<{ blur: []; focus: []; enter: [] }>()
 </template>
 
 <style scoped>
-.input { width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--c-border); border-radius: var(--radius); font: inherit; font-size: 14px; color: var(--c-text); background: #fff; outline: none; transition: border-color .15s; }
+.input { width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--c-border); border-radius: var(--radius); font: inherit; font-size: 14px; color: var(--c-text); background: var(--c-surface); outline: none; transition: border-color .15s; }
 .input:focus { border-color: var(--c-primary); }
 .input--invalid { border-color: var(--c-danger); }
 .input:disabled { background: var(--c-bg-2); }

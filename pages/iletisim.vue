@@ -50,7 +50,7 @@ useSeoMeta({ title: 'İletişim', description: 'Çarşı müşteri hizmetleri il
 .ct__form { display: flex; flex-direction: column; gap: 14px; }
 .ct__two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .ct__send { align-self: flex-start; }
-.ct__ok { padding: 12px 14px; border-radius: var(--radius); background: #e7f8ee; color: #0a8f45; display: flex; gap: 8px; align-items: center; }
+.ct__ok { padding: 12px 14px; border-radius: var(--radius); background: var(--c-success-soft); color: #0a8f45; display: flex; gap: 8px; align-items: center; }
 .ct__err { margin: 0; color: var(--c-danger); }
 @media (max-width: 640px) { .ct__two { grid-template-columns: 1fr; } }
 </style>

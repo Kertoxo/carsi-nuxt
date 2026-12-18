@@ -12,8 +12,8 @@ withDefaults(defineProps<{ tone?: Tone; size?: 'sm' | 'md' }>(), { tone: 'orange
 .badge--sm { padding: 2px 6px; font-size: 11px; }
 .badge--md { padding: 4px 10px; font-size: 13px; }
 .badge--orange { background: var(--c-primary-soft); color: var(--c-primary-dark); }
-.badge--green { background: #e7f8ee; color: #0a8f45; }
-.badge--red { background: #fdeaea; color: var(--c-danger); }
+.badge--green { background: var(--c-success-soft); color: #0a8f45; }
+.badge--red { background: var(--c-danger-soft); color: var(--c-danger); }
 .badge--gray { background: var(--c-bg-2); color: var(--c-text-2); }
 .badge--blue { background: #e8f1fd; color: #1e63c4; }
 .badge--purple { background: #f1ebfb; color: #6b46c1; }

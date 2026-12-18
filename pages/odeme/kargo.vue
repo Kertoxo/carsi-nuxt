@@ -39,7 +39,7 @@ useSeoMeta({ title: 'Kargo Seçimi', description: 'Teslimat seçeneğini belirle
 </template>
 
 <style scoped>
-.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: #fff; }
+.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: var(--c-surface); }
 .step h1 { font-size: 20px; margin: 0 0 16px; }
 .step__list { display: flex; flex-direction: column; gap: 10px; }
 .step__load { display: grid; place-items: center; padding: 32px; }

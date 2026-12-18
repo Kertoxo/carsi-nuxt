@@ -20,7 +20,7 @@ defineProps<{ steps: { label: string; to: string }[]; current: number; reached: 
 .st__item:not(:last-child)::after { content: ''; position: absolute; top: 14px; left: calc(50% + 70px); right: calc(-50% + 70px); height: 2px; background: var(--c-border); }
 .st__item--done::after { background: var(--c-primary) !important; }
 .st__link { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; color: var(--c-muted); font-size: 14px; }
-.st__num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--c-border); background: #fff; font-size: 13px; }
+.st__num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--c-border); background: var(--c-surface); font-size: 13px; }
 .st__item--on .st__link { color: var(--c-text); }
 .st__item--on .st__num { border-color: var(--c-primary); color: var(--c-primary); }
 .st__item--done .st__link { color: var(--c-primary); }

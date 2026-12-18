@@ -12,7 +12,7 @@ const emit = defineEmits<{ remove: []; click: [] }>()
 </template>
 
 <style scoped>
-.tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--c-border); border-radius: 20px; font-size: 13px; background: #fff; cursor: default; }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--c-border); border-radius: 20px; font-size: 13px; background: var(--c-surface); cursor: default; }
 .tag--active { border-color: var(--c-primary); color: var(--c-primary); background: var(--c-primary-soft); }
 .tag__x { border: 0; background: none; font-size: 16px; line-height: 1; cursor: pointer; color: inherit; padding: 0; }
 </style>

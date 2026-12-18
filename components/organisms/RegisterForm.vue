@@ -57,7 +57,7 @@ function onSubmit(): void {
 <style scoped>
 .rf { display: flex; flex-direction: column; gap: 14px; }
 .rf__two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.rf__err { margin: 0; display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-radius: var(--radius); background: #fdeaea; color: var(--c-danger); font-size: 13px; }
+.rf__err { margin: 0; display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-radius: var(--radius); background: var(--c-danger-soft); color: var(--c-danger); font-size: 13px; }
 .rf__err--inline { padding: 0; background: none; margin-top: -8px; }
 .rf__str { display: flex; gap: 4px; align-items: center; margin-top: -6px; }
 .rf__str span { flex: 1; height: 4px; border-radius: 2px; background: var(--c-border); }

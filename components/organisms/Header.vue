@@ -3,8 +3,8 @@ import type { SearchSuggestion } from '~/types/api'
 import type { AuthUser } from '~/types/user'
 // Site başlığı. Tüm veri props ile gelir; kullanıcı etkileşimleri emit edilir (layout karşılar).
 const search = defineModel<string>('search', { default: '' })
-defineProps<{ user: AuthUser | null; cartCount: number; favCount: number; suggestions: SearchSuggestion | null; popular: string[]; suggestLoading: boolean; ready: boolean }>()
-const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: []; openMenu: []; login: []; logout: [] }>()
+defineProps<{ user: AuthUser | null; cartCount: number; favCount: number; suggestions: SearchSuggestion | null; popular: string[]; suggestLoading: boolean; ready: boolean; dark?: boolean }>()
+const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: []; openMenu: []; login: []; logout: []; toggleTheme: [] }>()
 </script>
 
 <template>
@@ -13,6 +13,9 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
       <NuxtLink to="/kampanyalar">Kampanyalar</NuxtLink>
       <NuxtLink to="/yardim">Yardım &amp; Destek</NuxtLink>
       <NuxtLink to="/hakkimizda">Hakkımızda</NuxtLink>
+      <button type="button" class="hd__theme" :aria-pressed="!!dark" :aria-label="dark ? 'Açık temaya geç' : 'Koyu temaya geç'" @click="emit('toggleTheme')">
+        <AtomsIcon :name="dark ? 'sun' : 'moon'" :size="14" />{{ dark ? 'Açık tema' : 'Koyu tema' }}
+      </button>
     </div>
     <div class="hd__main container">
       <AtomsIconButton label="Menüyü aç" class="hd__burger" @click="emit('openMenu')"><AtomsIcon name="menu" :size="24" /></AtomsIconButton>
@@ -45,20 +48,22 @@ const emit = defineEmits<{ search: [q: string]; pick: [path: string]; openCart: 
 </template>
 
 <style scoped>
-.hd { background: #fff; }
+.hd { background: var(--c-surface); }
 .hd__top { display: flex; justify-content: flex-end; gap: 20px; padding-top: 6px; padding-bottom: 2px; font-size: 11px; color: var(--c-text-2); }
 .hd__top a:hover { color: var(--c-primary); }
 .hd__main { display: flex; align-items: center; gap: 24px; padding-top: 10px; padding-bottom: 12px; }
 .hd__burger { display: none; }
 .hd__logo { flex: none; }
 .hd__search { flex: 1; max-width: 620px; margin: 0 auto; }
+.hd__theme { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.hd__theme:hover { color: var(--c-primary); }
 .hd__actions { display: flex; align-items: center; gap: 22px; flex: none; }
 .hd__act { display: flex; align-items: center; gap: 6px; border: 0; background: none; font: inherit; font-size: 13px; color: var(--c-text); cursor: pointer; padding: 6px 0; }
 .hd__act:hover { color: var(--c-primary); }
 .hd__ico { position: relative; display: inline-flex; }
 .hd__count { position: absolute; top: -7px; right: -9px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px; background: var(--c-primary); color: #fff; font-size: 11px; font-weight: 700; display: grid; place-items: center; }
 .hd__user { position: relative; }
-.hd__menu { display: none; position: absolute; top: 100%; right: -20px; z-index: 50; min-width: 220px; background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px 0; }
+.hd__menu { display: none; position: absolute; top: 100%; right: -20px; z-index: 50; min-width: 220px; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 8px 0; }
 .hd__user:hover .hd__menu, .hd__user:focus-within .hd__menu { display: flex; flex-direction: column; }
 .hd__menu a, .hd__menu button { padding: 9px 16px; font-size: 13px; text-align: left; border: 0; background: none; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px; }
 .hd__menu a:hover, .hd__menu button:hover { background: var(--c-primary-soft); color: var(--c-primary); }

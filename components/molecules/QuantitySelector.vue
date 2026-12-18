@@ -13,9 +13,9 @@ const set = (n: number): void => emit('update:modelValue', Math.min(props.max, M
 </template>
 
 <style scoped>
-.qs { display: inline-flex; align-items: center; border: 1px solid var(--c-border); border-radius: 20px; overflow: hidden; background: #fff; }
+.qs { display: inline-flex; align-items: center; border: 1px solid var(--c-border); border-radius: 20px; overflow: hidden; background: var(--c-surface); }
 .qs__btn { width: 32px; height: 32px; border: 0; background: none; color: var(--c-primary); cursor: pointer; display: grid; place-items: center; }
-.qs__btn:disabled { color: #ccc; cursor: not-allowed; }
+.qs__btn:disabled { color: var(--c-muted); cursor: not-allowed; }
 .qs__val { min-width: 28px; text-align: center; font-weight: 600; }
 .qs--sm .qs__btn { width: 28px; height: 28px; }
 </style>

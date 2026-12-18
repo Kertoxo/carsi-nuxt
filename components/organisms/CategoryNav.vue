@@ -32,14 +32,14 @@ const leave = (): void => { clearTimeout(t); hovered.value = null }
 </template>
 
 <style scoped>
-.cn { border-bottom: 1px solid var(--c-border); background: #fff; position: relative; }
+.cn { border-bottom: 1px solid var(--c-border); background: var(--c-surface); position: relative; }
 .cn__list { display: flex; list-style: none; margin: 0 auto; gap: 0; overflow-x: auto; scrollbar-width: none; }
 .cn__item { flex: none; }
 .cn__link { display: inline-flex; align-items: center; gap: 4px; padding: 10px 12px 12px; font-size: 13px; font-weight: 600; border-bottom: 2px solid transparent; white-space: nowrap; }
 .cn__link:hover, .cn__link--on { color: var(--c-primary); border-bottom-color: var(--c-primary); }
 .cn__item--hl { margin-left: auto; }
 .cn__flash { color: var(--c-primary); }
-.cn__mega { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: #fff; border-top: 1px solid var(--c-border); box-shadow: 0 12px 24px rgba(0,0,0,.08); }
+.cn__mega { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; background: var(--c-surface); border-top: 1px solid var(--c-border); box-shadow: 0 12px 24px rgba(0,0,0,.08); }
 .cn__mega-in { display: flex; gap: 40px; padding-top: 20px; padding-bottom: 24px; }
 .cn__col { display: flex; flex-direction: column; gap: 10px; min-width: 220px; }
 .cn__head { font-weight: 700; color: var(--c-primary); }

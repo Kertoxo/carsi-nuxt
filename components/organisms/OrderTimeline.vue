@@ -25,7 +25,7 @@ const steps = computed(() => {
 .ot__step { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; text-align: center; font-size: 13px; color: var(--c-text-2); }
 .ot__step + .ot__step::before { content: ''; position: absolute; top: 13px; right: 50%; width: 100%; height: 2px; background: var(--c-border); z-index: 0; }
 .ot__step--done + .ot__step--done::before { background: #0a8f45; }
-.ot__dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--c-border); background: #fff; display: grid; place-items: center; z-index: 1; }
+.ot__dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--c-border); background: var(--c-surface); display: grid; place-items: center; z-index: 1; }
 .ot__step--done .ot__dot { background: #0a8f45; border-color: #0a8f45; color: #fff; }
 .ot--cancel .ot__step--done:last-child .ot__dot { background: var(--c-danger); border-color: var(--c-danger); }
 .ot__step--done .ot__label { color: var(--c-text); font-weight: 600; }

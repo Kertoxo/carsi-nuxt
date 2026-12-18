@@ -46,13 +46,13 @@ const NuxtLinkCmp = resolveComponent('NuxtLink')
 .btn--primary:hover:not(:disabled) { background: var(--c-primary-dark); }
 .btn--secondary { background: var(--c-primary-soft); color: var(--c-primary); }
 .btn--secondary:hover:not(:disabled) { background: #fde6d4; }
-.btn--outline { background: #fff; color: var(--c-primary); border-color: var(--c-primary); }
+.btn--outline { background: var(--c-surface); color: var(--c-primary); border-color: var(--c-primary); }
 .btn--outline:hover:not(:disabled) { background: var(--c-primary-soft); }
 .btn--ghost { background: transparent; color: var(--c-text); border-color: var(--c-border); }
 .btn--ghost:hover:not(:disabled) { border-color: var(--c-primary); color: var(--c-primary); }
 .btn--link { background: none; color: var(--c-primary); padding-left: 0; padding-right: 0; }
 .btn--link:hover { text-decoration: underline; }
-.btn--danger { background: #fff; color: var(--c-danger); border-color: var(--c-danger); }
+.btn--danger { background: var(--c-surface); color: var(--c-danger); border-color: var(--c-danger); }
 .btn__spin { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 </style>

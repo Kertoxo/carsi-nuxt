@@ -19,7 +19,7 @@
 
 <style>
 /* Giriş / kayıt / şifre sayfalarının ortak kartı (sayfalar bu şablonda) */
-.auth-card { background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius-lg); overflow: hidden; }
+.auth-card { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-lg); overflow: hidden; }
 .auth-card__body { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
 .auth-card__title { margin: 0; font-size: 20px; text-align: center; }
 .auth-card__lead { margin: 0; color: var(--c-text-2); font-size: 14px; text-align: center; }

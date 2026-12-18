@@ -34,7 +34,7 @@ const out = computed(() => props.product.stock <= 0)
 </template>
 
 <style scoped>
-.pc { position: relative; display: flex; flex-direction: column; border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: #fff; overflow: hidden; transition: box-shadow .2s; height: 100%; }
+.pc { position: relative; display: flex; flex-direction: column; border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); overflow: hidden; transition: box-shadow .2s; height: 100%; }
 .pc:hover { box-shadow: 0 4px 16px rgba(0,0,0,.12); }
 .pc__media { position: relative; display: block; }
 .pc__badges { position: absolute; left: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }

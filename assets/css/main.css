@@ -9,6 +9,9 @@
   --c-border: #e6e6e6;
   --c-bg: #fff;
   --c-bg-2: #f5f5f5;
+  --c-surface: #fff;
+  --c-danger-soft: #fdeaea;
+  --c-success-soft: #e7f8ee;
   --c-success: #0bc15c;
   --c-danger: #d21313;
   --c-star: #ffc000;
@@ -16,8 +19,29 @@
   --radius-lg: 10px;
   --shadow: 0 2px 8px rgba(0, 0, 0, .08);
   --container: 1200px;
+  color-scheme: light;
   --font: 'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
+/* Koyu tema: <html data-theme="dark"> (çerez ile hatırlanır, SSR'da da uygulanır → yanıp sönme yok) */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --c-primary: #ff8a2b;
+  --c-primary-dark: #ffa257;
+  --c-primary-soft: #3a2714;
+  --c-text: #e8e8e8;
+  --c-text-2: #b3b3b3;
+  --c-muted: #8a8a8a;
+  --c-border: #34363b;
+  --c-bg: #141518;
+  --c-bg-2: #1c1d21;
+  --c-surface: #1f2024;
+  --c-danger: #ff6b6b;
+  --c-danger-soft: #3a1d1d;
+  --c-success-soft: #16301f;
+  --shadow: 0 2px 10px rgba(0, 0, 0, .5);
+}
+:root[data-theme='dark'] img { filter: brightness(.92); }
+
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body { font-family: var(--font); font-size: 14px; color: var(--c-text); background: var(--c-bg); -webkit-font-smoothing: antialiased; }

@@ -30,7 +30,7 @@ const emit = defineEmits<{ submit: [] }>()
 </template>
 
 <style scoped>
-.cs { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 18px; background: #fff; display: flex; flex-direction: column; gap: 12px; position: sticky; top: 16px; }
+.cs { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 18px; background: var(--c-surface); display: flex; flex-direction: column; gap: 12px; position: sticky; top: 16px; }
 .cs__title { font-size: 18px; margin: 0; }
 .cs__rows { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .cs__rows div { display: flex; justify-content: space-between; font-size: 14px; }

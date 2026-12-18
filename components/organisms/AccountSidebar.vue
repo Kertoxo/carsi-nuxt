@@ -28,7 +28,7 @@ const LINKS: { to: string; label: string; icon: IconName }[] = [
 </template>
 
 <style scoped>
-.as { border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: #fff; overflow: hidden; align-self: start; }
+.as { border: 1px solid var(--c-border); border-radius: var(--radius-lg); background: var(--c-surface); overflow: hidden; align-self: start; }
 .as__user { display: flex; align-items: center; gap: 12px; padding: 16px; border-bottom: 1px solid var(--c-border); }
 .as__user div { display: flex; flex-direction: column; min-width: 0; }
 .as__user small { color: var(--c-muted); }

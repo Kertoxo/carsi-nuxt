@@ -20,7 +20,7 @@ const emit = defineEmits<{ submit: [q: string]; focus: []; escape: []; arrow: [d
 
 <style scoped>
 .sb { position: relative; display: flex; align-items: center; width: 100%; background: var(--c-bg-2); border: 2px solid transparent; border-radius: var(--radius); transition: border-color .15s, background .15s; }
-.sb:focus-within { border-color: var(--c-primary); background: #fff; }
+.sb:focus-within { border-color: var(--c-primary); background: var(--c-surface); }
 .sb__input { flex: 1; height: 40px; padding: 0 14px; border: 0; background: transparent; font: inherit; font-size: 14px; outline: none; min-width: 0; }
 .sb__input::-webkit-search-cancel-button { display: none; }
 .sb__btn { border: 0; background: none; color: var(--c-primary); padding: 0 12px; height: 40px; cursor: pointer; }

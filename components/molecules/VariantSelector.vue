@@ -27,7 +27,7 @@ const pick = (g: string, o: string): void => { model.value = { ...model.value, [
 .vs__group legend { font-size: 14px; margin-bottom: 8px; color: var(--c-text-2); }
 .vs__group legend strong { color: var(--c-text); }
 .vs__opts { display: flex; flex-wrap: wrap; gap: 8px; }
-.vs__opt { min-width: 48px; padding: 8px 14px; border: 1px solid var(--c-border); background: #fff; border-radius: var(--radius); font: inherit; cursor: pointer; transition: border-color .15s; }
+.vs__opt { min-width: 48px; padding: 8px 14px; border: 1px solid var(--c-border); background: var(--c-surface); border-radius: var(--radius); font: inherit; cursor: pointer; transition: border-color .15s; }
 .vs__opt:hover { border-color: var(--c-primary); }
 .vs__opt--on { border-color: var(--c-primary); color: var(--c-primary); box-shadow: inset 0 0 0 1px var(--c-primary); font-weight: 600; }
 .vs__group--missing .vs__opt { border-color: var(--c-danger); }

@@ -60,7 +60,7 @@ useSeoMeta({ title: 'Sepetim', description: 'Sepetindeki ürünler, kampanya ind
 .cart__grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
 .cart__lines { display: flex; flex-direction: column; gap: 12px; }
 .cart__side { position: sticky; top: 16px; }
-.cart__warn { margin: 0; padding: 10px 14px; border-radius: var(--radius); background: #fdecec; color: var(--c-danger); display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.cart__warn { margin: 0; padding: 10px 14px; border-radius: var(--radius); background: var(--c-danger-soft); color: var(--c-danger); display: flex; gap: 8px; align-items: center; font-size: 14px; }
 .cart__load { display: grid; place-items: center; padding: 48px; }
 @media (max-width: 900px) { .cart__grid { grid-template-columns: 1fr; } .cart__side { position: static; } }
 </style>

@@ -89,10 +89,10 @@ const idx = (kind: 'p' | 'c' | 'b', i: number): number => {
 
 <style scoped>
 .sbx { position: relative; width: 100%; }
-.sbx__panel { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 60; background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius-lg); box-shadow: 0 12px 30px rgba(0,0,0,.12); padding: 12px; max-height: 70vh; overflow-y: auto; }
+.sbx__panel { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 60; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-lg); box-shadow: 0 12px 30px rgba(0,0,0,.12); padding: 12px; max-height: 70vh; overflow-y: auto; }
 .sbx__label { margin: 0 0 8px; font-weight: 700; font-size: 13px; }
 .sbx__chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.sbx__chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--c-border); border-radius: 18px; background: #fff; font: inherit; font-size: 13px; cursor: pointer; }
+.sbx__chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--c-border); border-radius: 18px; background: var(--c-surface); font: inherit; font-size: 13px; cursor: pointer; }
 .sbx__chip:hover, .sbx__chip--on { border-color: var(--c-primary); color: var(--c-primary); }
 .sbx__list { list-style: none; margin: 0; padding: 0; }
 .sbx__item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: none; border-radius: var(--radius); font: inherit; text-align: left; cursor: pointer; }

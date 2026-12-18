@@ -34,7 +34,7 @@ useSeoMeta({ title: 'Teslimat Adresi', description: 'Siparişin için teslimat a
 </template>
 
 <style scoped>
-.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: #fff; }
+.step { border: 1px solid var(--c-border); border-radius: var(--radius-lg); padding: 20px; background: var(--c-surface); }
 .step__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
 .step__head h1 { font-size: 20px; margin: 0; }
 .step__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }

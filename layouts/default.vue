@@ -13,6 +13,7 @@ const { user, ready, login, logout } = useAuth()
 const { count, quote, loading: quoteLoading, setQuantity, remove, refresh, add } = useCart()
 const { q, suggestions, popular, loading: suggestLoading } = useSearchSuggest()
 const toast = useToast()
+const { isDark, toggle: toggleTheme } = useTheme()
 const route = useRoute()
 const router = useRouter()
 
@@ -70,8 +71,8 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
     <a href="#main" class="skip">İçeriğe geç</a>
     <OrganismsHeader
       v-model:search="q" :user="user" :ready="ready" :cart-count="count" :fav-count="favorites.ids.length"
-      :suggestions="suggestions" :popular="popular" :suggest-loading="suggestLoading"
-      @search="onSearch" @pick="onPick" @open-cart="openCart" @open-menu="ui.openDrawer('mobileMenu')" @login="ui.openModal('login')" @logout="logout"
+      :suggestions="suggestions" :popular="popular" :suggest-loading="suggestLoading" :dark="isDark"
+      @search="onSearch" @pick="onPick" @open-cart="openCart" @open-menu="ui.openDrawer('mobileMenu')" @login="ui.openModal('login')" @logout="logout" @toggle-theme="toggleTheme"
     />
     <OrganismsCategoryNav :categories="catalog.categories" />
     <main id="main" class="site__main">
@@ -98,10 +99,10 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
 </template>
 
 <style scoped>
-.site { min-height: 100vh; display: flex; flex-direction: column; background: #fff; }
+.site { min-height: 100vh; display: flex; flex-direction: column; background: var(--c-surface); }
 .site__main { flex: 1; }
 .site__reg { text-align: center; margin: 16px 0 0; font-size: 14px; }
 .site__reg a { color: var(--c-primary); font-weight: 700; }
 .skip { position: absolute; left: -9999px; top: 0; }
-.skip:focus { left: 8px; top: 8px; z-index: 3000; background: #fff; padding: 8px 12px; border-radius: var(--radius); box-shadow: var(--shadow); }
+.skip:focus { left: 8px; top: 8px; z-index: 3000; background: var(--c-surface); padding: 8px 12px; border-radius: var(--radius); box-shadow: var(--shadow); }
 </style>

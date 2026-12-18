@@ -50,8 +50,8 @@ onBeforeUnmount(() => { if (import.meta.client) { document.body.style.overflow =
 
 <style scoped>
 .dlg { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.5); display: grid; place-items: center; padding: 16px; }
-.dlg__panel { width: 100%; max-height: calc(100vh - 32px); overflow: auto; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
-.dlg__head { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--c-border); position: sticky; top: 0; background: #fff; z-index: 1; }
+.dlg__panel { width: 100%; max-height: calc(100vh - 32px); overflow: auto; background: var(--c-surface); border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.dlg__head { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--c-border); position: sticky; top: 0; background: var(--c-surface); z-index: 1; }
 .dlg__title { font-size: 17px; margin: 0; }
 .dlg__body { padding: 18px; }
 .dlg-enter-active, .dlg-leave-active { transition: opacity .2s; }
