@@ -95,3 +95,30 @@ gereksinim yorumu, doğrulama ve son karar öğrenciye (Mert Ali Akpınar) aitti
 - **Komutlar:** `npm run typecheck`, `nuxt build`, `nuxt generate` — üçü de başarılı (generate 371 rota üretti).
 - **Doğrulama:** Production sunucusunda 15 sayfa Playwright ile gezildi (masaüstü + 390 px mobil): konsolda
   hydration uyarısı yok; olmayan adres gerçek **404** durum kodu döndürüyor.
+
+## 13 · 2026-12-20 · Claude · Eski projedeki ekstraların taşınması
+- **İstem:** "Eski projedeki özellikler de olsun (çark, karşılaştırma, koyu mod, testler…)."
+- **Çıktı:** Vitest (86 test), koyu tema, ürün karşılaştırma, şans çarkı + kişisel kuponlar.
+- **Değerlendirme:** Eski projede çark sonucu ve kupon SQLite'taydı. Yeni mimaride çark sonucunu yine **sunucu** belirliyor
+  (`crypto.randomInt`). "Günde bir" kuralı Firestore transaction'ıyla, kuponun tek kullanımlık olması da
+  **ön koşullu yazmayla** (`lastUpdateTime`) korunuyor. Aynı kuponla iki eşzamanlı sipariş verilemez.
+- **Düzeltme:** Ajanın ilk koyu tema denemesinde logo, slider düğmesi ve görsel yer tutucuları koyu zeminde kayboldu.
+  Ekran görüntüsüyle fark edildi; sabit renkler tema değişkenlerine taşındı.
+- **Düzeltme:** Bileşen testlerinde `Object.assign(globalThis, vue)` Vue'nun `Text`/`Comment` dışa aktarımlarıyla
+  happy-dom'un DOM sınıflarını ezdi ve tüm testler çöktü. Yalnızca kullanılan Vue API'leri global yapıldı.
+
+## 14 · 2026-12-20 · Claude · Lighthouse ölçümü ve performans
+- **İlk ölçüm (mobil):** performans 40–50. Sebepler: Firebase SDK ilk pakette (841 KB JS), her ikon için satır içi
+  SVG (ana sayfada 807 SVG, 190 KB HTML), 25 ayrı CSS dosyası, sıkıştırılmamış HTML.
+- **Yapılanlar:** Firebase dinamik `import()` ile tembel yükleniyor (ilk JS 256 KB). SVG sprite + `<use>` kullanılıyor,
+  salt okunur yıldızlar metinle çiziliyor. Tek CSS dosyası, Firebase parçalarına prefetch yok, statik dosyalar ve SSR
+  HTML brotli/gzip ile sıkıştırılıyor.
+- **Sonuç:** Masaüstü performans 98–99, mobil (yavaş 4G benzetimi) 71–78, statik sayfalar 92. Erişilebilirlik 96–100,
+  en iyi uygulamalar 100, SEO 100 (arama sayfası bilerek `noindex`).
+- **Yakalanan hata:** HTML sıkıştırma eklentisi, Nuxt'un hata sayfasını ürettiği iç isteği (`/__nuxt_error`) de
+  sıkıştırınca 404 sayfası açılmaz hâle geldi (tarayıcı bekleyip kaldı). Playwright testinde fark edildi, iç istek hariç tutuldu.
+
+## 15 · 2026-12-20 · Claude · Erişilebilirlik ve marka rengi
+- **Bulgu:** Trendyol turuncusu (#f27a1a) beyaz zeminde metin olarak 2,77:1 kontrast veriyor (WCAG AA için 4,5 gerekir).
+- **Karar (benim):** Marka turuncusu dolgu, kenar ve düğmelerde kalsın. Metinde koyu turuncu (#b04f05, 5,3:1) kullanılsın.
+  Turuncu düğme üstündeki beyaz yazı Trendyol'daki gibi bırakıldı; bilinen ve gerekçeli tek kontrast uyarısı bu.

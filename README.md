@@ -216,7 +216,19 @@ npm test     # 86 test
 | `api` | Express uçları gerçek portta: filtre/sıralama/sayfalama, hata kodları, istemci fiyatının yok sayılması, yetkisiz sipariş/yorum/çark |
 | `components` | Atom/molecule/organism bileşenleri (happy-dom). Giriş formu store'suz "kapalı kutu" olarak test edilir |
 
-## 9. Bilinen eksikler
+## 9. Lighthouse (üretim derlemesi, yerel)
+
+| Sayfa | Performans (masaüstü) | Performans (mobil, yavaş 4G) | Erişilebilirlik | En iyi uygulamalar | SEO |
+|---|---|---|---|---|---|
+| Ana sayfa | 99 | 71 | 96 | 100 | 100 |
+| Ürün detayı | 98 | 78 | 96 | 100 | 100 |
+| Kategori | 98 | 77 | 96 | 100 | 100 |
+| Hakkımızda (SSG) | — | 92 | 100 | 100 | 100 |
+
+Ürün görselleri ölçümde engellendi, çünkü dış kaynak (Unsplash). Erişilebilirlikteki tek uyarı, marka turuncusu düğme üstündeki
+beyaz yazının kontrastı. Bu bilinçli bir tercih, `AI-LOG.md` 15. kayıtta gerekçesi var.
+
+## 10. Bilinen eksikler
 
 - Ürün fotoğrafları Unsplash bağlantısıdır. İnternet yoksa yer tutucu görünür.
 - Ödeme gerçek değildir (demo). Kart doğrulaması yalnızca biçim ve Luhn kontrolüdür.
@@ -225,7 +237,7 @@ npm test     # 86 test
 - Sipariş durumu otomatik ilerlemez (kargoya verildi / teslim edildi). Yönetim paneli bu sürümde yok.
 - Yayına alma (deploy) yapılmadı.
 
-## 10. Yapay zekâ kullanımı
+## 11. Yapay zekâ kullanımı
 
 Bu proje Claude (Anthropic) kodlama ajanıyla geliştirildi. Ajan kuralları `AGENTS.md` dosyasında, önemli istemler, hatalar ve
 düzeltmeler `AI-LOG.md` dosyasındadır. Gizli anahtarlar ajana verilmedi.
