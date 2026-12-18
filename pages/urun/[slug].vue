@@ -24,6 +24,7 @@ const { user } = useAuth()
 const { ids: favIds, toggle: toggleFav } = useFavorites()
 const { add, addFromCard } = useCart()
 const toast = useToast()
+const { ids: compareIds, toggle: toggleCompare } = useCompare()
 
 const tab = ref<'info' | 'specs' | 'reviews'>('info')
 const adding = ref(false)
@@ -92,7 +93,7 @@ const onCardAdd = (s: ProductSummary): Promise<void> => addFromCard(s)
     <MoleculesBreadcrumb :items="crumbs" />
     <div class="pd__top">
       <OrganismsProductGallery :images="product.images" :name="product.name" :badge="product.campaign?.badge ?? null" />
-      <OrganismsProductBuyBox :product="product" :favorite="favIds.includes(product.id)" :adding="adding" @add="onAdd" @favorite="toggleFav(product.id)" @reviews="goReviews" />
+      <OrganismsProductBuyBox :product="product" :favorite="favIds.includes(product.id)" :adding="adding" :comparing="compareIds.includes(product.id)" @add="onAdd" @compare="toggleCompare(product.id)" @favorite="toggleFav(product.id)" @reviews="goReviews" />
     </div>
     <div id="urun-sekmeler">
       <OrganismsProductTabs :description="product.description" :specs="product.specs" :review-count="product.reviewCount + reviews.length" :active="tab" @change="tab = $event">

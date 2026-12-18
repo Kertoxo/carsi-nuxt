@@ -64,6 +64,7 @@ export default defineNuxtConfig({
     '/urun/**': {},
     '/arama': {},
     '/marka/**': {},
+    '/karsilastir': {},
     '/kampanyalar': {},
     '/kampanya/**': {},
 

@@ -14,6 +14,15 @@ const { count, quote, loading: quoteLoading, setQuantity, remove, refresh, add }
 const { q, suggestions, popular, loading: suggestLoading } = useSearchSuggest()
 const toast = useToast()
 const { isDark, toggle: toggleTheme } = useTheme()
+
+// --- Karşılaştırma çubuğu ---
+const compare = useCompare()
+const { byIds } = useProducts()
+const { data: compareProducts } = byIds(compare.ids, 'compare-bar')
+// Liste tarayıcıda tutulduğu için yalnızca mount sonrası gösterilir (SSR ile hydration farkı olmasın)
+const mounted = ref(false)
+onMounted(() => { mounted.value = true })
+const showCompare = computed(() => mounted.value && compare.ids.value.length > 0 && route.path !== '/karsilastir')
 const route = useRoute()
 const router = useRouter()
 
@@ -67,7 +76,7 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
 </script>
 
 <template>
-  <div class="site">
+  <div class="site" :class="{ 'site--cmp': showCompare }">
     <a href="#main" class="skip">İçeriğe geç</a>
     <OrganismsHeader
       v-model:search="q" :user="user" :ready="ready" :cart-count="count" :fav-count="favorites.ids.length"
@@ -93,12 +102,18 @@ async function onSaveAddress(a: AddressInput): Promise<void> {
       <MoleculesDialog :open="ui.modal === 'address'" :title="ui.editingAddress ? 'Adresi Düzenle' : 'Yeni Adres Ekle'" width="620px" @close="ui.closeModal">
         <OrganismsAddressForm :key="ui.editingAddress?.id ?? 'new'" :address="ui.editingAddress" :loading="addrLoading" @save="onSaveAddress" @cancel="ui.closeModal" />
       </MoleculesDialog>
+      <OrganismsCompareBar
+        v-if="showCompare" :products="(compareProducts ?? []).filter((p) => compare.ids.value.includes(p.id))" :max="COMPARE_MAX" :link="compare.link.value"
+        @remove="compare.remove" @clear="compare.clear"
+      />
       <OrganismsToastStack :toasts="ui.toasts" @close="ui.dismiss" />
     </ClientOnly>
   </div>
 </template>
 
 <style scoped>
+.site--cmp { padding-bottom: 72px; }
+.site--cmp :deep(.tst) { bottom: 84px; }
 .site { min-height: 100vh; display: flex; flex-direction: column; background: var(--c-surface); }
 .site__main { flex: 1; }
 .site__reg { text-align: center; margin: 16px 0 0; font-size: 14px; }
