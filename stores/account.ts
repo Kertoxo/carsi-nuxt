@@ -1,6 +1,6 @@
 // Hesap verileri: adresler (users/{uid}/addresses), siparişler (orders, yalnızca okunur), yorumlar (reviews).
 import {
-  addDoc, collection, deleteDoc, doc, getDocs, orderBy, query, setDoc, where, writeBatch
+  addDoc, collection, deleteDoc, doc, getDoc, getDocs, orderBy, query, setDoc, where, writeBatch
 } from 'firebase/firestore'
 import type { Address, AddressInput, Order, Review, ReviewInput } from '~/types/user'
 
@@ -56,6 +56,17 @@ export const useAccountStore = defineStore('account', () => {
     }
   }
 
+  /** Tek sipariş: önce bellekte, yoksa Firestore'dan (kurallar yalnızca sahibine okuma izni verir) */
+  async function getOrder(id: string): Promise<Order | null> {
+    const cached = orders.value.find((o) => o.id === id)
+    if (cached) return cached
+    const { db, uid } = fb()
+    const snap = await getDoc(doc(db, 'orders', id))
+    if (!snap.exists()) return null
+    const o = snap.data() as Order
+    return o.uid === uid ? o : null
+  }
+
   const replaceOrder = (o: Order): void => {
     orders.value = orders.value.some((x) => x.id === o.id) ? orders.value.map((x) => (x.id === o.id ? o : x)) : [o, ...orders.value]
   }
@@ -97,5 +108,5 @@ export const useAccountStore = defineStore('account', () => {
     reviews.value = []
   }
 
-  return { addresses, orders, reviews, loading, loadAddresses, saveAddress, removeAddress, loadOrders, replaceOrder, loadReviews, addReview, canReview, removeReview, reset }
+  return { addresses, orders, reviews, loading, loadAddresses, saveAddress, removeAddress, loadOrders, getOrder, replaceOrder, loadReviews, addReview, canReview, removeReview, reset }
 })
