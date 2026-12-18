@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type {
-  Banner, Brand, Campaign, Category, Coupon, FaqItem, ProductRecord, ShippingOption, StaticPage
+  Banner, Brand, Campaign, Category, Coupon, FaqItem, WheelConfig, ProductRecord, ShippingOption, StaticPage
 } from '../../types/catalog'
 
 const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'data')
@@ -22,7 +22,8 @@ export const db = {
   coupons: load<Coupon[]>('coupons.json'),
   shipping: load<ShippingOption[]>('shipping.json'),
   pages: load<Record<string, StaticPage>>('pages.json'),
-  faq: load<FaqItem[]>('faq.json')
+  faq: load<FaqItem[]>('faq.json'),
+  wheel: load<WheelConfig>('wheel.json')
 }
 
 export const brandById = new Map(db.brands.map((b) => [b.id, b]))

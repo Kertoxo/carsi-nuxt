@@ -1,0 +1,105 @@
+{
+  "daysValid": 7,
+  "slices": [
+    {
+      "id": "p5",
+      "label": "%5",
+      "sub": "indirim",
+      "color": "#f27a1a",
+      "weight": 22,
+      "reward": {
+        "title": "Çark: %5 indirim",
+        "type": "percent",
+        "value": 5,
+        "maxDiscount": 100,
+        "minTotal": 200
+      }
+    },
+    {
+      "id": "none1",
+      "label": "Tekrar",
+      "sub": "dene",
+      "color": "#ececec",
+      "text": "#555",
+      "weight": 10,
+      "reward": null
+    },
+    {
+      "id": "ship",
+      "label": "Kargo",
+      "sub": "bedava",
+      "color": "#0a8f45",
+      "weight": 18,
+      "reward": {
+        "title": "Çark: kargo bedava",
+        "type": "shipping",
+        "value": 0,
+        "minTotal": 0
+      }
+    },
+    {
+      "id": "a25",
+      "label": "25 TL",
+      "sub": "indirim",
+      "color": "#1e63c4",
+      "weight": 14,
+      "reward": {
+        "title": "Çark: 25 TL indirim",
+        "type": "amount",
+        "value": 25,
+        "minTotal": 250
+      }
+    },
+    {
+      "id": "p10",
+      "label": "%10",
+      "sub": "indirim",
+      "color": "#d96b12",
+      "weight": 12,
+      "reward": {
+        "title": "Çark: %10 indirim",
+        "type": "percent",
+        "value": 10,
+        "maxDiscount": 200,
+        "minTotal": 400
+      }
+    },
+    {
+      "id": "none2",
+      "label": "Tekrar",
+      "sub": "dene",
+      "color": "#ececec",
+      "text": "#555",
+      "weight": 10,
+      "reward": null
+    },
+    {
+      "id": "a50",
+      "label": "50 TL",
+      "sub": "indirim",
+      "color": "#6b46c1",
+      "weight": 10,
+      "reward": {
+        "title": "Çark: 50 TL indirim",
+        "type": "amount",
+        "value": 50,
+        "minTotal": 500
+      }
+    },
+    {
+      "id": "p15",
+      "label": "%15",
+      "sub": "BÜYÜK ÖDÜL",
+      "color": "#ffc000",
+      "text": "#3a2600",
+      "weight": 4,
+      "reward": {
+        "title": "Çark: %15 büyük ödül",
+        "type": "percent",
+        "value": 15,
+        "maxDiscount": 300,
+        "minTotal": 600
+      }
+    }
+  ]
+}

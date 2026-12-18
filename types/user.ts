@@ -1,5 +1,6 @@
 // Kullanıcıya özel veriler — Firebase (Authentication + Firestore).
 import type { CartLineInput, QuoteLine } from './api'
+import type { Coupon, WheelSlice } from './catalog'
 
 /** Firestore: users/{uid} */
 export interface UserProfile {
@@ -105,3 +106,29 @@ export interface Review {
 
 /** İstemcinin gönderdiği değerlendirme; ürün adı ve yazar sunucuda eklenir */
 export type ReviewInput = Pick<Review, 'productId' | 'rating' | 'text'>
+
+/** Firestore: coupons/{code} — çarktan kazanılan, yalnızca sahibinin kullanabildiği kupon (sunucu yazar) */
+export interface PersonalCoupon extends Coupon {
+  uid: string
+  createdAt: string
+  expiresAt: string
+  used: boolean
+  usedOrderId: string | null
+}
+
+/** GET /api/wheel */
+export interface WheelState {
+  slices: WheelSlice[]
+  daysValid: number
+  /** null: giriş yapılmamış */
+  canSpin: boolean | null
+  nextSpinAt: string | null
+}
+
+/** POST /api/wheel/spin */
+export interface SpinResult {
+  index: number
+  slice: WheelSlice
+  coupon: PersonalCoupon | null
+  nextSpinAt: string
+}

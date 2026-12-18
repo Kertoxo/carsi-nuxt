@@ -22,6 +22,7 @@ export type ApiErrorCode =
   | 'OUT_OF_STOCK'
   | 'PRICE_CHANGED'
   | 'COUPON_INVALID'
+  | 'RATE_LIMIT'
   | 'CONFIG'
   | 'INTERNAL'
 

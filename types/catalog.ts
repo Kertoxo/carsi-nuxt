@@ -167,3 +167,19 @@ export interface Coupon {
   start?: string
   end?: string
 }
+
+/** Şans çarkı dilimi (görünüşte eşit, olasılık = weight / toplam ağırlık) */
+export interface WheelSlice {
+  id: string
+  label: string
+  sub: string
+  color: string
+  text?: string
+  weight: number
+  reward: Omit<Coupon, 'code'> | null
+}
+
+export interface WheelConfig {
+  daysValid: number
+  slices: WheelSlice[]
+}

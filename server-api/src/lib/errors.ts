@@ -9,6 +9,7 @@ const STATUS: Record<ApiErrorCode, number> = {
   OUT_OF_STOCK: 409,
   PRICE_CHANGED: 409,
   COUPON_INVALID: 422,
+  RATE_LIMIT: 429,
   CONFIG: 503,
   INTERNAL: 500
 }
