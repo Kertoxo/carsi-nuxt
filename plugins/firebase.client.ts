@@ -10,7 +10,9 @@ export interface FirebaseServices {
   db: Firestore
 }
 
-export default defineNuxtPlugin(() => {
+export default defineNuxtPlugin({
+  name: 'firebase',
+  setup() {
   const config = useRuntimeConfig().public
   const fb = config.firebase
   let services: FirebaseServices | null = null
@@ -29,4 +31,5 @@ export default defineNuxtPlugin(() => {
   }
 
   return { provide: { firebase: services } }
+  }
 })
