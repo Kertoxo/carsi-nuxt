@@ -24,7 +24,7 @@ const emit = defineEmits<{ submit: [] }>()
     <template v-else>
       <AtomsSkeleton v-for="i in 4" :key="i" height="18px" style="margin: 10px 0" />
     </template>
-    <AtomsButton block size="lg" :disabled="ctaDisabled || loading || !quote" :loading="ctaLoading" @click="emit('submit')">{{ cta }}</AtomsButton>
+    <AtomsButton v-if="cta" block size="lg" :disabled="ctaDisabled || loading || !quote" :loading="ctaLoading" @click="emit('submit')">{{ cta }}</AtomsButton>
     <p class="cs__secure"><AtomsIcon name="lock" :size="13" /> Fiyatlar sunucuda doğrulanır</p>
   </aside>
 </template>
