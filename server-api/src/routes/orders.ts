@@ -4,7 +4,7 @@
 import { Router } from 'express'
 import type { ApiResponse, CartLineInput, Quote } from '../../../types/api'
 import type { AddressInput, Order } from '../../../types/user'
-import { productById } from '../data'
+import { db, productById } from '../data'
 import { adminDb, verifyUser } from '../firebase'
 import { HttpError } from '../lib/errors'
 import { MAX_QTY, quote } from '../lib/quote'
@@ -108,7 +108,7 @@ orders.post('/orders', async (req, res) => {
     couponDiscount: q.couponDiscount,
     couponCode: q.coupon?.code ?? null,
     shippingFee: q.shippingFee,
-    shippingName: ship,
+    shippingName: db.shipping.find((s) => s.id === ship)?.name ?? ship,
     total: q.total,
     address,
     payment: { method: 'kart', cardLast4, installments },
