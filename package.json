@@ -11,7 +11,11 @@
     "typecheck": "nuxt typecheck",
     "postinstall": "nuxt prepare",
     "api:typecheck": "tsc -p server-api",
-    "dev:all": "concurrently -n api,web -c blue,green \"npm:api\" \"npm:dev\""
+    "dev:all": "concurrently -n api,web -c blue,green \"npm:api\" \"npm:dev\"",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:api": "vitest run --project api",
+    "test:components": "vitest run --project components"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
