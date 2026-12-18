@@ -1,0 +1,35 @@
+[
+ {
+  "id": "standart",
+  "name": "Standart Teslimat",
+  "description": "2-4 iş günü içinde kargoda",
+  "price": 39.99,
+  "freeOver": 400,
+  "etaDays": [
+   2,
+   4
+  ]
+ },
+ {
+  "id": "hizli",
+  "name": "Hızlı Teslimat",
+  "description": "Yarın kargoda",
+  "price": 69.99,
+  "freeOver": null,
+  "etaDays": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "magaza",
+  "name": "Teslimat Noktasından Al",
+  "description": "Size en yakın teslimat noktası",
+  "price": 19.99,
+  "freeOver": 250,
+  "etaDays": [
+   2,
+   5
+  ]
+ }
+]

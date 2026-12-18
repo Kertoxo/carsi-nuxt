@@ -1,0 +1,88 @@
+{
+ "hakkimizda": {
+  "title": "Hakkımızda",
+  "description": "Çarşı kimdir, ne yapar?",
+  "sections": [
+   {
+    "heading": "Biz kimiz?",
+    "body": "Çarşı; moda, elektronik, ev ve süpermarket kategorilerinde binlerce ürünü tek çatı altında buluşturan bir e-ticaret platformu örneğidir. Bu metin eğitim amaçlı bir proje için yazılmış örnek içeriktir; gerçek bir şirketi temsil etmez."
+   },
+   {
+    "heading": "Misyonumuz",
+    "body": "Doğru ürünü, doğru fiyata ve hızlı teslimatla müşterilerimize ulaştırmak."
+   },
+   {
+    "heading": "Rakamlarla Çarşı",
+    "body": "11 ana kategori, 30'dan fazla marka ve 120 ürünle büyüyen bir katalog."
+   }
+  ]
+ },
+ "gizlilik-politikasi": {
+  "title": "Gizlilik Politikası",
+  "description": "Kişisel verilerin korunması",
+  "sections": [
+   {
+    "heading": "Toplanan veriler",
+    "body": "Üyelik sırasında ad, e-posta ve teslimat adresi bilgileri alınır. Kart bilgilerinin yalnızca son 4 hanesi saklanır. Bu metin eğitim amaçlı bir proje için yazılmış örnek içeriktir; gerçek bir şirketi temsil etmez."
+   },
+   {
+    "heading": "Verilerin kullanımı",
+    "body": "Veriler yalnızca sipariş teslimi ve hesap yönetimi için kullanılır, üçüncü kişilerle paylaşılmaz."
+   },
+   {
+    "heading": "Haklarınız",
+    "body": "Hesabım sayfasından bilgilerinizi güncelleyebilir, hesabınızın silinmesini talep edebilirsiniz."
+   }
+  ]
+ },
+ "iade-kosullari": {
+  "title": "İade ve Değişim Koşulları",
+  "description": "Kolay iade",
+  "sections": [
+   {
+    "heading": "15 gün içinde ücretsiz iade",
+    "body": "Teslim aldığınız ürünü 15 gün içinde, kullanılmamış olması şartıyla iade edebilirsiniz. Bu metin eğitim amaçlı bir proje için yazılmış örnek içeriktir; gerçek bir şirketi temsil etmez."
+   },
+   {
+    "heading": "İade edilemeyen ürünler",
+    "body": "Gıda ürünleri, açılmış kozmetik ürünleri ve kişiye özel üretilen ürünler hijyen nedeniyle iade edilemez."
+   },
+   {
+    "heading": "Para iadesi",
+    "body": "İade onaylandıktan sonra ödeme 3-7 iş günü içinde kartınıza yansır."
+   }
+  ]
+ },
+ "kullanim-kosullari": {
+  "title": "Kullanım Koşulları",
+  "description": "Site kullanım sözleşmesi",
+  "sections": [
+   {
+    "heading": "Taraflar",
+    "body": "Bu sözleşme Çarşı ile siteyi kullanan üye arasında geçerlidir. Bu metin eğitim amaçlı bir proje için yazılmış örnek içeriktir; gerçek bir şirketi temsil etmez."
+   },
+   {
+    "heading": "Üyelik",
+    "body": "Üye, verdiği bilgilerin doğru olduğunu kabul eder; hesabının güvenliğinden kendisi sorumludur."
+   },
+   {
+    "heading": "Fiyatlar",
+    "body": "Sitede gösterilen fiyatlar KDV dahildir. Kampanyalı fiyatlar kampanya süresince geçerlidir."
+   }
+  ]
+ },
+ "iletisim": {
+  "title": "İletişim",
+  "description": "Bize ulaşın",
+  "sections": [
+   {
+    "heading": "Müşteri hizmetleri",
+    "body": "Haftanın her günü 08:00–24:00 arası destek veriyoruz. E-posta: destek@carsi.test"
+   },
+   {
+    "heading": "Adres",
+    "body": "Çarşı Teknoloji (örnek adres) — Yalova Üniversitesi Teknokent, Yalova"
+   }
+  ]
+ }
+}

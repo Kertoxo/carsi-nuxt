@@ -1,0 +1,264 @@
+[
+ {
+  "id": "kadin",
+  "slug": "kadin",
+  "name": "Kadın",
+  "order": 1,
+  "subcategories": [
+   {
+    "slug": "giyim",
+    "name": "Giyim"
+   },
+   {
+    "slug": "tisort",
+    "name": "Tişört"
+   },
+   {
+    "slug": "sweatshirt",
+    "name": "Sweatshirt"
+   },
+   {
+    "slug": "mont-kaban",
+    "name": "Mont & Kaban"
+   }
+  ],
+  "productCount": 8,
+  "image": "https://images.unsplash.com/photo-1561778233-89714b6f2033?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "erkek",
+  "slug": "erkek",
+  "name": "Erkek",
+  "order": 2,
+  "subcategories": [
+   {
+    "slug": "giyim",
+    "name": "Giyim"
+   },
+   {
+    "slug": "tisort",
+    "name": "Tişört"
+   },
+   {
+    "slug": "pantolon",
+    "name": "Pantolon"
+   },
+   {
+    "slug": "gomlek",
+    "name": "Gömlek"
+   }
+  ],
+  "productCount": 9,
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "anne-cocuk",
+  "slug": "anne-cocuk",
+  "name": "Anne & Çocuk",
+  "order": 3,
+  "subcategories": [
+   {
+    "slug": "oyuncak",
+    "name": "Oyuncak"
+   },
+   {
+    "slug": "kutu-oyunu",
+    "name": "Kutu Oyunu"
+   },
+   {
+    "slug": "puzzle",
+    "name": "Puzzle"
+   }
+  ],
+  "productCount": 10,
+  "image": "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "ev-yasam",
+  "slug": "ev-yasam",
+  "name": "Ev & Yaşam",
+  "order": 4,
+  "subcategories": [
+   {
+    "slug": "mutfak",
+    "name": "Mutfak"
+   },
+   {
+    "slug": "ev-tekstili",
+    "name": "Ev Tekstili"
+   },
+   {
+    "slug": "aydinlatma",
+    "name": "Aydınlatma"
+   },
+   {
+    "slug": "dekorasyon",
+    "name": "Dekorasyon"
+   }
+  ],
+  "productCount": 19,
+  "image": "https://images.unsplash.com/photo-1566346289644-4e9c3dce657d?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "supermarket",
+  "slug": "supermarket",
+  "name": "Süpermarket",
+  "order": 5,
+  "subcategories": [
+   {
+    "slug": "kahve",
+    "name": "Kahve"
+   },
+   {
+    "slug": "kahvaltilik",
+    "name": "Kahvaltılık"
+   },
+   {
+    "slug": "yag",
+    "name": "Yağ"
+   },
+   {
+    "slug": "tatli",
+    "name": "Tatlı"
+   },
+   {
+    "slug": "hazir-yemek",
+    "name": "Hazır Yemek"
+   }
+  ],
+  "productCount": 17,
+  "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "kozmetik",
+  "slug": "kozmetik",
+  "name": "Kozmetik",
+  "order": 6,
+  "subcategories": [
+   {
+    "slug": "cilt-bakimi",
+    "name": "Cilt Bakımı"
+   },
+   {
+    "slug": "parfum",
+    "name": "Parfüm"
+   },
+   {
+    "slug": "gunes-bakimi",
+    "name": "Güneş Bakımı"
+   },
+   {
+    "slug": "kisisel-bakim",
+    "name": "Kişisel Bakım"
+   }
+  ],
+  "productCount": 14,
+  "image": "https://images.unsplash.com/photo-1763503834047-ac85c4105c0b?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "ayakkabi-canta",
+  "slug": "ayakkabi-canta",
+  "name": "Ayakkabı & Çanta",
+  "order": 7,
+  "subcategories": [
+   {
+    "slug": "sneaker",
+    "name": "Sneaker"
+   },
+   {
+    "slug": "gunluk-ayakkabi",
+    "name": "Günlük Ayakkabı"
+   }
+  ],
+  "productCount": 3,
+  "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "elektronik",
+  "slug": "elektronik",
+  "name": "Elektronik",
+  "order": 8,
+  "subcategories": [
+   {
+    "slug": "telefon",
+    "name": "Telefon"
+   },
+   {
+    "slug": "kulaklik",
+    "name": "Kulaklık"
+   },
+   {
+    "slug": "bilgisayar-aksesuari",
+    "name": "Bilgisayar Aksesuarı"
+   },
+   {
+    "slug": "hoparlor",
+    "name": "Hoparlör"
+   },
+   {
+    "slug": "powerbank",
+    "name": "Powerbank"
+   }
+  ],
+  "productCount": 21,
+  "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "saat-aksesuar",
+  "slug": "saat-aksesuar",
+  "name": "Saat & Aksesuar",
+  "order": 9,
+  "subcategories": [
+   {
+    "slug": "akilli-saat",
+    "name": "Akıllı Saat"
+   },
+   {
+    "slug": "akilli-bileklik",
+    "name": "Akıllı Bileklik"
+   },
+   {
+    "slug": "sapka-bere",
+    "name": "Şapka & Bere"
+   }
+  ],
+  "productCount": 7,
+  "image": "https://images.unsplash.com/photo-1618354691792-d1d42acfd860?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "spor-outdoor",
+  "slug": "spor-outdoor",
+  "name": "Spor & Outdoor",
+  "order": 10,
+  "subcategories": [
+   {
+    "slug": "kosu",
+    "name": "Koşu"
+   },
+   {
+    "slug": "outdoor-giyim",
+    "name": "Outdoor Giyim"
+   }
+  ],
+  "productCount": 6,
+  "image": "https://images.unsplash.com/photo-1706765779494-2705542ebe74?auto=format&fit=crop&w=600&q=70"
+ },
+ {
+  "id": "kitap-kirtasiye",
+  "slug": "kitap-kirtasiye",
+  "name": "Kitap & Kırtasiye",
+  "order": 11,
+  "subcategories": [
+   {
+    "slug": "kitap",
+    "name": "Kitap"
+   },
+   {
+    "slug": "defter",
+    "name": "Defter"
+   }
+  ],
+  "productCount": 8,
+  "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=600&q=70"
+ }
+]

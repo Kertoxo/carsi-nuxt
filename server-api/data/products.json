@@ -1,0 +1,7657 @@
+[
+ {
+  "id": 1,
+  "slug": "oversize-pamuklu-tisort",
+  "name": "Oversize Pamuklu Tişört",
+  "brandId": "kuzey",
+  "categoryId": "erkek",
+  "subcategory": "Tişört",
+  "price": 249.9,
+  "oldPrice": 399.9,
+  "images": [
+   "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 1284,
+  "stock": 120,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.4,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz",
+     "Haki"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%100 Pamuk",
+   "Kalıp": "Oversize",
+   "Yaka": "Bisiklet yaka"
+  },
+  "description": "Yumuşak dokulu, yıkamada çekme yapmayan %100 pamuklu oversize tişört.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-02-02",
+  "soldCount": 3852,
+  "sampleReviews": [
+   {
+    "id": "r1-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-02-04"
+   },
+   {
+    "id": "r1-1",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-07-05"
+   },
+   {
+    "id": "r1-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-01-06"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "slim-fit-kot-pantolon",
+  "name": "Slim Fit Kot Pantolon",
+  "brandId": "denimci",
+  "categoryId": "erkek",
+  "subcategory": "Pantolon",
+  "price": 649.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1714143136372-ddaf8b606da7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 842,
+  "stock": 60,
+  "seller": "Denimci Resmi",
+  "sellerRating": 8.6,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "28",
+     "30",
+     "32",
+     "34",
+     "36"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%98 Pamuk %2 Elastan",
+   "Kalıp": "Slim fit",
+   "Bel": "Normal bel"
+  },
+  "description": "Esnek kumaşı sayesinde gün boyu rahat, klasik beş cepli kot pantolon.",
+  "tags": [],
+  "createdAt": "2026-03-03",
+  "soldCount": 3368,
+  "sampleReviews": [
+   {
+    "id": "r2-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-07"
+   },
+   {
+    "id": "r2-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-08-08"
+   },
+   {
+    "id": "r2-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-02-09"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "su-itici-mont",
+  "name": "Su İtici Mont",
+  "brandId": "kuzey",
+  "categoryId": "kadin",
+  "subcategory": "Mont & Kaban",
+  "price": 1899,
+  "oldPrice": 2499,
+  "images": [
+   "https://images.unsplash.com/photo-1561778233-89714b6f2033?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1612698693085-53829396ef41?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 316,
+  "stock": 25,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Lacivert",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Dış": "Su itici polyester",
+   "Astar": "Polar",
+   "Kapüşon": "Çıkarılabilir"
+  },
+  "description": "Yağmura ve rüzgâra dayanıklı, polar astarlı kışlık mont.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-04-04",
+  "soldCount": 2844,
+  "sampleReviews": [
+   {
+    "id": "r3-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-10"
+   },
+   {
+    "id": "r3-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-11"
+   },
+   {
+    "id": "r3-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-12"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "gunluk-spor-ayakkabi",
+  "name": "Günlük Spor Ayakkabı",
+  "brandId": "adimla",
+  "categoryId": "ayakkabi-canta",
+  "subcategory": "Günlük Ayakkabı",
+  "price": 1199,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 2110,
+  "stock": 80,
+  "seller": "Adımla",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "EVA",
+   "Üst": "File",
+   "Kullanım": "Günlük"
+  },
+  "description": "Hafif EVA tabanlı, nefes alan file yüzeyli günlük spor ayakkabı.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-05-05",
+  "soldCount": 12660,
+  "sampleReviews": [
+   {
+    "id": "r4-0",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-13"
+   },
+   {
+    "id": "r4-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-14"
+   },
+   {
+    "id": "r4-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-15"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "orme-bere",
+  "name": "Örme Bere",
+  "brandId": "kuzey",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Şapka & Bere",
+  "price": 129.9,
+  "oldPrice": 179.9,
+  "images": [
+   "https://images.unsplash.com/photo-1618354691792-d1d42acfd860?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606453914790-b9be7cdb321f?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 403,
+  "stock": 200,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Bordo",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Malzeme": "Akrilik",
+   "Beden": "Standart"
+  },
+  "description": "Yumuşak örgülü, kulakları tamamen kapatan kışlık bere.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-06-06",
+  "soldCount": 3627,
+  "sampleReviews": [
+   {
+    "id": "r5-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-16"
+   },
+   {
+    "id": "r5-1",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-17"
+   },
+   {
+    "id": "r5-2",
+    "author": "Emre Ş.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "keten-gomlek",
+  "name": "Keten Gömlek",
+  "brandId": "atolye-34",
+  "categoryId": "erkek",
+  "subcategory": "Gömlek",
+  "price": 549.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1602810316693-3667c854239a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1776838103951-993ff1ffc916?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.1,
+  "reviewCount": 158,
+  "stock": 40,
+  "seller": "Atölye 34",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Bej",
+     "Açık Mavi"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%55 Keten %45 Pamuk",
+   "Kol": "Uzun kol"
+  },
+  "description": "Yazın serin tutan, rahat kesim keten karışımlı gömlek.",
+  "tags": [],
+  "createdAt": "2026-07-07",
+  "soldCount": 632,
+  "sampleReviews": [
+   {
+    "id": "r6-0",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-07-19"
+   },
+   {
+    "id": "r6-1",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-20"
+   },
+   {
+    "id": "r6-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-21"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "kablosuz-kulak-ustu-kulaklik",
+  "name": "Kablosuz Kulak Üstü Kulaklık",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 2299,
+  "oldPrice": 2999,
+  "images": [
+   "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1616750819287-955503f65d42?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 3420,
+  "stock": 45,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 9.6,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz",
+     "Mavi"
+    ]
+   }
+  ],
+  "specs": {
+   "Tip": "Kulak üstü",
+   "Bağlantı": "Bluetooth 5.3",
+   "Pil": "50 saat",
+   "Gürültü Engelleme": "Aktif (ANC)",
+   "Mikrofon": "Dahili"
+  },
+  "description": "Aktif gürültü engelleme ve 50 saat pil ömrüyle kablosuz kulaklık.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-12-12",
+  "soldCount": 20520,
+  "sampleReviews": [
+   {
+    "id": "r11-0",
+    "author": "Mehmet T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-01-07"
+   },
+   {
+    "id": "r11-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-06-08"
+   },
+   {
+    "id": "r11-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-11-09"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "akilli-telefon-x12",
+  "name": "Akıllı Telefon X12",
+  "brandId": "nova",
+  "categoryId": "elektronik",
+  "subcategory": "Telefon",
+  "price": 18999,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1588177806780-51d021f6b2d2?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1622532832487-b18b9c7f23d3?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1572983769201-d86187463c9f?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 980,
+  "stock": 15,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Depolama",
+    "options": [
+     "128 GB",
+     "256 GB"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Gece Siyahı",
+     "Buz Mavisi"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "6.5\" AMOLED 120 Hz",
+   "Kamera": "50 MP",
+   "Pil": "5000 mAh",
+   "RAM": "8 GB",
+   "İşlemci": "Sekiz çekirdek 2.8 GHz"
+  },
+  "description": "120 Hz AMOLED ekranlı, 5000 mAh pilli orta-üst segment akıllı telefon.",
+  "tags": [],
+  "createdAt": "2026-01-13",
+  "soldCount": 4900,
+  "sampleReviews": [
+   {
+    "id": "r12-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-10"
+   },
+   {
+    "id": "r12-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-07-11"
+   },
+   {
+    "id": "r12-2",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-01-12"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "mekanik-klavye-tkl",
+  "name": "Mekanik Klavye TKL",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Bilgisayar Aksesuarı",
+  "price": 1499,
+  "oldPrice": 1799,
+  "images": [
+   "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1760708551859-6559dc9640b8?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 612,
+  "stock": 30,
+  "seller": "Tuşla",
+  "sellerRating": 9.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Switch",
+    "options": [
+     "Red",
+     "Brown",
+     "Blue"
+    ]
+   }
+  ],
+  "specs": {
+   "Düzen": "Türkçe Q",
+   "Aydınlatma": "RGB",
+   "Bağlantı": "USB-C"
+  },
+  "description": "Hot-swap destekli, RGB aydınlatmalı tenkeyless mekanik klavye.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-02-14",
+  "soldCount": 2448,
+  "sampleReviews": [
+   {
+    "id": "r13-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-13"
+   },
+   {
+    "id": "r13-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-14"
+   },
+   {
+    "id": "r13-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-15"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "kablosuz-mouse",
+  "name": "Kablosuz Mouse",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Bilgisayar Aksesuarı",
+  "price": 449.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1629121291243-7b5e885cce9b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 1890,
+  "stock": 150,
+  "seller": "Tuşla",
+  "sellerRating": 9.1,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "DPI": "4000",
+   "Bağlantı": "2.4 GHz + Bluetooth",
+   "Pil": "Şarjlı"
+  },
+  "description": "Sessiz tıklamalı, çift bağlantılı, şarj edilebilir kablosuz mouse.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-03-15",
+  "soldCount": 13230,
+  "sampleReviews": [
+   {
+    "id": "r14-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-16"
+   },
+   {
+    "id": "r14-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-17"
+   },
+   {
+    "id": "r14-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-18"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "slug": "akilli-saat-fit-3",
+  "name": "Akıllı Saat Fit 3",
+  "brandId": "nova",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Akıllı Saat",
+  "price": 3299,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1553545204-4f7d339aa06a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1680113727062-8a118574b782?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1722153105551-cfea928e80de?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 455,
+  "stock": 0,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kordon",
+    "options": [
+     "Silikon",
+     "Metal"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "1.4\" AMOLED",
+   "Su Geçirmezlik": "5 ATM",
+   "Pil": "10 gün",
+   "Sensörler": "Nabız, SpO2, GPS"
+  },
+  "description": "Nabız, uyku ve adım takibi yapan, 10 gün pil ömürlü akıllı saat.",
+  "tags": [],
+  "createdAt": "2026-04-16",
+  "soldCount": 4095,
+  "sampleReviews": [
+   {
+    "id": "r15-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-19"
+   },
+   {
+    "id": "r15-1",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-20"
+   },
+   {
+    "id": "r15-2",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-21"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "20-000-mah-powerbank",
+  "name": "20.000 mAh Powerbank",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Powerbank",
+  "price": 799,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1566554738544-d962991c3fee?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 2730,
+  "stock": 90,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Kapasite": "20.000 mAh",
+   "Çıkış": "22.5 W hızlı şarj",
+   "Port": "2x USB-A, 1x USB-C"
+  },
+  "description": "Hızlı şarj destekli, aynı anda üç cihaz şarj edebilen taşınabilir batarya.",
+  "tags": [],
+  "createdAt": "2026-05-17",
+  "soldCount": 19110,
+  "sampleReviews": [
+   {
+    "id": "r16-0",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-22"
+   },
+   {
+    "id": "r16-1",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-23"
+   },
+   {
+    "id": "r16-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-24"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "slug": "seramik-kahve-fincani-seti",
+  "name": "Seramik Kahve Fincanı Seti",
+  "brandId": "cini-evi",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 399.9,
+  "oldPrice": 549.9,
+  "images": [
+   "https://images.unsplash.com/photo-1566346289644-4e9c3dce657d?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1757079649052-a24c6ab32c64?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1661685249322-bea84eac9b13?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 520,
+  "stock": 70,
+  "seller": "Çini Evi",
+  "sellerRating": 9.6,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Turkuaz",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "specs": {
+   "Adet": "6 fincan + 6 tabak",
+   "Malzeme": "Porselen"
+  },
+  "description": "El boyaması desenli 6 kişilik Türk kahvesi fincan takımı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-10-22",
+  "soldCount": 3640,
+  "sampleReviews": [
+   {
+    "id": "r21-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-11-10"
+   },
+   {
+    "id": "r21-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-05-11"
+   },
+   {
+    "id": "r21-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "slug": "pamuklu-nevresim-takimi",
+  "name": "Pamuklu Nevresim Takımı",
+  "brandId": "uykucu",
+  "categoryId": "ev-yasam",
+  "subcategory": "Ev Tekstili",
+  "price": 899,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1564019472231-4586c552dc27?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1601276174812-63280a55656e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1762199904138-d163fe89540a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 1104,
+  "stock": 50,
+  "seller": "Uykucu Tekstil",
+  "sellerRating": 9.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boyut",
+    "options": [
+     "Tek kişilik",
+     "Çift kişilik"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Ranforce pamuk",
+   "İçerik": "Nevresim, çarşaf, 2 yastık kılıfı"
+  },
+  "description": "Nefes alan ranforce pamuktan, kolay ütülenen nevresim takımı.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-11-23",
+  "soldCount": 9936,
+  "sampleReviews": [
+   {
+    "id": "r22-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "r22-1",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-06-14"
+   },
+   {
+    "id": "r22-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-11-15"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "slug": "masa-lambasi-led",
+  "name": "Masa Lambası LED",
+  "brandId": "isikhane",
+  "categoryId": "ev-yasam",
+  "subcategory": "Aydınlatma",
+  "price": 579,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1580130281320-0ef0754f2bf7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1570974802254-4b0ad1a755f5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 287,
+  "stock": 35,
+  "seller": "Işıkhane",
+  "sellerRating": 9.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Işık Rengi": "Ayarlanabilir",
+   "Güç": "8 W",
+   "Özellik": "Dokunmatik"
+  },
+  "description": "Üç renk sıcaklığı ve kademeli parlaklık ayarı olan katlanır LED lamba.",
+  "tags": [],
+  "createdAt": "2026-12-24",
+  "soldCount": 2009,
+  "sampleReviews": [
+   {
+    "id": "r23-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-16"
+   },
+   {
+    "id": "r23-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-07-17"
+   },
+   {
+    "id": "r23-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-01-18"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "slug": "dokum-tava-28-cm",
+  "name": "Döküm Tava 28 cm",
+  "brandId": "mutfakci",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 1249,
+  "oldPrice": 1499,
+  "images": [
+   "https://images.unsplash.com/photo-1586524068358-77d2196875e7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1603038124597-2c5c207edf47?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1637739699971-7d4d5194e75c?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 640,
+  "stock": 20,
+  "seller": "Mutfakçı",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Çap": "28 cm",
+   "Malzeme": "Döküm demir",
+   "Ocak": "İndüksiyon uyumlu"
+  },
+  "description": "Isıyı eşit dağıtan, ömürlük döküm demir tava.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-01-25",
+  "soldCount": 5760,
+  "sampleReviews": [
+   {
+    "id": "r24-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-19"
+   },
+   {
+    "id": "r24-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-08-20"
+   },
+   {
+    "id": "r24-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-21"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "saksi-bitki-monstera",
+  "name": "Saksı Bitki Monstera",
+  "brandId": "yesil-kose",
+  "categoryId": "ev-yasam",
+  "subcategory": "Dekorasyon",
+  "price": 459,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1525498128493-380d1990a112?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1700213040197-d13ed110bfb9?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 198,
+  "stock": 12,
+  "seller": "Yeşil Köşe",
+  "sellerRating": 8.8,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boy",
+    "options": [
+     "40 cm",
+     "70 cm"
+    ]
+   }
+  ],
+  "specs": {
+   "Işık": "Yarı gölge",
+   "Sulama": "Haftada 1"
+  },
+  "description": "Bakımı kolay, salonlara canlılık katan Monstera deliciosa.",
+  "tags": [],
+  "createdAt": "2026-02-26",
+  "soldCount": 792,
+  "sampleReviews": [
+   {
+    "id": "r25-0",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-22"
+   },
+   {
+    "id": "r25-1",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-23"
+   },
+   {
+    "id": "r25-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "slug": "nemlendirici-yuz-kremi",
+  "name": "Nemlendirici Yüz Kremi",
+  "brandId": "saf",
+  "categoryId": "kozmetik",
+  "subcategory": "Cilt Bakımı",
+  "price": 289.9,
+  "oldPrice": 349.9,
+  "images": [
+   "https://images.unsplash.com/photo-1763503834047-ac85c4105c0b?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1585945037805-5fd82c2e60b1?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1552046122-03184de85e08?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 2240,
+  "stock": 140,
+  "seller": "Saf Kozmetik",
+  "sellerRating": 9.8,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Hacim",
+    "options": [
+     "50 ml",
+     "100 ml"
+    ]
+   }
+  ],
+  "specs": {
+   "Cilt Tipi": "Tüm ciltler",
+   "İçerik": "Hyaluronik asit"
+  },
+  "description": "Hafif dokulu, gün boyu nem sağlayan hyaluronik asitli krem.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-08-04",
+  "soldCount": 15680,
+  "sampleReviews": [
+   {
+    "id": "r31-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-10-13"
+   },
+   {
+    "id": "r31-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-04-14"
+   },
+   {
+    "id": "r31-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-09-15"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "slug": "eau-de-parfum-100-ml",
+  "name": "Eau de Parfum 100 ml",
+  "brandId": "esans",
+  "categoryId": "kozmetik",
+  "subcategory": "Parfüm",
+  "price": 1599,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 389,
+  "stock": 22,
+  "seller": "Esans Parfümeri",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Koku",
+    "options": [
+     "Odunsu",
+     "Çiçeksi",
+     "Ferah"
+    ]
+   }
+  ],
+  "specs": {
+   "Hacim": "100 ml",
+   "Kalıcılık": "8+ saat"
+  },
+  "description": "Kalıcılığı yüksek, üç farklı koku notası seçeneği olan parfüm.",
+  "tags": [],
+  "createdAt": "2026-09-05",
+  "soldCount": 3501,
+  "sampleReviews": [
+   {
+    "id": "r32-0",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-11-16"
+   },
+   {
+    "id": "r32-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-05-17"
+   },
+   {
+    "id": "r32-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-10-18"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "slug": "gunes-kremi-spf-50",
+  "name": "Güneş Kremi SPF 50",
+  "brandId": "saf",
+  "categoryId": "kozmetik",
+  "subcategory": "Güneş Bakımı",
+  "price": 349,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1594527964562-32ed6eb11709?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1594055103006-7871176f1a7e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1623676714504-edd78728155e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 905,
+  "stock": 60,
+  "seller": "Saf Kozmetik",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Koruma": "SPF 50+",
+   "Doku": "Yağsız"
+  },
+  "description": "Beyaz iz bırakmayan, yüksek korumalı yüz güneş kremi.",
+  "tags": [],
+  "createdAt": "2026-10-06",
+  "soldCount": 3620,
+  "sampleReviews": [
+   {
+    "id": "r33-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-01-19"
+   },
+   {
+    "id": "r33-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-06-20"
+   },
+   {
+    "id": "r33-2",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-11-21"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "slug": "dogal-zeytinyagli-sabun-seti",
+  "name": "Doğal Zeytinyağlı Sabun Seti",
+  "brandId": "ege-ustasi",
+  "categoryId": "kozmetik",
+  "subcategory": "Kişisel Bakım",
+  "price": 149.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1546552768-9e3a94b38a59?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1781080922537-7d5338f96e95?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1775210603565-37cc9269326f?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 1320,
+  "stock": 300,
+  "seller": "Ege Ustası",
+  "sellerRating": 9.3,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Adet": "4 x 125 g",
+   "İçerik": "Saf zeytinyağı"
+  },
+  "description": "Ayvalık zeytinyağından soğuk yöntemle üretilmiş el yapımı sabunlar.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-11-07",
+  "soldCount": 3960,
+  "sampleReviews": [
+   {
+    "id": "r34-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-02-22"
+   },
+   {
+    "id": "r34-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "r34-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-01-24"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "slug": "algoritmalara-giris-turkce",
+  "name": "Algoritmalara Giriş (Türkçe)",
+  "brandId": "bilim-yayinlari",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Kitap",
+  "price": 429,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 210,
+  "stock": 40,
+  "seller": "Kitapçı Kadıköy",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Sayfa": "1024",
+   "Kapak": "Ciltli",
+   "Dil": "Türkçe"
+  },
+  "description": "Bilgisayar mühendisliği öğrencileri için temel algoritma kitabı.",
+  "tags": [],
+  "createdAt": "2026-06-14",
+  "soldCount": 1260,
+  "sampleReviews": [
+   {
+    "id": "r41-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-16"
+   },
+   {
+    "id": "r41-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-17"
+   },
+   {
+    "id": "r41-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-08-18"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "slug": "noktali-defter-a5",
+  "name": "Noktalı Defter A5",
+  "brandId": "kagithane",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Defter",
+  "price": 89.9,
+  "oldPrice": 119.9,
+  "images": [
+   "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1501618669935-18b6ecb13d6d?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1772588627475-fd08b4e4d7ce?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 1540,
+  "stock": 500,
+  "seller": "Kâğıthane",
+  "sellerRating": 9.9,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kapak",
+    "options": [
+     "Siyah",
+     "Kraft",
+     "Yeşil"
+    ]
+   }
+  ],
+  "specs": {
+   "Boyut": "A5",
+   "Sayfa": "160",
+   "Kâğıt": "100 g/m²"
+  },
+  "description": "Mürekkep geçirmeyen kalın kâğıtlı noktalı defter.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-07-15",
+  "soldCount": 10780,
+  "sampleReviews": [
+   {
+    "id": "r42-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-19"
+   },
+   {
+    "id": "r42-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-20"
+   },
+   {
+    "id": "r42-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-21"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "slug": "strateji-kutu-oyunu",
+  "name": "Strateji Kutu Oyunu",
+  "brandId": "masa-basi",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Kutu Oyunu",
+  "price": 899,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1763875067516-e947790c74ac?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1547638375-ebf04735d792?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 344,
+  "stock": 18,
+  "seller": "Masa Başı Oyun",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Oyuncu": "2-5",
+   "Süre": "60-90 dk",
+   "Yaş": "12+"
+  },
+  "description": "Kaynak toplayıp ticaret yaptığınız, arkadaş akşamlarının favorisi kutu oyunu.",
+  "tags": [],
+  "createdAt": "2026-08-16",
+  "soldCount": 1376,
+  "sampleReviews": [
+   {
+    "id": "r43-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-22"
+   },
+   {
+    "id": "r43-1",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-23"
+   },
+   {
+    "id": "r43-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-24"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "slug": "1000-parca-puzzle-kapadokya",
+  "name": "1000 Parça Puzzle — Kapadokya",
+  "brandId": "parca-parca",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Puzzle",
+  "price": 239,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1494059980473-813e73ee784b?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1611546191222-96fb7afd5af9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1588591795084-1770cb3be374?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 412,
+  "stock": 55,
+  "seller": "Parça Parça",
+  "sellerRating": 8.9,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Parça": "1000",
+   "Boyut": "68 x 48 cm"
+  },
+  "description": "Kapadokya balonlarını konu alan 1000 parçalık yapboz.",
+  "tags": [],
+  "createdAt": "2026-09-17",
+  "soldCount": 2472,
+  "sampleReviews": [
+   {
+    "id": "r44-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-25"
+   },
+   {
+    "id": "r44-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-26"
+   },
+   {
+    "id": "r44-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-27"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "slug": "turk-kahvesi-500-g",
+  "name": "Türk Kahvesi 500 g",
+  "brandId": "kavurucu",
+  "categoryId": "supermarket",
+  "subcategory": "Kahve",
+  "price": 219.9,
+  "oldPrice": 259.9,
+  "images": [
+   "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1509785307050-d4066910ec1e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 3300,
+  "stock": 400,
+  "seller": "Kavurucu",
+  "sellerRating": 9.0,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kavrum",
+    "options": [
+     "Orta",
+     "Koyu"
+    ]
+   }
+  ],
+  "specs": {
+   "Ağırlık": "500 g",
+   "Paket": "Vakumlu"
+  },
+  "description": "Taze çekilmiş, köpüğü bol geleneksel Türk kahvesi.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-04-24",
+  "soldCount": 19800,
+  "sampleReviews": [
+   {
+    "id": "r51-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-19"
+   },
+   {
+    "id": "r51-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-20"
+   },
+   {
+    "id": "r51-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-07-21"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "slug": "antep-fistikli-baklava-1-kg",
+  "name": "Antep Fıstıklı Baklava 1 kg",
+  "brandId": "gaziantep-ustasi",
+  "categoryId": "supermarket",
+  "subcategory": "Tatlı",
+  "price": 899,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1761828122856-8703baac8e86?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1783199352933-1cbbc176eb0c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1778448806128-18e8354356e1?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.9,
+  "reviewCount": 1780,
+  "stock": 30,
+  "seller": "Gaziantep Ustası",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Gramaj",
+    "options": [
+     "500 g",
+     "1 kg"
+    ]
+   }
+  ],
+  "specs": {
+   "Teslimat": "Ertesi gün",
+   "Raf Ömrü": "7 gün"
+  },
+  "description": "Günlük üretim, bol Antep fıstıklı ev baklavası. Soğuk zincirle gönderilir.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-05-25",
+  "soldCount": 14240,
+  "sampleReviews": [
+   {
+    "id": "r52-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-22"
+   },
+   {
+    "id": "r52-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-23"
+   },
+   {
+    "id": "r52-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-24"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "slug": "organik-bal-850-g",
+  "name": "Organik Bal 850 g",
+  "brandId": "yayla",
+  "categoryId": "supermarket",
+  "subcategory": "Kahvaltılık",
+  "price": 549,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1613548058193-1cd24c1bebcf?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 640,
+  "stock": 75,
+  "seller": "Yayla Arıcılık",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "850 g",
+   "Tür": "Çiçek balı",
+   "Sertifika": "Organik"
+  },
+  "description": "Karadeniz yaylalarından, katkısız organik çiçek balı.",
+  "tags": [],
+  "createdAt": "2026-06-26",
+  "soldCount": 5120,
+  "sampleReviews": [
+   {
+    "id": "r53-0",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-25"
+   },
+   {
+    "id": "r53-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-26"
+   },
+   {
+    "id": "r53-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-27"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "slug": "ev-yapimi-manti-1-kg",
+  "name": "Ev Yapımı Mantı 1 kg",
+  "brandId": "kayseri-mutfagi",
+  "categoryId": "supermarket",
+  "subcategory": "Hazır Yemek",
+  "price": 329,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1638502338747-f7f368214cce?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 905,
+  "stock": 40,
+  "seller": "Kayseri Mutfağı",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "1 kg",
+   "Saklama": "Dondurucuda 3 ay"
+  },
+  "description": "El açması, dondurulmuş Kayseri mantısı. 8 dakikada pişer.",
+  "tags": [],
+  "createdAt": "2026-07-27",
+  "soldCount": 6335,
+  "sampleReviews": [
+   {
+    "id": "r54-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-01"
+   },
+   {
+    "id": "r54-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-02"
+   },
+   {
+    "id": "r54-2",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "slug": "zeytinyagi-sizma-2-l",
+  "name": "Zeytinyağı Sızma 2 L",
+  "brandId": "ege-ustasi",
+  "categoryId": "supermarket",
+  "subcategory": "Yağ",
+  "price": 749,
+  "oldPrice": 899,
+  "images": [
+   "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1757801333175-65177bd6969c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1552592074-ea7a91b851b3?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 1210,
+  "stock": 85,
+  "seller": "Ege Ustası",
+  "sellerRating": 8.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Hacim": "2 L",
+   "Asit": "< 0.5",
+   "Hasat": "Erken hasat"
+  },
+  "description": "Soğuk sıkım, erken hasat natürel sızma zeytinyağı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-28",
+  "soldCount": 6050,
+  "sampleReviews": [
+   {
+    "id": "r55-0",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-04"
+   },
+   {
+    "id": "r55-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-05"
+   },
+   {
+    "id": "r55-2",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-06"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "slug": "kablosuz-kulak-ici-kulaklik-pod-mini",
+  "name": "Kablosuz Kulak İçi Kulaklık Pod Mini",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 899,
+  "oldPrice": 1199,
+  "images": [
+   "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1783890848515-c0dc28b25ef2?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1578319439584-104c94d37305?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 1520,
+  "stock": 140,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "specs": {
+   "Tip": "Kulak içi (TWS)",
+   "Bağlantı": "Bluetooth 5.3",
+   "Pil": "6 saat (+24 saat kutu)",
+   "Gürültü Engelleme": "Pasif",
+   "Mikrofon": "Çift mikrofon"
+  },
+  "description": "Cebe sığan şarj kutusuyla gün boyu müzik. Dokunmatik kontrol, hızlı eşleşme.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-06-18",
+  "soldCount": 13680,
+  "sampleReviews": [
+   {
+    "id": "r101-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-07"
+   },
+   {
+    "id": "r101-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-08-08"
+   },
+   {
+    "id": "r101-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-09"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "slug": "oyuncu-kulakligi-7-1-surround",
+  "name": "Oyuncu Kulaklığı 7.1 Surround",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 1299,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1610041321327-b794c052db27?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1677086813101-496781a0f327?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 640,
+  "stock": 45,
+  "seller": "Tuşla",
+  "sellerRating": 8.8,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Tip": "Kulak üstü",
+   "Bağlantı": "USB + 3.5 mm",
+   "Pil": "Kablolu",
+   "Gürültü Engelleme": "Mikrofonda",
+   "Mikrofon": "Çıkarılabilir, esnek"
+  },
+  "description": "Sanal 7.1 surround ses, yumuşak kulak pedleri ve RGB aydınlatma. Uzun oyun seansları için.",
+  "tags": [],
+  "createdAt": "2026-07-19",
+  "soldCount": 3840,
+  "sampleReviews": [
+   {
+    "id": "r102-0",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-10"
+   },
+   {
+    "id": "r102-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-11"
+   },
+   {
+    "id": "r102-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-12"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "slug": "akilli-telefon-a5",
+  "name": "Akıllı Telefon A5",
+  "brandId": "nova",
+  "categoryId": "elektronik",
+  "subcategory": "Telefon",
+  "price": 7499,
+  "oldPrice": 8499,
+  "images": [
+   "https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1612442443556-09b5b309e637?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 2140,
+  "stock": 60,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Depolama",
+    "options": [
+     "64 GB",
+     "128 GB"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Yeşil"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "6.6\" LCD 90 Hz",
+   "Kamera": "50 MP",
+   "Pil": "5000 mAh",
+   "RAM": "4 GB",
+   "İşlemci": "Sekiz çekirdek 2.2 GHz"
+  },
+  "description": "Büyük ekran ve iki gün giden pil; günlük kullanım için uygun fiyatlı akıllı telefon.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-20",
+  "soldCount": 19260,
+  "sampleReviews": [
+   {
+    "id": "r103-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-13"
+   },
+   {
+    "id": "r103-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-14"
+   },
+   {
+    "id": "r103-2",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-15"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "slug": "akilli-telefon-p8-pro",
+  "name": "Akıllı Telefon P8 Pro",
+  "brandId": "pusula",
+  "categoryId": "elektronik",
+  "subcategory": "Telefon",
+  "price": 24999,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1480694313141-fce5e697ee25?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 410,
+  "stock": 0,
+  "seller": "Pusula Mobil",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Depolama",
+    "options": [
+     "256 GB",
+     "512 GB"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Grafit",
+     "Gümüş"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "6.7\" AMOLED 120 Hz",
+   "Kamera": "108 MP + 12 MP geniş açı",
+   "Pil": "4800 mAh",
+   "RAM": "12 GB",
+   "İşlemci": "Sekiz çekirdek 3.2 GHz"
+  },
+  "description": "Amiral gemisi kamera, 65 W hızlı şarj ve parlak AMOLED ekran.",
+  "tags": [],
+  "createdAt": "2026-09-21",
+  "soldCount": 1230,
+  "sampleReviews": [
+   {
+    "id": "r104-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-16"
+   },
+   {
+    "id": "r104-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-17"
+   },
+   {
+    "id": "r104-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "slug": "akilli-bileklik-band-2",
+  "name": "Akıllı Bileklik Band 2",
+  "brandId": "nova",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Akıllı Bileklik",
+  "price": 899,
+  "oldPrice": 1199,
+  "images": [
+   "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1690016424217-03f4d9427a6a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 1870,
+  "stock": 90,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kordon",
+    "options": [
+     "Siyah",
+     "Lacivert",
+     "Pembe"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "1.6\" AMOLED",
+   "Su Geçirmezlik": "5 ATM",
+   "Pil": "14 gün",
+   "Sensörler": "Nabız, SpO2, uyku"
+  },
+  "description": "Adım, nabız ve uyku takibi; iki haftaya varan pil ömrü.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-10-22",
+  "soldCount": 11220,
+  "sampleReviews": [
+   {
+    "id": "r105-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-07-19"
+   },
+   {
+    "id": "r105-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-01-20"
+   },
+   {
+    "id": "r105-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-21"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "slug": "tasinabilir-bluetooth-hoparlor-go-20",
+  "name": "Taşınabilir Bluetooth Hoparlör Go 20",
+  "brandId": "ritim",
+  "categoryId": "elektronik",
+  "subcategory": "Hoparlör",
+  "price": 1499,
+  "oldPrice": 1799,
+  "images": [
+   "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 930,
+  "stock": 55,
+  "seller": "Ritim Ses",
+  "sellerRating": 8.6,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "specs": {
+   "Güç": "20 W",
+   "Pil": "12 saat",
+   "Su Geçirmezlik": "IP67",
+   "Bağlantı": "Bluetooth 5.1"
+  },
+  "description": "Suya ve toza dayanıklı, güçlü baslı taşınabilir hoparlör. Plaj ve kamp için ideal.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-11-23",
+  "soldCount": 6510,
+  "sampleReviews": [
+   {
+    "id": "r106-0",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-08-22"
+   },
+   {
+    "id": "r106-1",
+    "author": "Emre Ş.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-02-23"
+   },
+   {
+    "id": "r106-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-07-24"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "slug": "mini-bluetooth-hoparlor",
+  "name": "Mini Bluetooth Hoparlör",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Hoparlör",
+  "price": 449,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1547052178-7f2c5a20c332?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1507878566509-a0dbe19677a5?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.1,
+  "reviewCount": 720,
+  "stock": 8,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 8.8,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Güç": "5 W",
+   "Pil": "8 saat",
+   "Su Geçirmezlik": "IPX4",
+   "Bağlantı": "Bluetooth 5.0"
+  },
+  "description": "Avuç içi boyutunda, askı halkalı mini hoparlör.",
+  "tags": [],
+  "createdAt": "2026-12-24",
+  "soldCount": 2160,
+  "sampleReviews": [
+   {
+    "id": "r107-0",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-09-25"
+   },
+   {
+    "id": "r107-1",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-03-26"
+   },
+   {
+    "id": "r107-2",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-08-27"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "slug": "basic-v-yaka-tisort",
+  "name": "Basic V Yaka Tişört",
+  "brandId": "pamukcu",
+  "categoryId": "kadin",
+  "subcategory": "Tişört",
+  "price": 179.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1778671394516-8270eac13c42?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 2380,
+  "stock": 200,
+  "seller": "Pamukçu",
+  "sellerRating": 9.8,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Beyaz",
+     "Siyah",
+     "Gri"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%100 Pamuk",
+   "Kalıp": "Regular",
+   "Yaka": "V yaka"
+  },
+  "description": "Her gün giyilebilecek sade, ince pamuklu V yaka tişört.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-04-28",
+  "soldCount": 16660,
+  "sampleReviews": [
+   {
+    "id": "r111-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-02-10"
+   },
+   {
+    "id": "r111-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-07-11"
+   },
+   {
+    "id": "r111-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-01-12"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "slug": "polo-yaka-tisort",
+  "name": "Polo Yaka Tişört",
+  "brandId": "denimci",
+  "categoryId": "erkek",
+  "subcategory": "Tişört",
+  "price": 449.9,
+  "oldPrice": 599.9,
+  "images": [
+   "https://images.unsplash.com/photo-1671438118097-479e63198629?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1720514496268-44bb31c03815?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 610,
+  "stock": 70,
+  "seller": "Denimci Resmi",
+  "sellerRating": 9.4,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Beyaz",
+     "Lacivert"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Pike pamuk",
+   "Kalıp": "Slim fit",
+   "Yaka": "Polo yaka"
+  },
+  "description": "Nefes alan pike kumaştan, düğmeli polo yaka tişört.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-05-01",
+  "soldCount": 3050,
+  "sampleReviews": [
+   {
+    "id": "r112-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-03-13"
+   },
+   {
+    "id": "r112-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-08-14"
+   },
+   {
+    "id": "r112-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-02-15"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "kapusonlu-sweatshirt",
+  "name": "Kapüşonlu Sweatshirt",
+  "brandId": "kuzey",
+  "categoryId": "kadin",
+  "subcategory": "Sweatshirt",
+  "price": 699,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1579572331145-5e53b299c64e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 1450,
+  "stock": 85,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%80 Pamuk %20 Polyester",
+   "Kalıp": "Regular",
+   "Yaka": "Kapüşonlu"
+  },
+  "description": "İçi şardonlu, kanguru cepli kapüşonlu sweatshirt.",
+  "tags": [],
+  "createdAt": "2026-06-02",
+  "soldCount": 11600,
+  "sampleReviews": [
+   {
+    "id": "r113-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-04-16"
+   },
+   {
+    "id": "r113-1",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-09-17"
+   },
+   {
+    "id": "r113-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-03-18"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "slug": "sisme-mont",
+  "name": "Şişme Mont",
+  "brandId": "dagci",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Outdoor Giyim",
+  "price": 2299,
+  "oldPrice": 2899,
+  "images": [
+   "https://images.unsplash.com/photo-1706765779494-2705542ebe74?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1769689387719-f11faac08cbe?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 380,
+  "stock": 30,
+  "seller": "Dağcı Outdoor",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "specs": {
+   "Dış": "Mat naylon",
+   "Astar": "Elyaf dolgu",
+   "Kapüşon": "Sabit"
+  },
+  "description": "Hafif ama sıcak tutan, rüzgar geçirmez şişme mont.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-07-03",
+  "soldCount": 1140,
+  "sampleReviews": [
+   {
+    "id": "r114-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-05-19"
+   },
+   {
+    "id": "r114-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-10-20"
+   },
+   {
+    "id": "r114-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-04-21"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "slug": "kosu-ayakkabisi-hiz",
+  "name": "Koşu Ayakkabısı Hız",
+  "brandId": "adimla",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Koşu",
+  "price": 1899,
+  "oldPrice": 2299,
+  "images": [
+   "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 990,
+  "stock": 40,
+  "seller": "Adımla",
+  "sellerRating": 8.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "Köpük + kauçuk",
+   "Üst": "Nefes alan file",
+   "Kullanım": "Koşu"
+  },
+  "description": "Darbe emici köpük taban ve hafif file üst; uzun koşular için.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-04",
+  "soldCount": 7920,
+  "sampleReviews": [
+   {
+    "id": "r115-0",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-06-22"
+   },
+   {
+    "id": "r115-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-11-23"
+   },
+   {
+    "id": "r115-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-05-24"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "slug": "ayarlanabilir-kollu-masa-lambasi",
+  "name": "Ayarlanabilir Kollu Masa Lambası",
+  "brandId": "isikhane",
+  "categoryId": "ev-yasam",
+  "subcategory": "Aydınlatma",
+  "price": 349.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1519219788971-8d9797e0928e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1769255119650-f658d3dbc397?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 520,
+  "stock": 60,
+  "seller": "Işıkhane",
+  "sellerRating": 9.2,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Işık Rengi": "Sıcak beyaz",
+   "Güç": "5 W",
+   "Özellik": "Ayarlanabilir kol"
+  },
+  "description": "Her yöne dönen kolu ve sabit tabanıyla çalışma masası lambası.",
+  "tags": [],
+  "createdAt": "2026-02-10",
+  "soldCount": 2080,
+  "sampleReviews": [
+   {
+    "id": "r121-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "r121-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-14"
+   },
+   {
+    "id": "r121-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-15"
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "slug": "celik-tencere-seti-5-parca",
+  "name": "Çelik Tencere Seti 5 Parça",
+  "brandId": "mutfakci",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 2199,
+  "oldPrice": 2799,
+  "images": [
+   "https://images.unsplash.com/photo-1604414499020-f9ac575bc5ec?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1693038603562-bb6191269ecc?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 860,
+  "stock": 25,
+  "seller": "Mutfakçı",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Çap": "16-24 cm",
+   "Malzeme": "Paslanmaz çelik 18/10",
+   "Ocak": "İndüksiyon uyumlu",
+   "Adet": "5 tencere + kapak"
+  },
+  "description": "Kapsül tabanlı, cam kapaklı beş parça paslanmaz çelik tencere seti.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-03-11",
+  "soldCount": 2580,
+  "sampleReviews": [
+   {
+    "id": "r122-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-02-16"
+   },
+   {
+    "id": "r122-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-07-17"
+   },
+   {
+    "id": "r122-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-18"
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "slug": "granit-tava-26-cm",
+  "name": "Granit Tava 26 cm",
+  "brandId": "ocakbasi",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 499,
+  "oldPrice": 649,
+  "images": [
+   "https://images.unsplash.com/photo-1592156328697-079f6ee0cfa5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1621494547944-5ddbc84514b2?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 1340,
+  "stock": 110,
+  "seller": "Ocakbaşı",
+  "sellerRating": 8.8,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Çap": "26 cm",
+   "Malzeme": "Granit kaplama alüminyum",
+   "Ocak": "Tüm ocaklar"
+  },
+  "description": "Yapışmaz granit kaplama, hafif gövde. Az yağla pişirme.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-04-12",
+  "soldCount": 5360,
+  "sampleReviews": [
+   {
+    "id": "r123-0",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-03-19"
+   },
+   {
+    "id": "r123-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-08-20"
+   },
+   {
+    "id": "r123-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-02-21"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "slug": "pamuk-saten-nevresim-takimi",
+  "name": "Pamuk Saten Nevresim Takımı",
+  "brandId": "uykucu",
+  "categoryId": "ev-yasam",
+  "subcategory": "Ev Tekstili",
+  "price": 1299,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1698746044395-85beb2b04522?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 470,
+  "stock": 35,
+  "seller": "Uykucu",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boyut",
+    "options": [
+     "Tek kişilik",
+     "Çift kişilik"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Pamuk saten",
+   "İçerik": "Nevresim, çarşaf, 2 yastık kılıfı"
+  },
+  "description": "İpeksi dokulu, parlak pamuk saten nevresim takımı.",
+  "tags": [],
+  "createdAt": "2026-05-13",
+  "soldCount": 1410,
+  "sampleReviews": [
+   {
+    "id": "r124-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-04-22"
+   },
+   {
+    "id": "r124-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-09-23"
+   },
+   {
+    "id": "r124-2",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "slug": "yogun-nemlendirici-krem",
+  "name": "Yoğun Nemlendirici Krem",
+  "brandId": "doga-bakim",
+  "categoryId": "kozmetik",
+  "subcategory": "Cilt Bakımı",
+  "price": 219.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1763503839418-2b45c3d7a3c3?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1608068811588-3a67006b7489?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1619451427882-6aaaded0cc61?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 980,
+  "stock": 120,
+  "seller": "Doğa Bakım",
+  "sellerRating": 9.8,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Hacim",
+    "options": [
+     "50 ml",
+     "100 ml"
+    ]
+   }
+  ],
+  "specs": {
+   "Cilt Tipi": "Kuru ciltler",
+   "İçerik": "Shea yağı + seramid"
+  },
+  "description": "Kuru ve hassas ciltler için zengin dokulu, gün boyu nem veren krem.",
+  "tags": [],
+  "createdAt": "2026-12-20",
+  "soldCount": 8820,
+  "sampleReviews": [
+   {
+    "id": "r131-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-16"
+   },
+   {
+    "id": "r131-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-17"
+   },
+   {
+    "id": "r131-2",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-18"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "slug": "eau-de-toilette-50-ml",
+  "name": "Eau de Toilette 50 ml",
+  "brandId": "esans",
+  "categoryId": "kozmetik",
+  "subcategory": "Parfüm",
+  "price": 749,
+  "oldPrice": 899,
+  "images": [
+   "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1622618991746-fe6004db3a47?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 310,
+  "stock": 3,
+  "seller": "Esans",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Koku",
+    "options": [
+     "Odunsu",
+     "Narenciye"
+    ]
+   }
+  ],
+  "specs": {
+   "Hacim": "50 ml",
+   "Kalıcılık": "4-6 saat"
+  },
+  "description": "Gün içinde hafif ve ferah bir iz bırakan eau de toilette.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-01-21",
+  "soldCount": 1860,
+  "sampleReviews": [
+   {
+    "id": "r132-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-19"
+   },
+   {
+    "id": "r132-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-20"
+   },
+   {
+    "id": "r132-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-21"
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "slug": "gunes-kremi-spf-30",
+  "name": "Güneş Kremi SPF 30",
+  "brandId": "doga-bakim",
+  "categoryId": "kozmetik",
+  "subcategory": "Güneş Bakımı",
+  "price": 249,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1657023828553-18c23601c4d7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 420,
+  "stock": 80,
+  "seller": "Doğa Bakım",
+  "sellerRating": 8.6,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Koruma": "SPF 30",
+   "Doku": "Losyon"
+  },
+  "description": "Günlük kullanım için hafif dokulu güneş koruyucu losyon.",
+  "tags": [],
+  "createdAt": "2026-02-22",
+  "soldCount": 2520,
+  "sampleReviews": [
+   {
+    "id": "r133-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-02-22"
+   },
+   {
+    "id": "r133-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "r133-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-24"
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "slug": "sessiz-liman-roman",
+  "name": "Sessiz Liman (Roman)",
+  "brandId": "deniz-yayinlari",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Kitap",
+  "price": 189,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1654124803533-a51f169e1971?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1711185898226-beea7eee0611?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 760,
+  "stock": 90,
+  "seller": "Deniz Yayınları",
+  "sellerRating": 9.0,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Sayfa": "352",
+   "Kapak": "Karton kapak",
+   "Dil": "Türkçe"
+  },
+  "description": "Bir sahil kasabasında geçen, aile sırlarıyla örülü sürükleyici bir roman.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-10-02",
+  "soldCount": 4560,
+  "sampleReviews": [
+   {
+    "id": "r141-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-19"
+   },
+   {
+    "id": "r141-1",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-20"
+   },
+   {
+    "id": "r141-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-21"
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "slug": "pazar-yeri-aile-kutu-oyunu",
+  "name": "Pazar Yeri Aile Kutu Oyunu",
+  "brandId": "masa-basi",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Kutu Oyunu",
+  "price": 549,
+  "oldPrice": 649,
+  "images": [
+   "https://images.unsplash.com/photo-1761716475708-ef98183ccb62?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1762068383426-2e4389df451c?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 290,
+  "stock": 40,
+  "seller": "Masa Başı",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Oyuncu": "2-6",
+   "Süre": "30-45 dk",
+   "Yaş": "8+"
+  },
+  "description": "Alım satım ve pazarlıkla geçen, kuralları kolay aile oyunu.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-11-03",
+  "soldCount": 1160,
+  "sampleReviews": [
+   {
+    "id": "r142-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-22"
+   },
+   {
+    "id": "r142-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-23"
+   },
+   {
+    "id": "r142-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-24"
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "slug": "500-parca-puzzle-ege-koyu",
+  "name": "500 Parça Puzzle — Ege Koyu",
+  "brandId": "parca-parca",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Puzzle",
+  "price": 159,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1612611741189-a9b9eb01d515?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1777261904975-0c12df7bdcdb?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 340,
+  "stock": 70,
+  "seller": "Parça Parça",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Parça": "500",
+   "Boyut": "48 x 34 cm"
+  },
+  "description": "Başlangıç için ideal, mavi tonlarıyla huzur veren 500 parça puzzle.",
+  "tags": [],
+  "createdAt": "2026-12-04",
+  "soldCount": 3060,
+  "sampleReviews": [
+   {
+    "id": "r143-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-01-25"
+   },
+   {
+    "id": "r143-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-26"
+   },
+   {
+    "id": "r143-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-27"
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "slug": "filtre-kahve-250-g",
+  "name": "Filtre Kahve 250 g",
+  "brandId": "kavurucu",
+  "categoryId": "supermarket",
+  "subcategory": "Kahve",
+  "price": 189.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1695245503558-5cdb37f49092?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 1120,
+  "stock": 250,
+  "seller": "Kavurucu",
+  "sellerRating": 9.8,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Öğütme",
+    "options": [
+     "Çekirdek",
+     "Filtre makinesi",
+     "French press"
+    ]
+   }
+  ],
+  "specs": {
+   "Ağırlık": "250 g",
+   "Paket": "Valfli torba",
+   "Köken": "Kolombiya"
+  },
+  "description": "Taze kavrulmuş, çikolata ve fındık notalı tek köken filtre kahve.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-08-12",
+  "soldCount": 7840,
+  "sampleReviews": [
+   {
+    "id": "r151-0",
+    "author": "Mehmet T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-09-22"
+   },
+   {
+    "id": "r151-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-03-23"
+   },
+   {
+    "id": "r151-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-08-24"
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "slug": "naturel-zeytinyagi-1-l",
+  "name": "Natürel Zeytinyağı 1 L",
+  "brandId": "zeytinkoy",
+  "categoryId": "supermarket",
+  "subcategory": "Yağ",
+  "price": 349,
+  "oldPrice": 419,
+  "images": [
+   "https://images.unsplash.com/photo-1757801333069-f7b3cabaec4a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1757801333112-7b89af15c7fe?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 680,
+  "stock": 140,
+  "seller": "Zeytinköy",
+  "sellerRating": 8.9,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Hacim": "1 L",
+   "Asit": "< 0.8",
+   "Hasat": "Geç hasat"
+  },
+  "description": "Yemeklik ve salatalık, yumuşak içimli natürel zeytinyağı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-09-13",
+  "soldCount": 5440,
+  "sampleReviews": [
+   {
+    "id": "r152-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-10-25"
+   },
+   {
+    "id": "r152-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-04-26"
+   },
+   {
+    "id": "r152-2",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-09-27"
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "slug": "kestane-bali-460-g",
+  "name": "Kestane Balı 460 g",
+  "brandId": "yayla",
+  "categoryId": "supermarket",
+  "subcategory": "Kahvaltılık",
+  "price": 399,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1761416351532-ede97c29fab8?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1771405317876-616a62efd97e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 260,
+  "stock": 0,
+  "seller": "Yayla",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "460 g",
+   "Tür": "Kestane balı",
+   "Sertifika": "Analizli"
+  },
+  "description": "Karadeniz yaylalarından, hafif acımsı tadıyla bilinen kestane balı.",
+  "tags": [],
+  "createdAt": "2026-10-14",
+  "soldCount": 780,
+  "sampleReviews": [
+   {
+    "id": "r153-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-11-01"
+   },
+   {
+    "id": "r153-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-05-02"
+   },
+   {
+    "id": "r153-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "id": 1001,
+  "slug": "baskili-oversize-tisort",
+  "name": "Baskılı Oversize Tişört",
+  "brandId": "kuzey",
+  "categoryId": "erkek",
+  "subcategory": "Tişört",
+  "price": 293.9,
+  "oldPrice": 352.9,
+  "images": [
+   "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 686,
+  "stock": 0,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.4,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz",
+     "Haki"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%100 Pamuk",
+   "Kalıp": "Oversize",
+   "Yaka": "Bisiklet yaka"
+  },
+  "description": "Yumuşak dokulu, yıkamada çekme yapmayan %100 pamuklu oversize tişört.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-06-22",
+  "soldCount": 2058,
+  "sampleReviews": [
+   {
+    "id": "r1001-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-01-07"
+   },
+   {
+    "id": "r1001-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-06-08"
+   },
+   {
+    "id": "r1001-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-11-09"
+   }
+  ]
+ },
+ {
+  "id": 1002,
+  "slug": "regular-fit-kot-pantolon",
+  "name": "Regular Fit Kot Pantolon",
+  "brandId": "denimci",
+  "categoryId": "erkek",
+  "subcategory": "Pantolon",
+  "price": 726.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1714143136372-ddaf8b606da7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 482,
+  "stock": 40,
+  "seller": "Denimci Resmi",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "28",
+     "30",
+     "32",
+     "34",
+     "36"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%98 Pamuk %2 Elastan",
+   "Kalıp": "Slim fit",
+   "Bel": "Normal bel"
+  },
+  "description": "Esnek kumaşı sayesinde gün boyu rahat, klasik beş cepli kot pantolon.",
+  "tags": [],
+  "createdAt": "2026-07-23",
+  "soldCount": 3374,
+  "sampleReviews": [
+   {
+    "id": "r1002-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-02-10"
+   },
+   {
+    "id": "r1002-1",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-07-11"
+   },
+   {
+    "id": "r1002-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-01-12"
+   }
+  ]
+ },
+ {
+  "id": 1003,
+  "slug": "kapusonlu-su-itici-parka",
+  "name": "Kapüşonlu Su İtici Parka",
+  "brandId": "kuzey",
+  "categoryId": "kadin",
+  "subcategory": "Mont & Kaban",
+  "price": 2075.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1612698693085-53829396ef41?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1561778233-89714b6f2033?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 108,
+  "stock": 6,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Lacivert",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Dış": "Su itici polyester",
+   "Astar": "Polar",
+   "Kapüşon": "Çıkarılabilir"
+  },
+  "description": "Yağmura ve rüzgâra dayanıklı, polar astarlı kışlık mont.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-24",
+  "soldCount": 540,
+  "sampleReviews": [
+   {
+    "id": "r1003-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-13"
+   },
+   {
+    "id": "r1003-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-08-14"
+   },
+   {
+    "id": "r1003-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-02-15"
+   }
+  ]
+ },
+ {
+  "id": 1004,
+  "slug": "deri-gunluk-sneaker",
+  "name": "Deri Günlük Sneaker",
+  "brandId": "adimla",
+  "categoryId": "ayakkabi-canta",
+  "subcategory": "Günlük Ayakkabı",
+  "price": 1322.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 1264,
+  "stock": 75,
+  "seller": "Adımla",
+  "sellerRating": 8.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "EVA",
+   "Üst": "File",
+   "Kullanım": "Günlük"
+  },
+  "description": "Hafif EVA tabanlı, nefes alan file yüzeyli günlük spor ayakkabı.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-09-25",
+  "soldCount": 7584,
+  "sampleReviews": [
+   {
+    "id": "r1004-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-16"
+   },
+   {
+    "id": "r1004-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-17"
+   },
+   {
+    "id": "r1004-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-18"
+   }
+  ]
+ },
+ {
+  "id": 1005,
+  "slug": "kanvas-gunluk-ayakkabi",
+  "name": "Kanvas Günlük Ayakkabı",
+  "brandId": "adimla",
+  "categoryId": "ayakkabi-canta",
+  "subcategory": "Günlük Ayakkabı",
+  "price": 1033.9,
+  "oldPrice": 1395.9,
+  "images": [
+   "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 1340,
+  "stock": 6,
+  "seller": "Adımla",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "38",
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "EVA",
+   "Üst": "File",
+   "Kullanım": "Günlük"
+  },
+  "description": "Hafif EVA tabanlı, nefes alan file yüzeyli günlük spor ayakkabı.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-10-26",
+  "soldCount": 4020,
+  "sampleReviews": [
+   {
+    "id": "r1005-0",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-19"
+   },
+   {
+    "id": "r1005-1",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-20"
+   },
+   {
+    "id": "r1005-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-21"
+   }
+  ]
+ },
+ {
+  "id": 1006,
+  "slug": "ponponlu-orme-bere",
+  "name": "Ponponlu Örme Bere",
+  "brandId": "kuzey",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Şapka & Bere",
+  "price": 145.9,
+  "oldPrice": 174.9,
+  "images": [
+   "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606453914790-b9be7cdb321f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1618354691792-d1d42acfd860?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 164,
+  "stock": 140,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Bordo",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Malzeme": "Akrilik",
+   "Beden": "Standart"
+  },
+  "description": "Yumuşak örgülü, kulakları tamamen kapatan kışlık bere.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-11-27",
+  "soldCount": 656,
+  "sampleReviews": [
+   {
+    "id": "r1006-0",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-22"
+   },
+   {
+    "id": "r1006-1",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-23"
+   },
+   {
+    "id": "r1006-2",
+    "author": "Deniz A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-24"
+   }
+  ]
+ },
+ {
+  "id": 1007,
+  "slug": "oxford-gomlek",
+  "name": "Oxford Gömlek",
+  "brandId": "atolye-34",
+  "categoryId": "erkek",
+  "subcategory": "Gömlek",
+  "price": 642.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1602810316693-3667c854239a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1776838103951-993ff1ffc916?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 35,
+  "stock": 75,
+  "seller": "Atölye 34",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Bej",
+     "Açık Mavi"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%55 Keten %45 Pamuk",
+   "Kol": "Uzun kol"
+  },
+  "description": "Yazın serin tutan, rahat kesim keten karışımlı gömlek.",
+  "tags": [],
+  "createdAt": "2026-12-28",
+  "soldCount": 140,
+  "sampleReviews": [
+   {
+    "id": "r1007-0",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-07-25"
+   },
+   {
+    "id": "r1007-1",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-26"
+   },
+   {
+    "id": "r1007-2",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-27"
+   }
+  ]
+ },
+ {
+  "id": 1008,
+  "slug": "kisa-kollu-keten-gomlek",
+  "name": "Kısa Kollu Keten Gömlek",
+  "brandId": "atolye-34",
+  "categoryId": "erkek",
+  "subcategory": "Gömlek",
+  "price": 492.9,
+  "oldPrice": 664.9,
+  "images": [
+   "https://images.unsplash.com/photo-1602810316693-3667c854239a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1776838103951-993ff1ffc916?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 59,
+  "stock": 0,
+  "seller": "Atölye 34",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Bej",
+     "Açık Mavi"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%55 Keten %45 Pamuk",
+   "Kol": "Uzun kol"
+  },
+  "description": "Yazın serin tutan, rahat kesim keten karışımlı gömlek.",
+  "tags": [],
+  "createdAt": "2026-01-01",
+  "soldCount": 177,
+  "sampleReviews": [
+   {
+    "id": "r1008-0",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-08-01"
+   },
+   {
+    "id": "r1008-1",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-02-02"
+   },
+   {
+    "id": "r1008-2",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-07-03"
+   }
+  ]
+ },
+ {
+  "id": 1009,
+  "slug": "kablosuz-kulak-ustu-kulaklik-lite",
+  "name": "Kablosuz Kulak Üstü Kulaklık Lite",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 2581.9,
+  "oldPrice": 3485.9,
+  "images": [
+   "https://images.unsplash.com/photo-1616750819287-955503f65d42?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 1021,
+  "stock": 40,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz",
+     "Mavi"
+    ]
+   }
+  ],
+  "specs": {
+   "Tip": "Kulak üstü",
+   "Bağlantı": "Bluetooth 5.3",
+   "Pil": "50 saat",
+   "Gürültü Engelleme": "Aktif (ANC)",
+   "Mikrofon": "Dahili"
+  },
+  "description": "Aktif gürültü engelleme ve 50 saat pil ömrüyle kablosuz kulaklık.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-02-02",
+  "soldCount": 8168,
+  "sampleReviews": [
+   {
+    "id": "r1009-0",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-09-04"
+   },
+   {
+    "id": "r1009-1",
+    "author": "Ayşe K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-03-05"
+   },
+   {
+    "id": "r1009-2",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-08-06"
+   }
+  ]
+ },
+ {
+  "id": 1010,
+  "slug": "akilli-telefon-x12-plus",
+  "name": "Akıllı Telefon X12 Plus",
+  "brandId": "nova",
+  "categoryId": "elektronik",
+  "subcategory": "Telefon",
+  "price": 21060.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1622532832487-b18b9c7f23d3?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1572983769201-d86187463c9f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1588177806780-51d021f6b2d2?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 567,
+  "stock": 75,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Depolama",
+    "options": [
+     "128 GB",
+     "256 GB"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Gece Siyahı",
+     "Buz Mavisi"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "6.5\" AMOLED 120 Hz",
+   "Kamera": "50 MP",
+   "Pil": "5000 mAh",
+   "RAM": "8 GB",
+   "İşlemci": "Sekiz çekirdek 2.8 GHz"
+  },
+  "description": "120 Hz AMOLED ekranlı, 5000 mAh pilli orta-üst segment akıllı telefon.",
+  "tags": [],
+  "createdAt": "2026-03-03",
+  "soldCount": 2268,
+  "sampleReviews": [
+   {
+    "id": "r1010-0",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-10-07"
+   },
+   {
+    "id": "r1010-1",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-04-08"
+   },
+   {
+    "id": "r1010-2",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": 1011,
+  "slug": "mekanik-klavye-full-size",
+  "name": "Mekanik Klavye Full Size",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Bilgisayar Aksesuarı",
+  "price": 1724.9,
+  "oldPrice": 2069.9,
+  "images": [
+   "https://images.unsplash.com/photo-1760708551859-6559dc9640b8?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.9,
+  "reviewCount": 130,
+  "stock": 140,
+  "seller": "Tuşla",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Switch",
+    "options": [
+     "Red",
+     "Brown",
+     "Blue"
+    ]
+   }
+  ],
+  "specs": {
+   "Düzen": "Türkçe Q",
+   "Aydınlatma": "RGB",
+   "Bağlantı": "USB-C"
+  },
+  "description": "Hot-swap destekli, RGB aydınlatmalı tenkeyless mekanik klavye.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-04-04",
+  "soldCount": 390,
+  "sampleReviews": [
+   {
+    "id": "r1011-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-11-10"
+   },
+   {
+    "id": "r1011-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-05-11"
+   },
+   {
+    "id": "r1011-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-10-12"
+   }
+  ]
+ },
+ {
+  "id": 1012,
+  "slug": "ergonomik-dikey-mouse",
+  "name": "Ergonomik Dikey Mouse",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Bilgisayar Aksesuarı",
+  "price": 542.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1629121291243-7b5e885cce9b?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 1168,
+  "stock": 140,
+  "seller": "Tuşla",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "DPI": "4000",
+   "Bağlantı": "2.4 GHz + Bluetooth",
+   "Pil": "Şarjlı"
+  },
+  "description": "Sessiz tıklamalı, çift bağlantılı, şarj edilebilir kablosuz mouse.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-05-05",
+  "soldCount": 9344,
+  "sampleReviews": [
+   {
+    "id": "r1012-0",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-01-13"
+   },
+   {
+    "id": "r1012-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-06-14"
+   },
+   {
+    "id": "r1012-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-11-15"
+   }
+  ]
+ },
+ {
+  "id": 1013,
+  "slug": "akilli-saat-fit-3-sport",
+  "name": "Akıllı Saat Fit 3 Sport",
+  "brandId": "nova",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Akıllı Saat",
+  "price": 3704.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1680113727062-8a118574b782?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1722153105551-cfea928e80de?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1553545204-4f7d339aa06a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 3.9,
+  "reviewCount": 196,
+  "stock": 0,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Kordon",
+    "options": [
+     "Silikon",
+     "Metal"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "1.4\" AMOLED",
+   "Su Geçirmezlik": "5 ATM",
+   "Pil": "10 gün",
+   "Sensörler": "Nabız, SpO2, GPS"
+  },
+  "description": "Nabız, uyku ve adım takibi yapan, 10 gün pil ömürlü akıllı saat.",
+  "tags": [],
+  "createdAt": "2026-06-06",
+  "soldCount": 1568,
+  "sampleReviews": [
+   {
+    "id": "r1013-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-16"
+   },
+   {
+    "id": "r1013-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-07-17"
+   },
+   {
+    "id": "r1013-2",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-01-18"
+   }
+  ]
+ },
+ {
+  "id": 1014,
+  "slug": "10-000-mah-slim-powerbank",
+  "name": "10.000 mAh Slim Powerbank",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Powerbank",
+  "price": 942.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1566554738544-d962991c3fee?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.1,
+  "reviewCount": 1332,
+  "stock": 75,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Kapasite": "20.000 mAh",
+   "Çıkış": "22.5 W hızlı şarj",
+   "Port": "2x USB-A, 1x USB-C"
+  },
+  "description": "Hızlı şarj destekli, aynı anda üç cihaz şarj edebilen taşınabilir batarya.",
+  "tags": [],
+  "createdAt": "2026-07-07",
+  "soldCount": 6660,
+  "sampleReviews": [
+   {
+    "id": "r1014-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-19"
+   },
+   {
+    "id": "r1014-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-20"
+   },
+   {
+    "id": "r1014-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-21"
+   }
+  ]
+ },
+ {
+  "id": 1015,
+  "slug": "porselen-cay-bardagi-seti",
+  "name": "Porselen Çay Bardağı Seti",
+  "brandId": "cini-evi",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 480.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1757079649052-a24c6ab32c64?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1661685249322-bea84eac9b13?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1566346289644-4e9c3dce657d?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 5,
+  "reviewCount": 272,
+  "stock": 0,
+  "seller": "Çini Evi",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Turkuaz",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "specs": {
+   "Adet": "6 fincan + 6 tabak",
+   "Malzeme": "Porselen"
+  },
+  "description": "El boyaması desenli 6 kişilik Türk kahvesi fincan takımı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-08",
+  "soldCount": 1360,
+  "sampleReviews": [
+   {
+    "id": "r1015-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-22"
+   },
+   {
+    "id": "r1015-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-23"
+   },
+   {
+    "id": "r1015-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": 1016,
+  "slug": "ranforce-nevresim-takimi",
+  "name": "Ranforce Nevresim Takımı",
+  "brandId": "uykucu",
+  "categoryId": "ev-yasam",
+  "subcategory": "Ev Tekstili",
+  "price": 1065.9,
+  "oldPrice": 1278.9,
+  "images": [
+   "https://images.unsplash.com/photo-1601276174812-63280a55656e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1762199904138-d163fe89540a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1564019472231-4586c552dc27?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 745,
+  "stock": 140,
+  "seller": "Uykucu Tekstil",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boyut",
+    "options": [
+     "Tek kişilik",
+     "Çift kişilik"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Ranforce pamuk",
+   "İçerik": "Nevresim, çarşaf, 2 yastık kılıfı"
+  },
+  "description": "Nefes alan ranforce pamuktan, kolay ütülenen nevresim takımı.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-09-09",
+  "soldCount": 2235,
+  "sampleReviews": [
+   {
+    "id": "r1016-0",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-25"
+   },
+   {
+    "id": "r1016-1",
+    "author": "Emre Ş.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-26"
+   },
+   {
+    "id": "r1016-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-27"
+   }
+  ]
+ },
+ {
+  "id": 1017,
+  "slug": "dokunmatik-gece-lambasi",
+  "name": "Dokunmatik Gece Lambası",
+  "brandId": "isikhane",
+  "categoryId": "ev-yasam",
+  "subcategory": "Aydınlatma",
+  "price": 683.9,
+  "oldPrice": 854.9,
+  "images": [
+   "https://images.unsplash.com/photo-1570974802254-4b0ad1a755f5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1580130281320-0ef0754f2bf7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 93,
+  "stock": 75,
+  "seller": "Işıkhane",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Işık Rengi": "Ayarlanabilir",
+   "Güç": "8 W",
+   "Özellik": "Dokunmatik"
+  },
+  "description": "Üç renk sıcaklığı ve kademeli parlaklık ayarı olan katlanır LED lamba.",
+  "tags": [],
+  "createdAt": "2026-10-10",
+  "soldCount": 372,
+  "sampleReviews": [
+   {
+    "id": "r1017-0",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-01"
+   },
+   {
+    "id": "r1017-1",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-02"
+   },
+   {
+    "id": "r1017-2",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-03"
+   }
+  ]
+ },
+ {
+  "id": 1018,
+  "slug": "dokum-izgara-tava-26-cm",
+  "name": "Döküm Izgara Tava 26 cm",
+  "brandId": "mutfakci",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 1468.9,
+  "oldPrice": 1835.9,
+  "images": [
+   "https://images.unsplash.com/photo-1603038124597-2c5c207edf47?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1637739699971-7d4d5194e75c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1586524068358-77d2196875e7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 347,
+  "stock": 40,
+  "seller": "Mutfakçı",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Çap": "28 cm",
+   "Malzeme": "Döküm demir",
+   "Ocak": "İndüksiyon uyumlu"
+  },
+  "description": "Isıyı eşit dağıtan, ömürlük döküm demir tava.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-11-11",
+  "soldCount": 2082,
+  "sampleReviews": [
+   {
+    "id": "r1018-0",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-07-04"
+   },
+   {
+    "id": "r1018-1",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-05"
+   },
+   {
+    "id": "r1018-2",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-06"
+   }
+  ]
+ },
+ {
+  "id": 1019,
+  "slug": "saksi-bitki-pasa-kilici",
+  "name": "Saksı Bitki Paşa Kılıcı",
+  "brandId": "yesil-kose",
+  "categoryId": "ev-yasam",
+  "subcategory": "Dekorasyon",
+  "price": 504.9,
+  "oldPrice": 681.9,
+  "images": [
+   "https://images.unsplash.com/photo-1525498128493-380d1990a112?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1700213040197-d13ed110bfb9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 52,
+  "stock": 140,
+  "seller": "Yeşil Köşe",
+  "sellerRating": 9.4,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boy",
+    "options": [
+     "40 cm",
+     "70 cm"
+    ]
+   }
+  ],
+  "specs": {
+   "Işık": "Yarı gölge",
+   "Sulama": "Haftada 1"
+  },
+  "description": "Bakımı kolay, salonlara canlılık katan Monstera deliciosa.",
+  "tags": [],
+  "createdAt": "2026-12-12",
+  "soldCount": 208,
+  "sampleReviews": [
+   {
+    "id": "r1019-0",
+    "author": "Gizem T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-08-07"
+   },
+   {
+    "id": "r1019-1",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-02-08"
+   },
+   {
+    "id": "r1019-2",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-07-09"
+   }
+  ]
+ },
+ {
+  "id": 1020,
+  "slug": "seramik-saksi-seti",
+  "name": "Seramik Saksı Seti",
+  "brandId": "yesil-kose",
+  "categoryId": "ev-yasam",
+  "subcategory": "Dekorasyon",
+  "price": 394.9,
+  "oldPrice": 493.9,
+  "images": [
+   "https://images.unsplash.com/photo-1525498128493-380d1990a112?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1700213040197-d13ed110bfb9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.0,
+  "reviewCount": 82,
+  "stock": 6,
+  "seller": "Yeşil Köşe",
+  "sellerRating": 9.3,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Boy",
+    "options": [
+     "40 cm",
+     "70 cm"
+    ]
+   }
+  ],
+  "specs": {
+   "Işık": "Yarı gölge",
+   "Sulama": "Haftada 1"
+  },
+  "description": "Bakımı kolay, salonlara canlılık katan Monstera deliciosa.",
+  "tags": [],
+  "createdAt": "2026-01-13",
+  "soldCount": 656,
+  "sampleReviews": [
+   {
+    "id": "r1020-0",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-09-10"
+   },
+   {
+    "id": "r1020-1",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-03-11"
+   },
+   {
+    "id": "r1020-2",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-08-12"
+   }
+  ]
+ },
+ {
+  "id": 1021,
+  "slug": "hyaluronik-asit-serum",
+  "name": "Hyaluronik Asit Serum",
+  "brandId": "saf",
+  "categoryId": "kozmetik",
+  "subcategory": "Cilt Bakımı",
+  "price": 335.9,
+  "oldPrice": 419.9,
+  "images": [
+   "https://images.unsplash.com/photo-1585945037805-5fd82c2e60b1?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1552046122-03184de85e08?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1763503834047-ac85c4105c0b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 488,
+  "stock": 140,
+  "seller": "Saf Kozmetik",
+  "sellerRating": 9.2,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Hacim",
+    "options": [
+     "50 ml",
+     "100 ml"
+    ]
+   }
+  ],
+  "specs": {
+   "Cilt Tipi": "Tüm ciltler",
+   "İçerik": "Hyaluronik asit"
+  },
+  "description": "Hafif dokulu, gün boyu nem sağlayan hyaluronik asitli krem.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-02-14",
+  "soldCount": 2928,
+  "sampleReviews": [
+   {
+    "id": "r1021-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-10-13"
+   },
+   {
+    "id": "r1021-1",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-04-14"
+   },
+   {
+    "id": "r1021-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-09-15"
+   }
+  ]
+ },
+ {
+  "id": 1022,
+  "slug": "eau-de-parfum-50-ml",
+  "name": "Eau de Parfum 50 ml",
+  "brandId": "esans",
+  "categoryId": "kozmetik",
+  "subcategory": "Parfüm",
+  "price": 1880.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1761659760494-32b921a2449f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1458538977777-0549b2370168?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 89,
+  "stock": 140,
+  "seller": "Esans Parfümeri",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Koku",
+    "options": [
+     "Odunsu",
+     "Çiçeksi",
+     "Ferah"
+    ]
+   }
+  ],
+  "specs": {
+   "Hacim": "100 ml",
+   "Kalıcılık": "8+ saat"
+  },
+  "description": "Kalıcılığı yüksek, üç farklı koku notası seçeneği olan parfüm.",
+  "tags": [],
+  "createdAt": "2026-03-15",
+  "soldCount": 801,
+  "sampleReviews": [
+   {
+    "id": "r1022-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-11-16"
+   },
+   {
+    "id": "r1022-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-05-17"
+   },
+   {
+    "id": "r1022-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-10-18"
+   }
+  ]
+ },
+ {
+  "id": 1023,
+  "slug": "gunes-spreyi-spf-50",
+  "name": "Güneş Spreyi SPF 50",
+  "brandId": "saf",
+  "categoryId": "kozmetik",
+  "subcategory": "Güneş Bakımı",
+  "price": 388.9,
+  "oldPrice": 485.9,
+  "images": [
+   "https://images.unsplash.com/photo-1594055103006-7871176f1a7e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1623676714504-edd78728155e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1594527964562-32ed6eb11709?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 348,
+  "stock": 40,
+  "seller": "Saf Kozmetik",
+  "sellerRating": 9.7,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Koruma": "SPF 50+",
+   "Doku": "Yağsız"
+  },
+  "description": "Beyaz iz bırakmayan, yüksek korumalı yüz güneş kremi.",
+  "tags": [],
+  "createdAt": "2026-04-16",
+  "soldCount": 3132,
+  "sampleReviews": [
+   {
+    "id": "r1023-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-01-19"
+   },
+   {
+    "id": "r1023-1",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-06-20"
+   },
+   {
+    "id": "r1023-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-11-21"
+   }
+  ]
+ },
+ {
+  "id": 1024,
+  "slug": "lavanta-ozlu-sabun-seti",
+  "name": "Lavanta Özlü Sabun Seti",
+  "brandId": "ege-ustasi",
+  "categoryId": "kozmetik",
+  "subcategory": "Kişisel Bakım",
+  "price": 174.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1781080922537-7d5338f96e95?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1775210603565-37cc9269326f?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1546552768-9e3a94b38a59?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 223,
+  "stock": 6,
+  "seller": "Ege Ustası",
+  "sellerRating": 9.1,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Adet": "4 x 125 g",
+   "İçerik": "Saf zeytinyağı"
+  },
+  "description": "Ayvalık zeytinyağından soğuk yöntemle üretilmiş el yapımı sabunlar.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-05-17",
+  "soldCount": 1338,
+  "sampleReviews": [
+   {
+    "id": "r1024-0",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-22"
+   },
+   {
+    "id": "r1024-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-07-23"
+   },
+   {
+    "id": "r1024-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-01-24"
+   }
+  ]
+ },
+ {
+  "id": 1025,
+  "slug": "veri-yapilari-ve-algoritmalar",
+  "name": "Veri Yapıları ve Algoritmalar",
+  "brandId": "bilim-yayinlari",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Kitap",
+  "price": 512.9,
+  "oldPrice": 614.9,
+  "images": [
+   "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 5,
+  "reviewCount": 86,
+  "stock": 18,
+  "seller": "Kitapçı Kadıköy",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Sayfa": "1024",
+   "Kapak": "Ciltli",
+   "Dil": "Türkçe"
+  },
+  "description": "Bilgisayar mühendisliği öğrencileri için temel algoritma kitabı.",
+  "tags": [],
+  "createdAt": "2026-06-18",
+  "soldCount": 688,
+  "sampleReviews": [
+   {
+    "id": "r1025-0",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-25"
+   },
+   {
+    "id": "r1025-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-08-26"
+   },
+   {
+    "id": "r1025-2",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-27"
+   }
+  ]
+ },
+ {
+  "id": 1026,
+  "slug": "kareli-defter-a4",
+  "name": "Kareli Defter A4",
+  "brandId": "kagithane",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Defter",
+  "price": 104.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1501618669935-18b6ecb13d6d?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1772588627475-fd08b4e4d7ce?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 361,
+  "stock": 75,
+  "seller": "Kâğıthane",
+  "sellerRating": 9.6,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kapak",
+    "options": [
+     "Siyah",
+     "Kraft",
+     "Yeşil"
+    ]
+   }
+  ],
+  "specs": {
+   "Boyut": "A5",
+   "Sayfa": "160",
+   "Kâğıt": "100 g/m²"
+  },
+  "description": "Mürekkep geçirmeyen kalın kâğıtlı noktalı defter.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-07-19",
+  "soldCount": 1083,
+  "sampleReviews": [
+   {
+    "id": "r1026-0",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-01"
+   },
+   {
+    "id": "r1026-1",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-02"
+   },
+   {
+    "id": "r1026-2",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-03"
+   }
+  ]
+ },
+ {
+  "id": 1027,
+  "slug": "spiralli-cizgili-defter",
+  "name": "Spiralli Çizgili Defter",
+  "brandId": "kagithane",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Defter",
+  "price": 82.9,
+  "oldPrice": 111.9,
+  "images": [
+   "https://images.unsplash.com/photo-1501618669935-18b6ecb13d6d?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1772588627475-fd08b4e4d7ce?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 1039,
+  "stock": 6,
+  "seller": "Kâğıthane",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Kapak",
+    "options": [
+     "Siyah",
+     "Kraft",
+     "Yeşil"
+    ]
+   }
+  ],
+  "specs": {
+   "Boyut": "A5",
+   "Sayfa": "160",
+   "Kâğıt": "100 g/m²"
+  },
+  "description": "Mürekkep geçirmeyen kalın kâğıtlı noktalı defter.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-20",
+  "soldCount": 7273,
+  "sampleReviews": [
+   {
+    "id": "r1027-0",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-04"
+   },
+   {
+    "id": "r1027-1",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-05"
+   },
+   {
+    "id": "r1027-2",
+    "author": "Gizem T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-06"
+   }
+  ]
+ },
+ {
+  "id": 1028,
+  "slug": "kelime-avi-kutu-oyunu",
+  "name": "Kelime Avı Kutu Oyunu",
+  "brandId": "masa-basi",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Kutu Oyunu",
+  "price": 988.9,
+  "oldPrice": 1186.9,
+  "images": [
+   "https://images.unsplash.com/photo-1763875067516-e947790c74ac?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1547638375-ebf04735d792?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 267,
+  "stock": 6,
+  "seller": "Masa Başı Oyun",
+  "sellerRating": 9.4,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Oyuncu": "2-5",
+   "Süre": "60-90 dk",
+   "Yaş": "12+"
+  },
+  "description": "Kaynak toplayıp ticaret yaptığınız, arkadaş akşamlarının favorisi kutu oyunu.",
+  "tags": [],
+  "createdAt": "2026-09-21",
+  "soldCount": 801,
+  "sampleReviews": [
+   {
+    "id": "r1028-0",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-07"
+   },
+   {
+    "id": "r1028-1",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-08"
+   },
+   {
+    "id": "r1028-2",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-09"
+   }
+  ]
+ },
+ {
+  "id": 1029,
+  "slug": "cocuklar-icin-hafiza-oyunu",
+  "name": "Çocuklar İçin Hafıza Oyunu",
+  "brandId": "masa-basi",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Kutu Oyunu",
+  "price": 818.9,
+  "oldPrice": 1105.9,
+  "images": [
+   "https://images.unsplash.com/photo-1763875067516-e947790c74ac?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1547638375-ebf04735d792?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 118,
+  "stock": 6,
+  "seller": "Masa Başı Oyun",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Oyuncu": "2-5",
+   "Süre": "60-90 dk",
+   "Yaş": "12+"
+  },
+  "description": "Kaynak toplayıp ticaret yaptığınız, arkadaş akşamlarının favorisi kutu oyunu.",
+  "tags": [],
+  "createdAt": "2026-10-22",
+  "soldCount": 590,
+  "sampleReviews": [
+   {
+    "id": "r1029-0",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-07-10"
+   },
+   {
+    "id": "r1029-1",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-01-11"
+   },
+   {
+    "id": "r1029-2",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-12"
+   }
+  ]
+ },
+ {
+  "id": 1030,
+  "slug": "1000-parca-puzzle-galata",
+  "name": "1000 Parça Puzzle — Galata",
+  "brandId": "parca-parca",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Puzzle",
+  "price": 264.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1611546191222-96fb7afd5af9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1588591795084-1770cb3be374?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1494059980473-813e73ee784b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 277,
+  "stock": 0,
+  "seller": "Parça Parça",
+  "sellerRating": 9.2,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Parça": "1000",
+   "Boyut": "68 x 48 cm"
+  },
+  "description": "Kapadokya balonlarını konu alan 1000 parçalık yapboz.",
+  "tags": [],
+  "createdAt": "2026-11-23",
+  "soldCount": 1939,
+  "sampleReviews": [
+   {
+    "id": "r1030-0",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-08-13"
+   },
+   {
+    "id": "r1030-1",
+    "author": "Mehmet T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-02-14"
+   },
+   {
+    "id": "r1030-2",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": 1031,
+  "slug": "100-parca-cocuk-puzzle-hayvanlar",
+  "name": "100 Parça Çocuk Puzzle — Hayvanlar",
+  "brandId": "parca-parca",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Puzzle",
+  "price": 225.9,
+  "oldPrice": 270.9,
+  "images": [
+   "https://images.unsplash.com/photo-1611546191222-96fb7afd5af9?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1588591795084-1770cb3be374?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1494059980473-813e73ee784b?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 98,
+  "stock": 0,
+  "seller": "Parça Parça",
+  "sellerRating": 9.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Parça": "1000",
+   "Boyut": "68 x 48 cm"
+  },
+  "description": "Kapadokya balonlarını konu alan 1000 parçalık yapboz.",
+  "tags": [],
+  "createdAt": "2026-12-24",
+  "soldCount": 490,
+  "sampleReviews": [
+   {
+    "id": "r1031-0",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-09-16"
+   },
+   {
+    "id": "r1031-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-03-17"
+   },
+   {
+    "id": "r1031-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-08-18"
+   }
+  ]
+ },
+ {
+  "id": 1032,
+  "slug": "turk-kahvesi-250-g",
+  "name": "Türk Kahvesi 250 g",
+  "brandId": "kavurucu",
+  "categoryId": "supermarket",
+  "subcategory": "Kahve",
+  "price": 260.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1509785307050-d4066910ec1e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 2320,
+  "stock": 0,
+  "seller": "Kavurucu",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kavrum",
+    "options": [
+     "Orta",
+     "Koyu"
+    ]
+   }
+  ],
+  "specs": {
+   "Ağırlık": "500 g",
+   "Paket": "Vakumlu"
+  },
+  "description": "Taze çekilmiş, köpüğü bol geleneksel Türk kahvesi.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-01-25",
+  "soldCount": 16240,
+  "sampleReviews": [
+   {
+    "id": "r1032-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-10-19"
+   },
+   {
+    "id": "r1032-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-04-20"
+   },
+   {
+    "id": "r1032-2",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-09-21"
+   }
+  ]
+ },
+ {
+  "id": 1033,
+  "slug": "cevizli-baklava-1-kg",
+  "name": "Cevizli Baklava 1 kg",
+  "brandId": "gaziantep-ustasi",
+  "categoryId": "supermarket",
+  "subcategory": "Tatlı",
+  "price": 992.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1783199352933-1cbbc176eb0c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1778448806128-18e8354356e1?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1761828122856-8703baac8e86?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 1166,
+  "stock": 6,
+  "seller": "Gaziantep Ustası",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Gramaj",
+    "options": [
+     "500 g",
+     "1 kg"
+    ]
+   }
+  ],
+  "specs": {
+   "Teslimat": "Ertesi gün",
+   "Raf Ömrü": "7 gün"
+  },
+  "description": "Günlük üretim, bol Antep fıstıklı ev baklavası. Soğuk zincirle gönderilir.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-02-26",
+  "soldCount": 8162,
+  "sampleReviews": [
+   {
+    "id": "r1033-0",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-11-22"
+   },
+   {
+    "id": "r1033-1",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-05-23"
+   },
+   {
+    "id": "r1033-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-10-24"
+   }
+  ]
+ },
+ {
+  "id": 1034,
+  "slug": "fistikli-sarma-500-g",
+  "name": "Fıstıklı Sarma 500 g",
+  "brandId": "gaziantep-ustasi",
+  "categoryId": "supermarket",
+  "subcategory": "Tatlı",
+  "price": 785.9,
+  "oldPrice": 1060.9,
+  "images": [
+   "https://images.unsplash.com/photo-1783199352933-1cbbc176eb0c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1778448806128-18e8354356e1?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1761828122856-8703baac8e86?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.9,
+  "reviewCount": 493,
+  "stock": 18,
+  "seller": "Gaziantep Ustası",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Gramaj",
+    "options": [
+     "500 g",
+     "1 kg"
+    ]
+   }
+  ],
+  "specs": {
+   "Teslimat": "Ertesi gün",
+   "Raf Ömrü": "7 gün"
+  },
+  "description": "Günlük üretim, bol Antep fıstıklı ev baklavası. Soğuk zincirle gönderilir.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-03-27",
+  "soldCount": 4437,
+  "sampleReviews": [
+   {
+    "id": "r1034-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-01-25"
+   },
+   {
+    "id": "r1034-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-06-26"
+   },
+   {
+    "id": "r1034-2",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-11-27"
+   }
+  ]
+ },
+ {
+  "id": 1035,
+  "slug": "cicek-bali-850-g",
+  "name": "Çiçek Balı 850 g",
+  "brandId": "yayla",
+  "categoryId": "supermarket",
+  "subcategory": "Kahvaltılık",
+  "price": 626.9,
+  "oldPrice": 751.9,
+  "images": [
+   "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1613548058193-1cd24c1bebcf?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 133,
+  "stock": 6,
+  "seller": "Yayla Arıcılık",
+  "sellerRating": 9.6,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "850 g",
+   "Tür": "Çiçek balı",
+   "Sertifika": "Organik"
+  },
+  "description": "Karadeniz yaylalarından, katkısız organik çiçek balı.",
+  "tags": [],
+  "createdAt": "2026-04-28",
+  "soldCount": 931,
+  "sampleReviews": [
+   {
+    "id": "r1035-0",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-02-01"
+   },
+   {
+    "id": "r1035-1",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-07-02"
+   },
+   {
+    "id": "r1035-2",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-01-03"
+   }
+  ]
+ },
+ {
+  "id": 1036,
+  "slug": "ev-yapimi-eriste-500-g",
+  "name": "Ev Yapımı Erişte 500 g",
+  "brandId": "kayseri-mutfagi",
+  "categoryId": "supermarket",
+  "subcategory": "Hazır Yemek",
+  "price": 359.9,
+  "oldPrice": 485.9,
+  "images": [
+   "https://images.unsplash.com/photo-1638502338747-f7f368214cce?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.9,
+  "reviewCount": 412,
+  "stock": 75,
+  "seller": "Kayseri Mutfağı",
+  "sellerRating": 9.3,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "1 kg",
+   "Saklama": "Dondurucuda 3 ay"
+  },
+  "description": "El açması, dondurulmuş Kayseri mantısı. 8 dakikada pişer.",
+  "tags": [],
+  "createdAt": "2026-05-01",
+  "soldCount": 2472,
+  "sampleReviews": [
+   {
+    "id": "r1036-0",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-03-04"
+   },
+   {
+    "id": "r1036-1",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-08-05"
+   },
+   {
+    "id": "r1036-2",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-02-06"
+   }
+  ]
+ },
+ {
+  "id": 1037,
+  "slug": "zeytinyagi-sizma-1-l",
+  "name": "Zeytinyağı Sızma 1 L",
+  "brandId": "ege-ustasi",
+  "categoryId": "supermarket",
+  "subcategory": "Yağ",
+  "price": 849.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1757801333175-65177bd6969c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1552592074-ea7a91b851b3?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 5.0,
+  "reviewCount": 174,
+  "stock": 6,
+  "seller": "Ege Ustası",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Hacim": "2 L",
+   "Asit": "< 0.5",
+   "Hasat": "Erken hasat"
+  },
+  "description": "Soğuk sıkım, erken hasat natürel sızma zeytinyağı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-06-02",
+  "soldCount": 1392,
+  "sampleReviews": [
+   {
+    "id": "r1037-0",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-04-07"
+   },
+   {
+    "id": "r1037-1",
+    "author": "Deniz A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-09-08"
+   },
+   {
+    "id": "r1037-2",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-03-09"
+   }
+  ]
+ },
+ {
+  "id": 1038,
+  "slug": "kablosuz-kulak-ici-kulaklik-pod-pro",
+  "name": "Kablosuz Kulak İçi Kulaklık Pod Pro",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 1039.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1783890848515-c0dc28b25ef2?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1578319439584-104c94d37305?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.6,
+  "reviewCount": 853,
+  "stock": 6,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 9.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "specs": {
+   "Tip": "Kulak içi (TWS)",
+   "Bağlantı": "Bluetooth 5.3",
+   "Pil": "6 saat (+24 saat kutu)",
+   "Gürültü Engelleme": "Pasif",
+   "Mikrofon": "Çift mikrofon"
+  },
+  "description": "Cebe sığan şarj kutusuyla gün boyu müzik. Dokunmatik kontrol, hızlı eşleşme.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-07-03",
+  "soldCount": 7677,
+  "sampleReviews": [
+   {
+    "id": "r1038-0",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-05-10"
+   },
+   {
+    "id": "r1038-1",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-10-11"
+   },
+   {
+    "id": "r1038-2",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-04-12"
+   }
+  ]
+ },
+ {
+  "id": 1039,
+  "slug": "oyuncu-kulakligi-kablolu",
+  "name": "Oyuncu Kulaklığı Kablolu",
+  "brandId": "tusla",
+  "categoryId": "elektronik",
+  "subcategory": "Kulaklık",
+  "price": 1422.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1677086813101-496781a0f327?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1610041321327-b794c052db27?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 439,
+  "stock": 18,
+  "seller": "Tuşla",
+  "sellerRating": 8.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Tip": "Kulak üstü",
+   "Bağlantı": "USB + 3.5 mm",
+   "Pil": "Kablolu",
+   "Gürültü Engelleme": "Mikrofonda",
+   "Mikrofon": "Çıkarılabilir, esnek"
+  },
+  "description": "Sanal 7.1 surround ses, yumuşak kulak pedleri ve RGB aydınlatma. Uzun oyun seansları için.",
+  "tags": [],
+  "createdAt": "2026-08-04",
+  "soldCount": 3512,
+  "sampleReviews": [
+   {
+    "id": "r1039-0",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-06-13"
+   },
+   {
+    "id": "r1039-1",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-11-14"
+   },
+   {
+    "id": "r1039-2",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-05-15"
+   }
+  ]
+ },
+ {
+  "id": 1040,
+  "slug": "akilli-telefon-a5-lite",
+  "name": "Akıllı Telefon A5 Lite",
+  "brandId": "nova",
+  "categoryId": "elektronik",
+  "subcategory": "Telefon",
+  "price": 8225.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1612442443556-09b5b309e637?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 3.9,
+  "reviewCount": 1418,
+  "stock": 18,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Depolama",
+    "options": [
+     "64 GB",
+     "128 GB"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Yeşil"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "6.6\" LCD 90 Hz",
+   "Kamera": "50 MP",
+   "Pil": "5000 mAh",
+   "RAM": "4 GB",
+   "İşlemci": "Sekiz çekirdek 2.2 GHz"
+  },
+  "description": "Büyük ekran ve iki gün giden pil; günlük kullanım için uygun fiyatlı akıllı telefon.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-09-05",
+  "soldCount": 12762,
+  "sampleReviews": [
+   {
+    "id": "r1040-0",
+    "author": "Ayşe K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-07-16"
+   },
+   {
+    "id": "r1040-1",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-01-17"
+   },
+   {
+    "id": "r1040-2",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-06-18"
+   }
+  ]
+ },
+ {
+  "id": 1041,
+  "slug": "akilli-bileklik-band-2-pro",
+  "name": "Akıllı Bileklik Band 2 Pro",
+  "brandId": "nova",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Akıllı Bileklik",
+  "price": 1015.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1690016424217-03f4d9427a6a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 535,
+  "stock": 40,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Kordon",
+    "options": [
+     "Siyah",
+     "Lacivert",
+     "Pembe"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "1.6\" AMOLED",
+   "Su Geçirmezlik": "5 ATM",
+   "Pil": "14 gün",
+   "Sensörler": "Nabız, SpO2, uyku"
+  },
+  "description": "Adım, nabız ve uyku takibi; iki haftaya varan pil ömrü.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-10-06",
+  "soldCount": 4815,
+  "sampleReviews": [
+   {
+    "id": "r1041-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-08-19"
+   },
+   {
+    "id": "r1041-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-02-20"
+   },
+   {
+    "id": "r1041-2",
+    "author": "Can Ö.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-07-21"
+   }
+  ]
+ },
+ {
+  "id": 1042,
+  "slug": "akilli-bileklik-cocuk",
+  "name": "Akıllı Bileklik Çocuk",
+  "brandId": "nova",
+  "categoryId": "saat-aksesuar",
+  "subcategory": "Akıllı Bileklik",
+  "price": 811.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1690016424217-03f4d9427a6a?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.1,
+  "reviewCount": 1289,
+  "stock": 75,
+  "seller": "Nova Resmi Mağaza",
+  "sellerRating": 9.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Kordon",
+    "options": [
+     "Siyah",
+     "Lacivert",
+     "Pembe"
+    ]
+   }
+  ],
+  "specs": {
+   "Ekran": "1.6\" AMOLED",
+   "Su Geçirmezlik": "5 ATM",
+   "Pil": "14 gün",
+   "Sensörler": "Nabız, SpO2, uyku"
+  },
+  "description": "Adım, nabız ve uyku takibi; iki haftaya varan pil ömrü.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-11-07",
+  "soldCount": 6445,
+  "sampleReviews": [
+   {
+    "id": "r1042-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-22"
+   },
+   {
+    "id": "r1042-1",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-03-23"
+   },
+   {
+    "id": "r1042-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-08-24"
+   }
+  ]
+ },
+ {
+  "id": 1043,
+  "slug": "tasinabilir-hoparlor-go-10",
+  "name": "Taşınabilir Hoparlör Go 10",
+  "brandId": "ritim",
+  "categoryId": "elektronik",
+  "subcategory": "Hoparlör",
+  "price": 1712.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 466,
+  "stock": 0,
+  "seller": "Ritim Ses",
+  "sellerRating": 9.1,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "specs": {
+   "Güç": "20 W",
+   "Pil": "12 saat",
+   "Su Geçirmezlik": "IP67",
+   "Bağlantı": "Bluetooth 5.1"
+  },
+  "description": "Suya ve toza dayanıklı, güçlü baslı taşınabilir hoparlör. Plaj ve kamp için ideal.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-12-08",
+  "soldCount": 3262,
+  "sampleReviews": [
+   {
+    "id": "r1043-0",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-25"
+   },
+   {
+    "id": "r1043-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-04-26"
+   },
+   {
+    "id": "r1043-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-09-27"
+   }
+  ]
+ },
+ {
+  "id": 1044,
+  "slug": "su-gecirmez-dus-hoparloru",
+  "name": "Su Geçirmez Duş Hoparlörü",
+  "brandId": "sonik",
+  "categoryId": "elektronik",
+  "subcategory": "Hoparlör",
+  "price": 526.9,
+  "oldPrice": 710.9,
+  "images": [
+   "https://images.unsplash.com/photo-1507878566509-a0dbe19677a5?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1547052178-7f2c5a20c332?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 493,
+  "stock": 18,
+  "seller": "Sonik Türkiye",
+  "sellerRating": 9.2,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Güç": "5 W",
+   "Pil": "8 saat",
+   "Su Geçirmezlik": "IPX4",
+   "Bağlantı": "Bluetooth 5.0"
+  },
+  "description": "Avuç içi boyutunda, askı halkalı mini hoparlör.",
+  "tags": [],
+  "createdAt": "2026-01-09",
+  "soldCount": 3944,
+  "sampleReviews": [
+   {
+    "id": "r1044-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-01"
+   },
+   {
+    "id": "r1044-1",
+    "author": "Burak Y.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-05-02"
+   },
+   {
+    "id": "r1044-2",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "id": 1045,
+  "slug": "basic-bisiklet-yaka-tisort",
+  "name": "Basic Bisiklet Yaka Tişört",
+  "brandId": "pamukcu",
+  "categoryId": "kadin",
+  "subcategory": "Tişört",
+  "price": 202.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1778671394516-8270eac13c42?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 688,
+  "stock": 140,
+  "seller": "Pamukçu",
+  "sellerRating": 9.1,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Beyaz",
+     "Siyah",
+     "Gri"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%100 Pamuk",
+   "Kalıp": "Regular",
+   "Yaka": "V yaka"
+  },
+  "description": "Her gün giyilebilecek sade, ince pamuklu V yaka tişört.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-02-10",
+  "soldCount": 4128,
+  "sampleReviews": [
+   {
+    "id": "r1045-0",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-04"
+   },
+   {
+    "id": "r1045-1",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-06-05"
+   },
+   {
+    "id": "r1045-2",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-11-06"
+   }
+  ]
+ },
+ {
+  "id": 1046,
+  "slug": "crop-tisort",
+  "name": "Crop Tişört",
+  "brandId": "pamukcu",
+  "categoryId": "kadin",
+  "subcategory": "Tişört",
+  "price": 164.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1651761179569-4ba2aa054997?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1778671394516-8270eac13c42?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 3.9,
+  "reviewCount": 1214,
+  "stock": 140,
+  "seller": "Pamukçu",
+  "sellerRating": 9.6,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Beyaz",
+     "Siyah",
+     "Gri"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%100 Pamuk",
+   "Kalıp": "Regular",
+   "Yaka": "V yaka"
+  },
+  "description": "Her gün giyilebilecek sade, ince pamuklu V yaka tişört.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-03-11",
+  "soldCount": 4856,
+  "sampleReviews": [
+   {
+    "id": "r1046-0",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-02-07"
+   },
+   {
+    "id": "r1046-1",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-07-08"
+   },
+   {
+    "id": "r1046-2",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-01-09"
+   }
+  ]
+ },
+ {
+  "id": 1047,
+  "slug": "slim-fit-polo-tisort",
+  "name": "Slim Fit Polo Tişört",
+  "brandId": "denimci",
+  "categoryId": "erkek",
+  "subcategory": "Tişört",
+  "price": 512.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1720514496268-44bb31c03815?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1671438118097-479e63198629?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 177,
+  "stock": 75,
+  "seller": "Denimci Resmi",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Beyaz",
+     "Lacivert"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Pike pamuk",
+   "Kalıp": "Slim fit",
+   "Yaka": "Polo yaka"
+  },
+  "description": "Nefes alan pike kumaştan, düğmeli polo yaka tişört.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-04-12",
+  "soldCount": 1062,
+  "sampleReviews": [
+   {
+    "id": "r1047-0",
+    "author": "Emre Ş.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-03-10"
+   },
+   {
+    "id": "r1047-1",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-08-11"
+   },
+   {
+    "id": "r1047-2",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-02-12"
+   }
+  ]
+ },
+ {
+  "id": 1048,
+  "slug": "oversize-sweatshirt",
+  "name": "Oversize Sweatshirt",
+  "brandId": "kuzey",
+  "categoryId": "kadin",
+  "subcategory": "Sweatshirt",
+  "price": 780.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1579572331145-5e53b299c64e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 850,
+  "stock": 140,
+  "seller": "Kuzey Store",
+  "sellerRating": 8.7,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%80 Pamuk %20 Polyester",
+   "Kalıp": "Regular",
+   "Yaka": "Kapüşonlu"
+  },
+  "description": "İçi şardonlu, kanguru cepli kapüşonlu sweatshirt.",
+  "tags": [],
+  "createdAt": "2026-05-13",
+  "soldCount": 5950,
+  "sampleReviews": [
+   {
+    "id": "r1048-0",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-04-13"
+   },
+   {
+    "id": "r1048-1",
+    "author": "Gizem T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-09-14"
+   },
+   {
+    "id": "r1048-2",
+    "author": "Ayşe K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-03-15"
+   }
+  ]
+ },
+ {
+  "id": 1049,
+  "slug": "fermuarli-sweatshirt",
+  "name": "Fermuarlı Sweatshirt",
+  "brandId": "kuzey",
+  "categoryId": "kadin",
+  "subcategory": "Sweatshirt",
+  "price": 638.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1579572331145-5e53b299c64e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 991,
+  "stock": 140,
+  "seller": "Kuzey Store",
+  "sellerRating": 9.0,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "%80 Pamuk %20 Polyester",
+   "Kalıp": "Regular",
+   "Yaka": "Kapüşonlu"
+  },
+  "description": "İçi şardonlu, kanguru cepli kapüşonlu sweatshirt.",
+  "tags": [],
+  "createdAt": "2026-06-14",
+  "soldCount": 8919,
+  "sampleReviews": [
+   {
+    "id": "r1049-0",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-05-16"
+   },
+   {
+    "id": "r1049-1",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-10-17"
+   },
+   {
+    "id": "r1049-2",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-04-18"
+   }
+  ]
+ },
+ {
+  "id": 1050,
+  "slug": "hafif-sisme-yelek",
+  "name": "Hafif Şişme Yelek",
+  "brandId": "dagci",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Outdoor Giyim",
+  "price": 2523.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1769689387719-f11faac08cbe?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1706765779494-2705542ebe74?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 245,
+  "stock": 40,
+  "seller": "Dağcı Outdoor",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "specs": {
+   "Dış": "Mat naylon",
+   "Astar": "Elyaf dolgu",
+   "Kapüşon": "Sabit"
+  },
+  "description": "Hafif ama sıcak tutan, rüzgar geçirmez şişme mont.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-07-15",
+  "soldCount": 1715,
+  "sampleReviews": [
+   {
+    "id": "r1050-0",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-06-19"
+   },
+   {
+    "id": "r1050-1",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-11-20"
+   },
+   {
+    "id": "r1050-2",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-05-21"
+   }
+  ]
+ },
+ {
+  "id": 1051,
+  "slug": "kapusonlu-outdoor-mont",
+  "name": "Kapüşonlu Outdoor Mont",
+  "brandId": "dagci",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Outdoor Giyim",
+  "price": 2005.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1769689387719-f11faac08cbe?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1706765779494-2705542ebe74?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 96,
+  "stock": 0,
+  "seller": "Dağcı Outdoor",
+  "sellerRating": 9.6,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Beden",
+    "options": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Renk",
+    "options": [
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "specs": {
+   "Dış": "Mat naylon",
+   "Astar": "Elyaf dolgu",
+   "Kapüşon": "Sabit"
+  },
+  "description": "Hafif ama sıcak tutan, rüzgar geçirmez şişme mont.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-16",
+  "soldCount": 384,
+  "sampleReviews": [
+   {
+    "id": "r1051-0",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-07-22"
+   },
+   {
+    "id": "r1051-1",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-01-23"
+   },
+   {
+    "id": "r1051-2",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "id": 1052,
+  "slug": "kosu-ayakkabisi-hiz-trail",
+  "name": "Koşu Ayakkabısı Hız Trail",
+  "brandId": "adimla",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Koşu",
+  "price": 2187.9,
+  "oldPrice": 2624.9,
+  "images": [
+   "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 182,
+  "stock": 40,
+  "seller": "Adımla",
+  "sellerRating": 9.5,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "Köpük + kauçuk",
+   "Üst": "Nefes alan file",
+   "Kullanım": "Koşu"
+  },
+  "description": "Darbe emici köpük taban ve hafif file üst; uzun koşular için.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-09-17",
+  "soldCount": 1274,
+  "sampleReviews": [
+   {
+    "id": "r1052-0",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-25"
+   },
+   {
+    "id": "r1052-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-02-26"
+   },
+   {
+    "id": "r1052-2",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-07-27"
+   }
+  ]
+ },
+ {
+  "id": 1053,
+  "slug": "kosu-ayakkabisi-hafif",
+  "name": "Koşu Ayakkabısı Hafif",
+  "brandId": "adimla",
+  "categoryId": "spor-outdoor",
+  "subcategory": "Koşu",
+  "price": 1724.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.8,
+  "reviewCount": 497,
+  "stock": 40,
+  "seller": "Adımla",
+  "sellerRating": 9.7,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Numara",
+    "options": [
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "specs": {
+   "Taban": "Köpük + kauçuk",
+   "Üst": "Nefes alan file",
+   "Kullanım": "Koşu"
+  },
+  "description": "Darbe emici köpük taban ve hafif file üst; uzun koşular için.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-10-18",
+  "soldCount": 3479,
+  "sampleReviews": [
+   {
+    "id": "r1053-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-01"
+   },
+   {
+    "id": "r1053-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-03-02"
+   },
+   {
+    "id": "r1053-2",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-08-03"
+   }
+  ]
+ },
+ {
+  "id": 1054,
+  "slug": "okuma-lambasi-mandalli",
+  "name": "Okuma Lambası Mandallı",
+  "brandId": "isikhane",
+  "categoryId": "ev-yasam",
+  "subcategory": "Aydınlatma",
+  "price": 411.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1769255119650-f658d3dbc397?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1519219788971-8d9797e0928e?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.1,
+  "reviewCount": 149,
+  "stock": 75,
+  "seller": "Işıkhane",
+  "sellerRating": 9.2,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Renk",
+    "options": [
+     "Gri",
+     "Siyah"
+    ]
+   }
+  ],
+  "specs": {
+   "Işık Rengi": "Sıcak beyaz",
+   "Güç": "5 W",
+   "Özellik": "Ayarlanabilir kol"
+  },
+  "description": "Her yöne dönen kolu ve sabit tabanıyla çalışma masası lambası.",
+  "tags": [],
+  "createdAt": "2026-11-19",
+  "soldCount": 596,
+  "sampleReviews": [
+   {
+    "id": "r1054-0",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-04"
+   },
+   {
+    "id": "r1054-1",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-04-05"
+   },
+   {
+    "id": "r1054-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-09-06"
+   }
+  ]
+ },
+ {
+  "id": 1055,
+  "slug": "celik-tencere-seti-7-parca",
+  "name": "Çelik Tencere Seti 7 Parça",
+  "brandId": "mutfakci",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 2582.9,
+  "oldPrice": 3228.9,
+  "images": [
+   "https://images.unsplash.com/photo-1693038603562-bb6191269ecc?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1604414499020-f9ac575bc5ec?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 375,
+  "stock": 6,
+  "seller": "Mutfakçı",
+  "sellerRating": 8.9,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Çap": "16-24 cm",
+   "Malzeme": "Paslanmaz çelik 18/10",
+   "Ocak": "İndüksiyon uyumlu",
+   "Adet": "5 tencere + kapak"
+  },
+  "description": "Kapsül tabanlı, cam kapaklı beş parça paslanmaz çelik tencere seti.",
+  "tags": [
+   "fırsat",
+   "çok satan"
+  ],
+  "createdAt": "2026-12-20",
+  "soldCount": 3000,
+  "sampleReviews": [
+   {
+    "id": "r1055-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "r1055-1",
+    "author": "Selin K.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-05-08"
+   },
+   {
+    "id": "r1055-2",
+    "author": "Emre Ş.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-10-09"
+   }
+  ]
+ },
+ {
+  "id": 1056,
+  "slug": "granit-tava-30-cm",
+  "name": "Granit Tava 30 cm",
+  "brandId": "ocakbasi",
+  "categoryId": "ev-yasam",
+  "subcategory": "Mutfak",
+  "price": 548.9,
+  "oldPrice": 740.9,
+  "images": [
+   "https://images.unsplash.com/photo-1621494547944-5ddbc84514b2?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1592156328697-079f6ee0cfa5?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 213,
+  "stock": 40,
+  "seller": "Ocakbaşı",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Çap": "26 cm",
+   "Malzeme": "Granit kaplama alüminyum",
+   "Ocak": "Tüm ocaklar"
+  },
+  "description": "Yapışmaz granit kaplama, hafif gövde. Az yağla pişirme.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-01-21",
+  "soldCount": 1491,
+  "sampleReviews": [
+   {
+    "id": "r1056-0",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-10"
+   },
+   {
+    "id": "r1056-1",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-06-11"
+   },
+   {
+    "id": "r1056-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "id": 1057,
+  "slug": "pamuk-saten-yastik-kilifi-2-li",
+  "name": "Pamuk Saten Yastık Kılıfı 2'li",
+  "brandId": "uykucu",
+  "categoryId": "ev-yasam",
+  "subcategory": "Ev Tekstili",
+  "price": 1546.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1698746044395-85beb2b04522?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 73,
+  "stock": 18,
+  "seller": "Uykucu",
+  "sellerRating": 9.6,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Boyut",
+    "options": [
+     "Tek kişilik",
+     "Çift kişilik"
+    ]
+   }
+  ],
+  "specs": {
+   "Kumaş": "Pamuk saten",
+   "İçerik": "Nevresim, çarşaf, 2 yastık kılıfı"
+  },
+  "description": "İpeksi dokulu, parlak pamuk saten nevresim takımı.",
+  "tags": [],
+  "createdAt": "2026-02-22",
+  "soldCount": 657,
+  "sampleReviews": [
+   {
+    "id": "r1057-0",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-02-13"
+   },
+   {
+    "id": "r1057-1",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "r1057-2",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-01-15"
+   }
+  ]
+ },
+ {
+  "id": 1058,
+  "slug": "goz-cevresi-kremi",
+  "name": "Göz Çevresi Kremi",
+  "brandId": "doga-bakim",
+  "categoryId": "kozmetik",
+  "subcategory": "Cilt Bakımı",
+  "price": 250.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1608068811588-3a67006b7489?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1619451427882-6aaaded0cc61?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1763503839418-2b45c3d7a3c3?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 469,
+  "stock": 40,
+  "seller": "Doğa Bakım",
+  "sellerRating": 8.9,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [
+   {
+    "name": "Hacim",
+    "options": [
+     "50 ml",
+     "100 ml"
+    ]
+   }
+  ],
+  "specs": {
+   "Cilt Tipi": "Kuru ciltler",
+   "İçerik": "Shea yağı + seramid"
+  },
+  "description": "Kuru ve hassas ciltler için zengin dokulu, gün boyu nem veren krem.",
+  "tags": [],
+  "createdAt": "2026-03-23",
+  "soldCount": 2814,
+  "sampleReviews": [
+   {
+    "id": "r1058-0",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-03-16"
+   },
+   {
+    "id": "r1058-1",
+    "author": "Gizem T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-08-17"
+   },
+   {
+    "id": "r1058-2",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-02-18"
+   }
+  ]
+ },
+ {
+  "id": 1059,
+  "slug": "body-mist-200-ml",
+  "name": "Body Mist 200 ml",
+  "brandId": "esans",
+  "categoryId": "kozmetik",
+  "subcategory": "Parfüm",
+  "price": 846.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1622618991746-fe6004db3a47?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.2,
+  "reviewCount": 93,
+  "stock": 6,
+  "seller": "Esans",
+  "sellerRating": 9.9,
+  "freeShipping": true,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Koku",
+    "options": [
+     "Odunsu",
+     "Narenciye"
+    ]
+   }
+  ],
+  "specs": {
+   "Hacim": "50 ml",
+   "Kalıcılık": "4-6 saat"
+  },
+  "description": "Gün içinde hafif ve ferah bir iz bırakan eau de toilette.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-04-24",
+  "soldCount": 651,
+  "sampleReviews": [
+   {
+    "id": "r1059-0",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-04-19"
+   },
+   {
+    "id": "r1059-1",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-09-20"
+   },
+   {
+    "id": "r1059-2",
+    "author": "Mehmet T.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-03-21"
+   }
+  ]
+ },
+ {
+  "id": 1060,
+  "slug": "cocuk-gunes-kremi-spf-50",
+  "name": "Çocuk Güneş Kremi SPF 50",
+  "brandId": "doga-bakim",
+  "categoryId": "kozmetik",
+  "subcategory": "Güneş Bakımı",
+  "price": 288.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1657023828553-18c23601c4d7?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 3.9,
+  "reviewCount": 182,
+  "stock": 6,
+  "seller": "Doğa Bakım",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Koruma": "SPF 30",
+   "Doku": "Losyon"
+  },
+  "description": "Günlük kullanım için hafif dokulu güneş koruyucu losyon.",
+  "tags": [],
+  "createdAt": "2026-05-25",
+  "soldCount": 1092,
+  "sampleReviews": [
+   {
+    "id": "r1060-0",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-05-22"
+   },
+   {
+    "id": "r1060-1",
+    "author": "Mehmet T.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-10-23"
+   },
+   {
+    "id": "r1060-2",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-04-24"
+   }
+  ]
+ },
+ {
+  "id": 1061,
+  "slug": "kayip-fener-roman",
+  "name": "Kayıp Fener (Roman)",
+  "brandId": "deniz-yayinlari",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Kitap",
+  "price": 213.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1711185898226-beea7eee0611?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1654124803533-a51f169e1971?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.5,
+  "reviewCount": 447,
+  "stock": 18,
+  "seller": "Deniz Yayınları",
+  "sellerRating": 9.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Sayfa": "352",
+   "Kapak": "Karton kapak",
+   "Dil": "Türkçe"
+  },
+  "description": "Bir sahil kasabasında geçen, aile sırlarıyla örülü sürükleyici bir roman.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-06-26",
+  "soldCount": 2682,
+  "sampleReviews": [
+   {
+    "id": "r1061-0",
+    "author": "Mehmet T.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-06-25"
+   },
+   {
+    "id": "r1061-1",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-11-26"
+   },
+   {
+    "id": "r1061-2",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-05-27"
+   }
+  ]
+ },
+ {
+  "id": 1062,
+  "slug": "ruzgarin-kizi-roman",
+  "name": "Rüzgârın Kızı (Roman)",
+  "brandId": "deniz-yayinlari",
+  "categoryId": "kitap-kirtasiye",
+  "subcategory": "Kitap",
+  "price": 161.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1711185898226-beea7eee0611?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1654124803533-a51f169e1971?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.9,
+  "reviewCount": 242,
+  "stock": 140,
+  "seller": "Deniz Yayınları",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [],
+  "specs": {
+   "Sayfa": "352",
+   "Kapak": "Karton kapak",
+   "Dil": "Türkçe"
+  },
+  "description": "Bir sahil kasabasında geçen, aile sırlarıyla örülü sürükleyici bir roman.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-07-27",
+  "soldCount": 726,
+  "sampleReviews": [
+   {
+    "id": "r1062-0",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-07-01"
+   },
+   {
+    "id": "r1062-1",
+    "author": "Can Ö.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-01-02"
+   },
+   {
+    "id": "r1062-2",
+    "author": "Elif D.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": 1063,
+  "slug": "pazar-yeri-junior",
+  "name": "Pazar Yeri Junior",
+  "brandId": "masa-basi",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Kutu Oyunu",
+  "price": 652.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1762068383426-2e4389df451c?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1761716475708-ef98183ccb62?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 121,
+  "stock": 75,
+  "seller": "Masa Başı",
+  "sellerRating": 9.8,
+  "freeShipping": true,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Oyuncu": "2-6",
+   "Süre": "30-45 dk",
+   "Yaş": "8+"
+  },
+  "description": "Alım satım ve pazarlıkla geçen, kuralları kolay aile oyunu.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-08-28",
+  "soldCount": 726,
+  "sampleReviews": [
+   {
+    "id": "r1063-0",
+    "author": "Can Ö.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-08-04"
+   },
+   {
+    "id": "r1063-1",
+    "author": "Elif D.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-02-05"
+   },
+   {
+    "id": "r1063-2",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-07-06"
+   }
+  ]
+ },
+ {
+  "id": 1064,
+  "slug": "300-parca-puzzle-bogaz",
+  "name": "300 Parça Puzzle — Boğaz",
+  "brandId": "parca-parca",
+  "categoryId": "anne-cocuk",
+  "subcategory": "Puzzle",
+  "price": 179.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1777261904975-0c12df7bdcdb?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1612611741189-a9b9eb01d515?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.7,
+  "reviewCount": 193,
+  "stock": 18,
+  "seller": "Parça Parça",
+  "sellerRating": 8.7,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Parça": "500",
+   "Boyut": "48 x 34 cm"
+  },
+  "description": "Başlangıç için ideal, mavi tonlarıyla huzur veren 500 parça puzzle.",
+  "tags": [],
+  "createdAt": "2026-09-01",
+  "soldCount": 579,
+  "sampleReviews": [
+   {
+    "id": "r1064-0",
+    "author": "Elif D.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-07"
+   },
+   {
+    "id": "r1064-1",
+    "author": "Burak Y.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-03-08"
+   },
+   {
+    "id": "r1064-2",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-08-09"
+   }
+  ]
+ },
+ {
+  "id": 1065,
+  "slug": "espresso-cekirdek-kahve-1-kg",
+  "name": "Espresso Çekirdek Kahve 1 kg",
+  "brandId": "kavurucu",
+  "categoryId": "supermarket",
+  "subcategory": "Kahve",
+  "price": 221.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1695245503558-5cdb37f49092?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.4,
+  "reviewCount": 599,
+  "stock": 75,
+  "seller": "Kavurucu",
+  "sellerRating": 9.5,
+  "freeShipping": false,
+  "fastDelivery": false,
+  "variants": [
+   {
+    "name": "Öğütme",
+    "options": [
+     "Çekirdek",
+     "Filtre makinesi",
+     "French press"
+    ]
+   }
+  ],
+  "specs": {
+   "Ağırlık": "250 g",
+   "Paket": "Valfli torba",
+   "Köken": "Kolombiya"
+  },
+  "description": "Taze kavrulmuş, çikolata ve fındık notalı tek köken filtre kahve.",
+  "tags": [
+   "çok satan"
+  ],
+  "createdAt": "2026-10-02",
+  "soldCount": 4792,
+  "sampleReviews": [
+   {
+    "id": "r1065-0",
+    "author": "Burak Y.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-10"
+   },
+   {
+    "id": "r1065-1",
+    "author": "Selin K.",
+    "rating": 3,
+    "text": "İdare eder, fiyatı biraz yüksek.",
+    "date": "2026-04-11"
+   },
+   {
+    "id": "r1065-2",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "Beklediğimden çok daha iyi çıktı, hızlı kargo için teşekkürler.",
+    "date": "2026-09-12"
+   }
+  ]
+ },
+ {
+  "id": 1066,
+  "slug": "riviera-zeytinyagi-2-l",
+  "name": "Riviera Zeytinyağı 2 L",
+  "brandId": "zeytinkoy",
+  "categoryId": "supermarket",
+  "subcategory": "Yağ",
+  "price": 411.9,
+  "oldPrice": null,
+  "images": [
+   "https://images.unsplash.com/photo-1757801333112-7b89af15c7fe?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1757801333069-f7b3cabaec4a?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 4.3,
+  "reviewCount": 156,
+  "stock": 0,
+  "seller": "Zeytinköy",
+  "sellerRating": 9.1,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Hacim": "1 L",
+   "Asit": "< 0.8",
+   "Hasat": "Geç hasat"
+  },
+  "description": "Yemeklik ve salatalık, yumuşak içimli natürel zeytinyağı.",
+  "tags": [
+   "fırsat"
+  ],
+  "createdAt": "2026-11-03",
+  "soldCount": 936,
+  "sampleReviews": [
+   {
+    "id": "r1066-0",
+    "author": "Selin K.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-13"
+   },
+   {
+    "id": "r1066-1",
+    "author": "Emre Ş.",
+    "rating": 5,
+    "text": "İkinci kez alıyorum, hep aynı kalite.",
+    "date": "2026-05-14"
+   },
+   {
+    "id": "r1066-2",
+    "author": "Deniz A.",
+    "rating": 5,
+    "text": "Kalitesi fiyatına göre gayet iyi, tavsiye ederim.",
+    "date": "2026-10-15"
+   }
+  ]
+ },
+ {
+  "id": 1067,
+  "slug": "karakovan-bali-500-g",
+  "name": "Karakovan Balı 500 g",
+  "brandId": "yayla",
+  "categoryId": "supermarket",
+  "subcategory": "Kahvaltılık",
+  "price": 458.9,
+  "oldPrice": 573.9,
+  "images": [
+   "https://images.unsplash.com/photo-1771405317876-616a62efd97e?auto=format&fit=crop&w=600&q=70",
+   "https://images.unsplash.com/photo-1761416351532-ede97c29fab8?auto=format&fit=crop&w=600&q=70"
+  ],
+  "rating": 5.0,
+  "reviewCount": 68,
+  "stock": 30,
+  "seller": "Yayla",
+  "sellerRating": 9.4,
+  "freeShipping": false,
+  "fastDelivery": true,
+  "variants": [],
+  "specs": {
+   "Ağırlık": "460 g",
+   "Tür": "Kestane balı",
+   "Sertifika": "Analizli"
+  },
+  "description": "Karadeniz yaylalarından, hafif acımsı tadıyla bilinen kestane balı.",
+  "tags": [],
+  "createdAt": "2026-12-04",
+  "soldCount": 612,
+  "sampleReviews": [
+   {
+    "id": "r1067-0",
+    "author": "Emre Ş.",
+    "rating": 4,
+    "text": "Fotoğraftaki gibi geldi, memnun kaldım.",
+    "date": "2026-01-16"
+   },
+   {
+    "id": "r1067-1",
+    "author": "Deniz A.",
+    "rating": 4,
+    "text": "Satıcı çok ilgiliydi, sorunsuz teslim aldım.",
+    "date": "2026-06-17"
+   },
+   {
+    "id": "r1067-2",
+    "author": "Gizem T.",
+    "rating": 4,
+    "text": "Güzel ürün, paketleme biraz daha özenli olabilirdi.",
+    "date": "2026-11-18"
+   }
+  ]
+ }
+]

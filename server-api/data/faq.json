@@ -1,0 +1,42 @@
+[
+ {
+  "group": "Sipariş",
+  "q": "Siparişimi nasıl takip ederim?",
+  "a": "Hesabım > Siparişlerim sayfasından siparişinin durumunu ve kargo takip numarasını görebilirsin."
+ },
+ {
+  "group": "Sipariş",
+  "q": "Siparişimi iptal edebilir miyim?",
+  "a": "Sipariş kargoya verilmeden önce Siparişlerim sayfasından iptal edebilirsin."
+ },
+ {
+  "group": "Kargo",
+  "q": "Kargo ücreti ne kadar?",
+  "a": "Standart teslimat 39,99 TL; 400 TL ve üzeri siparişlerde ücretsizdir."
+ },
+ {
+  "group": "Kargo",
+  "q": "Ne zaman teslim alırım?",
+  "a": "Standart teslimatta 2-4 iş günü, hızlı teslimatta 1-2 iş günü içinde kargoya verilir."
+ },
+ {
+  "group": "İade",
+  "q": "İade süresi kaç gün?",
+  "a": "Teslimattan itibaren 15 gün içinde ücretsiz iade edebilirsin."
+ },
+ {
+  "group": "Ödeme",
+  "q": "Hangi ödeme yöntemleri var?",
+  "a": "Bu eğitim projesinde ödeme simüle edilir; gerçek ödeme alınmaz."
+ },
+ {
+  "group": "Kupon",
+  "q": "Kuponumu nasıl kullanırım?",
+  "a": "Sepet sayfasındaki \"İndirim kodu\" alanına kodu yazıp Uygula'ya bas."
+ },
+ {
+  "group": "Hesap",
+  "q": "Şifremi unuttum, ne yapmalıyım?",
+  "a": "Giriş sayfasındaki \"Şifremi unuttum\" bağlantısından e-posta adresine sıfırlama bağlantısı iste."
+ }
+]

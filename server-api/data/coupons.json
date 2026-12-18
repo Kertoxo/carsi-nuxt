@@ -1,0 +1,37 @@
+[
+ {
+  "code": "HOSGELDIN",
+  "title": "İlk siparişe %15 (en fazla 200 TL)",
+  "type": "percent",
+  "value": 15,
+  "maxDiscount": 200,
+  "minTotal": 0,
+  "firstOrder": true
+ },
+ {
+  "code": "EFSANE50",
+  "title": "400 TL üzeri 50 TL indirim",
+  "type": "amount",
+  "value": 50,
+  "minTotal": 400,
+  "start": "2026-12-01T00:00:00+03:00",
+  "end": "2027-01-01T00:00:00+03:00"
+ },
+ {
+  "code": "YILBASI2027",
+  "title": "750 TL üzeri %10 (en fazla 300 TL)",
+  "type": "percent",
+  "value": 10,
+  "maxDiscount": 300,
+  "minTotal": 750,
+  "start": "2026-12-01T00:00:00+03:00",
+  "end": "2027-01-01T00:00:00+03:00"
+ },
+ {
+  "code": "KARGOBEDAVA",
+  "title": "Kargo bedava",
+  "type": "shipping",
+  "value": 0,
+  "minTotal": 0
+ }
+]

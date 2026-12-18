@@ -1,0 +1,130 @@
+[
+ {
+  "id": "efsane-aralik",
+  "slug": "efsane-aralik",
+  "title": "Efsane Aralık",
+  "subtitle": "Seçili kategorilerde %20'ye varan indirim",
+  "start": "2026-12-01T00:00:00+03:00",
+  "end": "2027-01-01T00:00:00+03:00",
+  "badge": "Efsane",
+  "rules": [
+   {
+    "categoryId": "kadin",
+    "percent": 20
+   },
+   {
+    "categoryId": "erkek",
+    "percent": 20
+   },
+   {
+    "categoryId": "elektronik",
+    "percent": 15
+   },
+   {
+    "categoryId": "ev-yasam",
+    "percent": 15
+   },
+   {
+    "categoryId": "kozmetik",
+    "percent": 10
+   }
+  ],
+  "colors": {
+   "from": "#f27a1a",
+   "to": "#e0531b"
+  }
+ },
+ {
+  "id": "yilbasi",
+  "slug": "yilbasi-firsatlari",
+  "title": "Yılbaşı Fırsatları",
+  "subtitle": "Hediyelik ürünlerde %25 indirim",
+  "start": "2026-12-20T00:00:00+03:00",
+  "end": "2027-01-01T00:00:00+03:00",
+  "badge": "Yılbaşı",
+  "rules": [
+   {
+    "categoryId": "anne-cocuk",
+    "percent": 25
+   },
+   {
+    "categoryId": "saat-aksesuar",
+    "percent": 25
+   },
+   {
+    "categoryId": "kozmetik",
+    "percent": 25
+   }
+  ],
+  "colors": {
+   "from": "#c53030",
+   "to": "#742a2a"
+  }
+ },
+ {
+  "id": "supermarket-gunleri",
+  "slug": "supermarket-gunleri",
+  "title": "Süpermarket Günleri",
+  "subtitle": "Kahve ve kahvaltılıkta %15",
+  "start": "2026-12-01T00:00:00+03:00",
+  "end": "2027-02-01T00:00:00+03:00",
+  "badge": "Market",
+  "rules": [
+   {
+    "categoryId": "supermarket",
+    "percent": 15
+   }
+  ],
+  "colors": {
+   "from": "#2f855a",
+   "to": "#22543d"
+  }
+ },
+ {
+  "id": "spor-haftasi",
+  "slug": "spor-haftasi",
+  "title": "Spor Haftası",
+  "subtitle": "Koşu ve outdoor ürünlerinde %30",
+  "start": "2027-01-05T00:00:00+03:00",
+  "end": "2027-01-12T00:00:00+03:00",
+  "badge": "Spor",
+  "rules": [
+   {
+    "categoryId": "spor-outdoor",
+    "percent": 30
+   }
+  ],
+  "colors": {
+   "from": "#2b6cb0",
+   "to": "#1a365d"
+  }
+ },
+ {
+  "id": "flas-urunler",
+  "slug": "flas-urunler",
+  "title": "Flaş Ürünler",
+  "subtitle": "Stoklarla sınırlı özel fiyatlar",
+  "start": "2026-11-01T00:00:00+03:00",
+  "end": "2027-03-01T00:00:00+03:00",
+  "badge": "Flaş",
+  "rules": [
+   {
+    "productIds": [
+     11,
+     12,
+     3,
+     24,
+     32,
+     52,
+     115,
+     104
+    ],
+    "percent": 30
+   }
+  ],
+  "colors": {
+   "from": "#6b46c1",
+   "to": "#44337a"
+  }
+ }
+]

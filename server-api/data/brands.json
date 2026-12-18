@@ -1,0 +1,410 @@
+[
+ {
+  "id": "adimla",
+  "slug": "adimla",
+  "name": "Adımla",
+  "categoryIds": [
+   "ayakkabi-canta",
+   "spor-outdoor"
+  ],
+  "productCount": 6,
+  "rating": 4.6,
+  "followers": 48714,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2f855a"
+ },
+ {
+  "id": "atolye-34",
+  "slug": "atolye-34",
+  "name": "Atölye 34",
+  "categoryIds": [
+   "erkek"
+  ],
+  "productCount": 3,
+  "rating": 4.2,
+  "followers": 72471,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#b83280"
+ },
+ {
+  "id": "bilim-yayinlari",
+  "slug": "bilim-yayinlari",
+  "name": "Bilim Yayınları",
+  "categoryIds": [
+   "kitap-kirtasiye"
+  ],
+  "productCount": 2,
+  "rating": 4.9,
+  "followers": 29985,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2b6cb0"
+ },
+ {
+  "id": "dagci",
+  "slug": "dagci",
+  "name": "Dağcı",
+  "categoryIds": [
+   "spor-outdoor"
+  ],
+  "productCount": 3,
+  "rating": 4.5,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#c05621"
+ },
+ {
+  "id": "denimci",
+  "slug": "denimci",
+  "name": "Denimci",
+  "categoryIds": [
+   "erkek"
+  ],
+  "productCount": 4,
+  "rating": 4.3,
+  "followers": 56633,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2b6cb0"
+ },
+ {
+  "id": "deniz-yayinlari",
+  "slug": "deniz-yayinlari",
+  "name": "Deniz Yayınları",
+  "categoryIds": [
+   "kitap-kirtasiye"
+  ],
+  "productCount": 3,
+  "rating": 4.7,
+  "followers": 29985,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2b6cb0"
+ },
+ {
+  "id": "doga-bakim",
+  "slug": "doga-bakim",
+  "name": "Doğa Bakım",
+  "categoryIds": [
+   "kozmetik"
+  ],
+  "productCount": 4,
+  "rating": 4.2,
+  "followers": 80390,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#f27a1a"
+ },
+ {
+  "id": "ege-ustasi",
+  "slug": "ege-ustasi",
+  "name": "Ege Ustası",
+  "categoryIds": [
+   "kozmetik",
+   "supermarket"
+  ],
+  "productCount": 4,
+  "rating": 4.7,
+  "followers": 80390,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#f27a1a"
+ },
+ {
+  "id": "esans",
+  "slug": "esans",
+  "name": "Esans",
+  "categoryIds": [
+   "kozmetik"
+  ],
+  "productCount": 4,
+  "rating": 4.4,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2c7a7b"
+ },
+ {
+  "id": "gaziantep-ustasi",
+  "slug": "gaziantep-ustasi",
+  "name": "Gaziantep Ustası",
+  "categoryIds": [
+   "supermarket"
+  ],
+  "productCount": 3,
+  "rating": 4.8,
+  "followers": 37904,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2c7a7b"
+ },
+ {
+  "id": "isikhane",
+  "slug": "isikhane",
+  "name": "Işıkhane",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 4,
+  "rating": 4.3,
+  "followers": 64552,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2f855a"
+ },
+ {
+  "id": "kavurucu",
+  "slug": "kavurucu",
+  "name": "Kavurucu",
+  "categoryIds": [
+   "supermarket"
+  ],
+  "productCount": 4,
+  "rating": 4.6,
+  "followers": 64552,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#c05621"
+ },
+ {
+  "id": "kayseri-mutfagi",
+  "slug": "kayseri-mutfagi",
+  "name": "Kayseri Mutfağı",
+  "categoryIds": [
+   "supermarket"
+  ],
+  "productCount": 2,
+  "rating": 4.8,
+  "followers": 29985,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2b6cb0"
+ },
+ {
+  "id": "kuzey",
+  "slug": "kuzey",
+  "name": "Kuzey",
+  "categoryIds": [
+   "erkek",
+   "kadin",
+   "saat-aksesuar"
+  ],
+  "productCount": 9,
+  "rating": 4.5,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#f27a1a"
+ },
+ {
+  "id": "kagithane",
+  "slug": "kagithane",
+  "name": "Kâğıthane",
+  "categoryIds": [
+   "kitap-kirtasiye"
+  ],
+  "productCount": 3,
+  "rating": 4.5,
+  "followers": 72471,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2f855a"
+ },
+ {
+  "id": "masa-basi",
+  "slug": "masa-basi",
+  "name": "Masa Başı",
+  "categoryIds": [
+   "anne-cocuk"
+  ],
+  "productCount": 5,
+  "rating": 4.6,
+  "followers": 72471,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#b83280"
+ },
+ {
+  "id": "mutfakci",
+  "slug": "mutfakci",
+  "name": "Mutfakçı",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 4,
+  "rating": 4.6,
+  "followers": 64552,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#b83280"
+ },
+ {
+  "id": "nova",
+  "slug": "nova",
+  "name": "Nova",
+  "categoryIds": [
+   "elektronik",
+   "saat-aksesuar"
+  ],
+  "productCount": 9,
+  "rating": 4.3,
+  "followers": 32876,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#c05621"
+ },
+ {
+  "id": "ocakbasi",
+  "slug": "ocakbasi",
+  "name": "Ocakbaşı",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 2,
+  "rating": 4.3,
+  "followers": 64552,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2c7a7b"
+ },
+ {
+  "id": "pamukcu",
+  "slug": "pamukcu",
+  "name": "Pamukçu",
+  "categoryIds": [
+   "kadin"
+  ],
+  "productCount": 3,
+  "rating": 4.1,
+  "followers": 56633,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#6b46c1"
+ },
+ {
+  "id": "parca-parca",
+  "slug": "parca-parca",
+  "name": "Parça Parça",
+  "categoryIds": [
+   "anne-cocuk"
+  ],
+  "productCount": 5,
+  "rating": 4.5,
+  "followers": 88309,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#6b46c1"
+ },
+ {
+  "id": "pusula",
+  "slug": "pusula",
+  "name": "Pusula",
+  "categoryIds": [
+   "elektronik"
+  ],
+  "productCount": 1,
+  "rating": 4.7,
+  "followers": 48714,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2f855a"
+ },
+ {
+  "id": "ritim",
+  "slug": "ritim",
+  "name": "Ritim",
+  "categoryIds": [
+   "elektronik"
+  ],
+  "productCount": 2,
+  "rating": 4.5,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#b83280"
+ },
+ {
+  "id": "saf",
+  "slug": "saf",
+  "name": "Saf",
+  "categoryIds": [
+   "kozmetik"
+  ],
+  "productCount": 4,
+  "rating": 4.5,
+  "followers": 24957,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#c05621"
+ },
+ {
+  "id": "sonik",
+  "slug": "sonik",
+  "name": "Sonik",
+  "categoryIds": [
+   "elektronik"
+  ],
+  "productCount": 8,
+  "rating": 4.4,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#6b46c1"
+ },
+ {
+  "id": "tusla",
+  "slug": "tusla",
+  "name": "Tuşla",
+  "categoryIds": [
+   "elektronik"
+  ],
+  "productCount": 6,
+  "rating": 4.5,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2c7a7b"
+ },
+ {
+  "id": "uykucu",
+  "slug": "uykucu",
+  "name": "Uykucu",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 4,
+  "rating": 4.6,
+  "followers": 48714,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2b6cb0"
+ },
+ {
+  "id": "yayla",
+  "slug": "yayla",
+  "name": "Yayla",
+  "categoryIds": [
+   "supermarket"
+  ],
+  "productCount": 4,
+  "rating": 4.7,
+  "followers": 40795,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#f27a1a"
+ },
+ {
+  "id": "yesil-kose",
+  "slug": "yesil-kose",
+  "name": "Yeşil Köşe",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 3,
+  "rating": 4.2,
+  "followers": 80390,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#6b46c1"
+ },
+ {
+  "id": "zeytinkoy",
+  "slug": "zeytinkoy",
+  "name": "Zeytinköy",
+  "categoryIds": [
+   "supermarket"
+  ],
+  "productCount": 2,
+  "rating": 4.3,
+  "followers": 72471,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#2f855a"
+ },
+ {
+  "id": "cini-evi",
+  "slug": "cini-evi",
+  "name": "Çini Evi",
+  "categoryIds": [
+   "ev-yasam"
+  ],
+  "productCount": 2,
+  "rating": 4.9,
+  "followers": 64552,
+  "description": "Çarşı'nın güvenilir satıcılarından. Hızlı kargo ve kolay iade.",
+  "logoColor": "#f27a1a"
+ }
+]

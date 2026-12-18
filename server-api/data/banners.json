@@ -1,0 +1,62 @@
+[
+ {
+  "id": "b1",
+  "title": "Efsane Aralık başladı",
+  "subtitle": "Moda ve elektronikte %20'ye varan indirim",
+  "cta": "Alışverişe başla",
+  "link": "/kampanya/efsane-aralik",
+  "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=70",
+  "colors": {
+   "from": "#f27a1a",
+   "to": "#e0531b"
+  }
+ },
+ {
+  "id": "b2",
+  "title": "Yılbaşı hediyeleri",
+  "subtitle": "Sevdiklerine en güzel hediye Çarşı'da",
+  "cta": "Hediyeleri keşfet",
+  "link": "/kampanya/yilbasi-firsatlari",
+  "image": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=70",
+  "colors": {
+   "from": "#c53030",
+   "to": "#742a2a"
+  }
+ },
+ {
+  "id": "b3",
+  "title": "Elektronikte fırsatlar",
+  "subtitle": "Kulaklık, telefon ve aksesuarlar",
+  "cta": "İncele",
+  "link": "/kategori/elektronik",
+  "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1200&q=70",
+  "colors": {
+   "from": "#2b6cb0",
+   "to": "#1a365d"
+  }
+ },
+ {
+  "id": "b4",
+  "title": "Süpermarket Günleri",
+  "subtitle": "Kahve ve kahvaltılıkta %15 indirim",
+  "cta": "Sepeti doldur",
+  "link": "/kampanya/supermarket-gunleri",
+  "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=70",
+  "colors": {
+   "from": "#2f855a",
+   "to": "#22543d"
+  }
+ },
+ {
+  "id": "b5",
+  "title": "Flaş Ürünler",
+  "subtitle": "Sınırlı stok, kaçırma",
+  "cta": "Flaşları gör",
+  "link": "/kampanya/flas-urunler",
+  "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1200&q=70",
+  "colors": {
+   "from": "#6b46c1",
+   "to": "#44337a"
+  }
+ }
+]
