@@ -9,7 +9,9 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "api:typecheck": "tsc -p server-api",
+    "dev:all": "concurrently -n api,web -c blue,green \"npm:api\" \"npm:dev\""
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
@@ -27,6 +29,7 @@
     "@fontsource/source-sans-3": "^5.3.2",
     "@pinia/nuxt": "^0.11.2",
     "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "firebase": "^12.19.0",
     "firebase-admin": "^13.10.0",
