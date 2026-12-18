@@ -4,13 +4,16 @@ const props = withDefaults(defineProps<{ src: string; alt: string; ratio?: strin
   ratio: '1 / 1', fit: 'cover', eager: false, width: 400, height: 400
 })
 const failed = ref(false)
+const el = ref<HTMLImageElement | null>(null)
 watch(() => props.src, () => (failed.value = false))
+// SSR'dan gelen görsel, hidrasyondan önce hata vermiş olabilir (@error kaçırılır): yüklenince kontrol et
+onMounted(() => { if (el.value && el.value.complete && el.value.naturalWidth === 0) failed.value = true })
 </script>
 
 <template>
   <span class="img" :style="{ aspectRatio: props.ratio }">
     <img
-      v-if="!failed && props.src" :src="props.src" :alt="props.alt" :loading="props.eager ? 'eager' : 'lazy'" decoding="async"
+      v-if="!failed && props.src" ref="el" :src="props.src" :alt="props.alt" :loading="props.eager ? 'eager' : 'lazy'" decoding="async"
       :width="props.width" :height="props.height" :style="{ objectFit: props.fit }" @error="failed = true"
     >
     <span v-else class="img__ph" role="img" :aria-label="props.alt">

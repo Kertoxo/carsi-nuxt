@@ -9,7 +9,7 @@ const ui = useUiStore()
 const catalog = useCatalogStore()
 const favorites = useFavoritesStore()
 const account = useAccountStore()
-const { user, ready, login, logout, requireLogin } = useAuth()
+const { user, ready, login, logout } = useAuth()
 const { count, quote, loading: quoteLoading, setQuantity, remove, refresh, add } = useCart()
 const { q, suggestions, popular, loading: suggestLoading } = useSearchSuggest()
 const toast = useToast()
@@ -51,13 +51,7 @@ async function onQuickAdd(v: { variant: Record<string, string>; quantity: number
   ui.closeModal()
   await add(qvProduct.value.id, v.variant, v.quantity, qvProduct.value.name)
 }
-async function onFavorite(id: number): Promise<void> {
-  if (!requireLogin()) return
-  try {
-    const added = await favorites.toggle(id)
-    toast.success(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı', added ? { label: 'Favorilerim', to: '/hesabim/favorilerim' } : undefined)
-  } catch { toast.error('Favoriler güncellenemedi') }
-}
+const { toggle: onFavorite } = useFavorites()
 
 // --- Adres modalı (hesabım > adreslerim ve ödeme adımı kullanır) ---
 const addrLoading = ref(false)
