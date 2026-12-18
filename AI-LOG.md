@@ -31,3 +31,67 @@ gereksinim yorumu, doğrulama ve son karar öğrenciye (Mert Ali Akpınar) aitti
 - **Çıktı:** Yığın, Atomic Design kuralları, TS kuralları, isimlendirme, güvenlik, yapılmaması gerekenler.
 - **Değerlendirme:** Hocanın "store yalnızca sayfa/layout" kuralını 1. madde yaptım; ajanın ilk taslağında
   organism'lerde store'a izin veren PDF ifadesi vardı, sözlü kurala göre değiştirildi.
+
+## 4 · 2026-12-19 · Claude · Express katalog API'si
+- **İstem:** "Katalog verisini RAM'de tutan Express API'yi yaz; en az 12 uç, ikisinde filtre/sıralama/sayfalama olsun."
+- **Çıktı:** 17 katalog ucu (`/products` filtre+sıralama+sayfalama+facet, `/search` yazım düzeltmeli arama, öneriler, kampanyalar…).
+- **Değerlendirme:** Facet sayılarının marka/fiyat filtresi **uygulanmadan önce** hesaplanması (yoksa seçili olmayan
+  markalar kayboluyor) ve tükenen ürünlerin sona atılması Trendyol davranışına uygun. `curl` ile hatalı sıralama,
+  olmayan ürün, bilinmeyen uç ve bozuk JSON denendi; hepsi tutarlı `{ error: { code, message } }` döndü.
+
+## 5 · 2026-12-19 · Claude · Fiyatın sunucuda hesaplanması
+- **İstem:** "Sipariş nasıl oluşturulsun?" (ajan iki seçenek sundu: istemci Firestore'a yazsın / Express yazsın)
+- **Karar (benim):** Siparişi Express yazar. İstemci yalnızca ürün kimliği, adet, varyant, kupon kodu ve **beklediği
+  toplamı** yollar; sunucu kampanya, kupon ve kargoyu yeniden hesaplar, tutmazsa `409 PRICE_CHANGED` döner.
+- **Değerlendirme:** Firestore kurallarında `orders` istemciye yazmaya kapalı. Kart numarasının yalnızca son 4 hanesi
+  sunucuya gider. Kampanyalar üst üste binmiyor, en yüksek indirim uygulanıyor (iş kuralı olarak ben seçtim).
+
+## 6 · 2026-12-19 · Claude · Atomic Design ve "kapalı kutu" bileşenler
+- **İstem:** "Atom/molecule/organism bileşenlerini yaz; hiçbiri store kullanmasın, props/emit ile konuşsun."
+- **Çıktı:** 17 atom, 23 molecule, 30'a yakın organism.
+- **Değerlendirme:** `grep -r "use.*Store" components/` boş döndü — kural sağlanıyor. Giriş formu hem `/giris`
+  sayfasında hem giriş modalında aynı organism; giriş işlemini üst katman yapıyor.
+- **Düzeltme:** Ajan `IconName` tipini bileşenin `<script setup>` içinden export etmişti; Vue bunu desteklemiyor,
+  `types/ui.ts`'e taşındı.
+
+## 7 · 2026-12-19 · Claude · SSR'da görsel hatası
+- **Sorun:** Sunucuda render edilen bozuk görsel, Vue hydrate olmadan önce hata verdiği için `@error` hiç tetiklenmiyordu;
+  kartlarda kırık resim simgesi kalıyordu.
+- **Düzeltme:** `Img` atomuna `onMounted` içinde `naturalWidth === 0` kontrolü eklendi (yer tutucuya geçer).
+  Playwright ile ekran görüntüsü alınarak doğrulandı.
+
+## 8 · 2026-12-19 · Claude · Tip denetimi aslında çalışmıyormuş
+- **Sorun:** `nuxi typecheck` önce temiz geçti, ama ürün sayfası eklenince yüzlerce "implicitly any" hatası çıktı.
+  Ajan inceledi: `.nuxt/types/imports.d.ts` içinde `ref`, `computed`, `watch` gibi otomatik importlar
+  `'../../node_modules/vue/index'` yoluna gidiyordu; orada `.d.ts` olmadığı için **hepsi `any`** sayılıyordu.
+- **Neden:** Nuxt, `vue` paketi projenin `package.json` bağımlılıklarında yoksa yol üzerinden çözüyor.
+- **Düzeltme:** `vue` ve `vue-router` açık bağımlılık yapıldı; artık `import('vue')` üretiliyor ve tip denetimi
+  gerçekten çalışıyor (gerçek bir hata da yakaladı: `ReviewInput` tipinde fazladan alan).
+- **Ders:** "Hata yok" çıktısına güvenmeden, bilerek hatalı bir satır ekleyip denetimin yakaladığını kontrol etmek gerekiyor.
+
+## 9 · 2026-12-19 · Claude · Değerlendirme yazma kuralı
+- **İstem:** "Ürünü yalnızca satın alan değerlendirebilsin."
+- **Çıktı (ilk):** İstemci doğrudan Firestore `reviews` koleksiyonuna yazıyordu; "satın aldı mı" kontrolü yalnızca
+  arayüzdeydi.
+- **Değerlendirme / düzeltme:** Bu kontrol istemcide atlatılabilir. `POST /api/reviews` eklendi; sunucu kullanıcının
+  iptal edilmemiş siparişlerinde ürünü arıyor. Firestore kuralı: `reviews` herkese okunur, yazma kapalı, yalnızca
+  sahibi silebilir.
+
+## 10 · 2026-12-19 · Claude · Çok adımlı ödeme ve iç içe rotalar
+- **İstem:** "Adres → kargo → ödeme adımlarını iç içe rota olarak yap."
+- **Çıktı:** `pages/odeme.vue` (sağda sipariş özeti) + `odeme/adres|kargo|odeme.vue`; `auth` ve `cart-not-empty`
+  middleware'leri, adımlar arası durum için `checkout` store'u.
+- **Değerlendirme:** Ajanın yazdığı giriş sayfası `?r=` parametresini okuyordu ama `auth` middleware'i `?redirect=`
+  ile yönlendiriyordu; giriş sonrası ödeme adımına dönülmüyordu. Fark edildi, `redirect` olarak birleştirildi.
+  Ayrıca siparişe kargo adı yerine kargo kimliği (`standart`) yazıldığı görüldü ve düzeltildi.
+
+## 11 · 2026-12-19 · Claude · Firestore kuralları
+- **Çıktı (ilk):** `carts` ve `favorites` için `allow read, write: if isOwner(uid) && (request.resource == null || …)`.
+- **Değerlendirme / düzeltme:** Okuma isteğinde `request.resource` tanımlı değildir; kural okumayı da gereksiz
+  karmaşıklaştırıyordu. Okuma/silme ve oluşturma/güncelleme ayrı kurallara bölündü, boyut sınırları (`items ≤ 50`,
+  `productIds ≤ 500`) yalnızca yazmada kontrol ediliyor.
+
+## 12 · 2026-12-19 · Claude · Build / generate doğrulaması
+- **Komutlar:** `npm run typecheck`, `nuxt build`, `nuxt generate` — üçü de başarılı (generate 371 rota üretti).
+- **Doğrulama:** Production sunucusunda 15 sayfa Playwright ile gezildi (masaüstü + 390 px mobil): konsolda
+  hydration uyarısı yok; olmayan adres gerçek **404** durum kodu döndürüyor.
