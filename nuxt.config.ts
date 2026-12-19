@@ -53,6 +53,8 @@ export default defineNuxtConfig({
   },
 
   app: {
+    // Sayfa geçişi (gereksinim: Vue Router sayfa geçişleri) — CSS: assets/css/main.css
+    pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       htmlAttrs: { lang: 'tr' },
       titleTemplate: '%s | Çarşı',
