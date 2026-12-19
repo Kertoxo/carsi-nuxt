@@ -1,7 +1,11 @@
 # Çarşı — Nuxt 3 + TypeScript e-ticaret sitesi
 
 Web Programlama dersi dönem projesi. **Hedef site: [Trendyol](https://www.trendyol.com)**. Sayfa düzeni, akışlar ve turuncu
-görsel dil Trendyol'a benzetildi. Logo ("çarşı."), ürün adları, markalar ve metinler projeye özgüdür. Trendyol'a ait logo,
+görsel dil Trendyol'a benzetildi.
+
+**Neden Trendyol:** Türkiye'nin en çok kullanılan pazaryeri. Gereksinimdeki her sayfa türünün (kategori, marka/mağaza, kampanya,
+çok adımlı ödeme, hesap alt sayfaları, yardım) gerçek bir karşılığı var. Kampanya geri sayımı, şans çarkı, kupon ve
+"kargo bedava" gibi kuralları da sunucu tarafında fiyat hesaplamayı ve güvenliği göstermek için iyi örnekler. Logo ("çarşı."), ürün adları, markalar ve metinler projeye özgüdür. Trendyol'a ait logo,
 fotoğraf ya da metin kullanılmadı, siteden veri kazınmadı.
 
 | | |
@@ -30,9 +34,19 @@ Ayrı ayrı çalıştırmak için: `npm run api` (http://localhost:3001/api) ve 
 |---|---|
 | `npm run typecheck` | Nuxt + Vue tip denetimi (`vue-tsc`) |
 | `npm run api:typecheck` | Express API tip denetimi |
-| `npm test` | Tüm Vitest testleri (86 test) |
+| `npm test` | Tüm Vitest testleri (87 test) |
+| `npm run seed` | Firebase'e örnek kullanıcı, adres ve sipariş yazar |
 | `npm run build` | SSR üretim derlemesi → `node .output/server/index.mjs` |
 | `npm run generate` | Statik çıktı → `.output/public` (**API çalışıyor olmalı**, katalog verisi build sırasında çekilir) |
+
+### Örnek kullanıcı ve sipariş (Firebase)
+
+```bash
+npm run seed      # demo@carsi.test kullanıcısı + profil + adres + 2 örnek sipariş
+```
+
+Şifre `SEED_PASSWORD` ortam değişkeniyle verilir. Verilmezse betikteki demo şifre kullanılır, kendi projende değiştir.
+Betik siparişlerin fiyatını gerçek siparişle aynı teklif motoruyla hesaplar.
 
 ### Firebase (.env)
 
@@ -148,6 +162,8 @@ hızlı bakış (quick view), bildirim (toast), sipariş iptal onayı, çark son
 
 **Kırılımlar:** ≤ 560 px, ≤ 640 px, ≤ 760 px, ≤ 860/900 px, ≤ 1023 px (telefon, büyük telefon, küçük tablet, tablet, küçük masaüstü).
 
+**Sayfa geçişleri:** Rotalar arasında kısa bir soluklaşma geçişi var (`app.pageTransition`). Hareketi azaltma tercihi açık olan kullanıcılarda kapalı.
+
 **Koyu tema:** başlıktaki düğmeyle açılır. Tercih çerezde saklanır ve sunucu da aynı temayla render eder, sayfa yüklenirken yanıp sönmez.
 
 ---
@@ -207,7 +223,7 @@ Taban adres: `http://localhost:3001/api`. Site bu uçlara kendi kökeninden `/ap
 ## 8. Testler
 
 ```bash
-npm test     # 86 test
+npm test     # 87 test
 ```
 
 | Proje | Kapsam |
@@ -237,7 +253,11 @@ beyaz yazının kontrastı. Bu bilinçli bir tercih, `AI-LOG.md` 15. kayıtta ge
 - Sipariş durumu otomatik ilerlemez (kargoya verildi / teslim edildi). Yönetim paneli bu sürümde yok.
 - Yayına alma (deploy) yapılmadı.
 
-## 11. Yapay zekâ kullanımı
+## 11. Teslim notu
+
+Depo özeldir (private). Değerlendirme için öğretim üyesi GitHub'da **Settings → Collaborators** üzerinden eklenir.
+
+## 12. Yapay zekâ kullanımı
 
 Bu proje Claude (Anthropic) kodlama ajanıyla geliştirildi. Ajan kuralları `AGENTS.md` dosyasında, önemli istemler, hatalar ve
 düzeltmeler `AI-LOG.md` dosyasındadır. Gizli anahtarlar ajana verilmedi.
