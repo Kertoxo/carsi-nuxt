@@ -5,7 +5,7 @@ import type { ApiResponse } from '~/types/api'
 const checkout = useCheckoutStore()
 if (import.meta.client && !checkout.addressId) await navigateTo('/odeme/adres', { replace: true })
 const config = useRuntimeConfig()
-const { data: options, status } = await useFetch<ApiResponse<ShippingOption[]>, unknown, string, 'get', ApiResponse<ShippingOption[]>, ShippingOption[]>('/shipping-options', {
+const { data: options, status, error, refresh: reload } = await useFetch<ApiResponse<ShippingOption[]>, unknown, string, 'get', ApiResponse<ShippingOption[]>, ShippingOption[]>('/shipping-options', {
   baseURL: config.public.apiBase, key: 'shipping-options', transform: (r) => r.data
 })
 const { cart, quote, refresh } = useCart()
@@ -29,6 +29,9 @@ useSeoMeta({ title: 'Kargo Seçimi', description: 'Teslimat seçeneğini belirle
   <section class="step">
     <h1>Kargo Seçimi</h1>
     <div v-if="status === 'pending'" class="step__load"><AtomsSpinner :size="24" /></div>
+    <MoleculesEmptyState v-else-if="error" icon="alert" title="Kargo seçenekleri yüklenemedi">
+      <AtomsButton @click="reload()">Tekrar dene</AtomsButton>
+    </MoleculesEmptyState>
     <div v-else class="step__list" role="radiogroup" aria-label="Kargo seçenekleri">
       <MoleculesOptionCard
         v-for="o in options ?? []" :key="o.id" name="kargo" :value="o.id" :title="o.name" :selected="cart.shippingId === o.id"

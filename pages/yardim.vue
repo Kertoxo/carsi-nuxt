@@ -2,7 +2,7 @@
 // Yardım / SSS (SSG): gruplu akordeon + sayfa içi arama
 definePageMeta({ layout: 'static' })
 const { faq } = useProducts()
-const { data } = await faq()
+const { data, error, refresh } = await faq()
 const q = ref('')
 const open = ref<string | null>(null)
 const groups = computed(() => {
@@ -23,7 +23,10 @@ useHead({ script: [{ type: 'application/ld+json', innerHTML: JSON.stringify({ '@
   <div class="faq">
     <h1>Sıkça Sorulan Sorular</h1>
     <label class="faq__search"><span class="sr-only">Sorularda ara</span><AtomsInput v-model="q" type="search" placeholder="Sorunu yaz: kargo, iade, kupon…" /></label>
-    <p v-if="!groups.length" class="faq__none">Aramana uygun soru bulunamadı. <NuxtLink to="/iletisim">Bize yaz</NuxtLink>.</p>
+    <MoleculesEmptyState v-if="error" icon="alert" title="Sorular yüklenemedi" text="Bağlantını kontrol edip tekrar dene.">
+      <AtomsButton @click="refresh()">Tekrar dene</AtomsButton>
+    </MoleculesEmptyState>
+    <p v-else-if="!groups.length" class="faq__none">Aramana uygun soru bulunamadı. <NuxtLink to="/iletisim">Bize yaz</NuxtLink>.</p>
     <section v-for="[g, items] in groups" :key="g">
       <h2>{{ g }}</h2>
       <MoleculesAccordionItem v-for="it in items" :key="it.q" :title="it.q" :open="open === it.q" @toggle="open = open === it.q ? null : it.q">{{ it.a }}</MoleculesAccordionItem>
