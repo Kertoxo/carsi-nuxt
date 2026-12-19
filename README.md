@@ -253,11 +253,19 @@ beyaz yazının kontrastı. Bu bilinçli bir tercih, `AI-LOG.md` 15. kayıtta ge
 - Sipariş durumu otomatik ilerlemez (kargoya verildi / teslim edildi). Yönetim paneli bu sürümde yok.
 - Yayına alma (deploy) yapılmadı.
 
-## 11. Teslim notu
+## 11. Proje geçmişi
+
+Proje önce Vite + Vue 3 (JavaScript) ön yüz, Express + SQLite arka uç olarak geliştirildi. Bu sürüm ayrı bir git deposunda
+değildi; çalışma yapay zekâ ajanıyla yapılan oturumlarda ve yerel klasörde yürüdü. Öğretim üyesi gereksinimleri
+Nuxt 3 + TypeScript + Pinia + Firebase + Atomic Design olarak güncelleyince proje bu depoda **sıfırdan** kuruldu. Commit'lerin
+kısa bir döneme yoğunlaşmasının sebebi bu. Önceki sürümün özellikleri (şans çarkı, karşılaştırma, koyu tema, testler) yeni
+mimariye taşındı (bkz. `AI-LOG.md`).
+
+## 12. Teslim notu
 
 Depo özeldir (private). Değerlendirme için öğretim üyesi GitHub'da **Settings → Collaborators** üzerinden eklenir.
 
-## 12. Yapay zekâ kullanımı
+## 13. Yapay zekâ kullanımı
 
 Bu proje Claude (Anthropic) kodlama ajanıyla geliştirildi. Ajan kuralları `AGENTS.md` dosyasında, önemli istemler, hatalar ve
 düzeltmeler `AI-LOG.md` dosyasındadır. Gizli anahtarlar ajana verilmedi.
