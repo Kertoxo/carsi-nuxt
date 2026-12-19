@@ -7,14 +7,15 @@ const props = defineProps<{
   canReview: boolean; loggedIn: boolean; myReview: Review | null; submitting: boolean; error: string | null
 }>()
 const emit = defineEmits<{ submit: [v: { rating: number; text: string }]; login: [] }>()
-const rating = ref(0)
+// Formda seçilen puan (prop olan `rating` ürünün ortalaması; aynı adı kullanınca şablonda ortalama 0 görünüyordu)
+const myRating = ref(0)
 const text = ref('')
 const localErr = ref<string | null>(null)
 function submit(): void {
-  localErr.value = rating.value < 1 ? 'Lütfen puan verin' : text.value.trim().length < 10 ? 'Yorum en az 10 karakter olmalı' : null
-  if (!localErr.value) emit('submit', { rating: rating.value, text: text.value.trim() })
+  localErr.value = myRating.value < 1 ? 'Lütfen puan verin' : text.value.trim().length < 10 ? 'Yorum en az 10 karakter olmalı' : null
+  if (!localErr.value) emit('submit', { rating: myRating.value, text: text.value.trim() })
 }
-watch(() => props.myReview, (r) => { if (r) { rating.value = 0; text.value = '' } })
+watch(() => props.myReview, (r) => { if (r) { myRating.value = 0; text.value = '' } })
 const all = computed(() => [
   ...props.reviews.map((r) => ({ id: r.id, author: r.authorName, rating: r.rating, text: r.text, date: r.createdAt, verified: true })),
   ...props.sample.map((s) => ({ ...s, verified: true }))
@@ -34,7 +35,7 @@ const all = computed(() => [
       <p v-else-if="!canReview" class="rs__note">Yalnızca bu ürünü satın almış müşteriler değerlendirme yapabilir.</p>
       <form v-else class="rs__write" novalidate @submit.prevent="submit">
         <h3>Ürünü değerlendir</h3>
-        <AtomsRating :value="rating" interactive :size="26" @select="rating = $event" />
+        <AtomsRating :value="myRating" interactive :size="26" @select="myRating = $event" />
         <label for="rv-text" class="sr-only">Yorumun</label>
         <AtomsTextarea id="rv-text" v-model="text" :rows="3" :maxlength="1000" placeholder="Ürün hakkındaki düşüncelerini yaz (en az 10 karakter)" />
         <p v-if="localErr || error" class="rs__err" role="alert">{{ localErr || error }}</p>

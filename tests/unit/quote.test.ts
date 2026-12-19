@@ -7,7 +7,7 @@ import { checkCoupon, MAX_QTY, normalizeCode, quote } from '../../server-api/src
 const NOW = new Date('2026-12-19T12:00:00+03:00')
 const NEW_USER = { hasOrders: false }
 const inStock = [...productById.values()].filter((p) => p.stock >= 3)
-const cheap = inStock.find((p) => priced(p, NOW).price < 100)!
+const cheap = inStock.find((p) => priced(p, NOW).price < 100 && !p.freeShipping)!
 const pricey = inStock.find((p) => priced(p, NOW).price > 1000)!
 
 describe('quote', () => {
@@ -31,6 +31,15 @@ describe('quote', () => {
     const std = db.shipping.find((s) => s.id === 'standart')!
     expect(q.shippingFee).toBe(std.price)
     expect(q.freeShippingRemaining).toBeCloseTo(std.freeOver! - q.subtotal, 2)
+  })
+  it('tüm ürünler "Kargo Bedava" ise standart kargo ücretsiz, hızlı kargo ücretli', () => {
+    const free = inStock.find((p) => p.freeShipping && priced(p, NOW).price < 100)
+    if (!free) return
+    const q = quote([{ productId: free.id, quantity: 1, variant: {} }], undefined, 'standart', NEW_USER, NOW)
+    expect(q.shippingFee).toBe(0)
+    expect(q.freeShippingRemaining).toBe(0)
+    const fast = quote([{ productId: free.id, quantity: 1, variant: {} }], undefined, 'hizli', NEW_USER, NOW)
+    expect(fast.shippingFee).toBeGreaterThan(0)
   })
   it('bilinmeyen kargo seçeneği varsayılana düşer', () => {
     expect(quote([{ productId: cheap.id, quantity: 1, variant: {} }], undefined, 'roket', NEW_USER, NOW).shippingId).toBe(db.shipping[0]!.id)

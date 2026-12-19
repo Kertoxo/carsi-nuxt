@@ -22,7 +22,7 @@ const canCancel = computed(() => props.showCancel && props.order.status === 'Haz
         <NuxtLink :to="productPath({ id: l.productId, slug: 'urun' })"><AtomsImg :src="l.image" :alt="l.name" :width="72" :height="72" /></NuxtLink>
         <div>
           <p><b>{{ l.brandName }}</b> {{ l.name }}</p>
-          <p class="od__var"><span v-for="(v, k) in l.variant" :key="k">{{ k }}: {{ v }} </span>Adet: {{ l.quantity }}</p>
+          <p class="od__var">{{ [...Object.entries(l.variant).map(([k, v]) => `${k}: ${v}`), `Adet: ${l.quantity}`].join(' · ') }}</p>
         </div>
         <AtomsPrice :value="l.lineTotal" />
       </li>

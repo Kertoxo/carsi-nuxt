@@ -62,8 +62,11 @@ export function quote(items: CartLineInput[], couponCode: string | undefined, sh
   const campaignSavings = round2(okLines.reduce((s, l) => s + Math.max(0, ((l.oldUnitPrice ?? l.unitPrice) - l.unitPrice) * l.quantity), 0))
 
   const ship = db.shipping.find((s) => s.id === shippingId) ?? db.shipping[0]!
-  let shippingFee = ship.freeOver != null && subtotal >= ship.freeOver ? 0 : ship.price
-  const freeShippingRemaining = ship.freeOver != null ? Math.max(0, round2(ship.freeOver - subtotal)) : 0
+  // Sepetteki tüm ürünler "Kargo Bedava" ise standart kargo ücretsizdir (ürün sayfasındaki rozetle tutarlı)
+  const allFreeShipping = okLines.length > 0 && okLines.every((l) => productById.get(l.productId)?.freeShipping === true)
+  const freeByProducts = allFreeShipping && ship.id === 'standart'
+  let shippingFee = freeByProducts || (ship.freeOver != null && subtotal >= ship.freeOver) ? 0 : ship.price
+  const freeShippingRemaining = !freeByProducts && ship.freeOver != null ? Math.max(0, round2(ship.freeOver - subtotal)) : 0
 
   let couponDiscount = 0
   let coupon: Quote['coupon'] = null

@@ -3,6 +3,9 @@
 
 const SSG = { prerender: true } as const
 const CSR = { ssr: false } as const
+// Express API'ye vekil. Nuxt 3'te routeRules tipi `proxy` alanını tanımadığı için ayrı nesne
+// (cache: false ortak alan olduğu için tip denetimi geçer; API yanıtları zaten önbelleğe alınmamalı)
+const API_PROXY = { proxy: `${process.env.API_ORIGIN ?? 'http://localhost:3001'}/api/**`, cache: false } as const
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
@@ -80,7 +83,7 @@ export default defineNuxtConfig({
 
   routeRules: {
     // Express API'ye vekil (proxy): /api/products → http://localhost:3001/api/products
-    '/api/**': { proxy: `${process.env.API_ORIGIN ?? 'http://localhost:3001'}/api/**` },
+    '/api/**': API_PROXY,
 
     // --- SSR: SEO gerekli, içerik sık değişir ---
     '/': {},

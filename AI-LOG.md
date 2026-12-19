@@ -140,3 +140,16 @@ gereksinim yorumu, doğrulama ve son karar öğrenciye (Mert Ali Akpınar) aitti
 - **Düzeltme:** `routeRules` içinde `'/api/**': { proxy: … }`. Artık tarayıcı ve SSR `/api/...` adresini çağırıyor,
   Nuxt isteği Express'e aktarıyor. `Authorization` başlığı da aktarılıyor (curl ile doğrulandı).
   Tek köken olduğu için CORS ayarına gerek kalmıyor, yayına alırken tek adres yeterli.
+
+## 18 · 2026-12-19 · Claude · Uçtan uca test (gerçek Firebase, Mert'in bilgisayarı)
+- **Denenen akış:** üye ol → sepete ekle (varyantlı) → adres ekle → kargo seç → kartla öde → sipariş onayı →
+  yorum yaz (yalnız alan yazabiliyor) → siparişi iptal et → çark çevir → çark kuponuyla yeni sipariş →
+  "Kuponlarım"da kuponun "Kullanıldı" görünmesi → favoriler → çıkış → yanlış şifre ("E-posta veya şifre hatalı") → giriş.
+  Hepsi gerçek Firestore ve Firebase Auth ile çalıştı.
+- **Bulunan ve düzeltilen hatalar:**
+  1. Yorum bölümünde ürün puanı **0** görünüyordu. Bileşende formun puanı için açılan `rating` değişkeni, aynı adlı
+     prop'u (ürünün ortalaması) şablonda gölgeliyordu. Değişkenin adı `myRating` yapıldı.
+  2. Sipariş ayrıntısında varyantlar boşluksuz yazılıyordu ("Renk: SiyahBeden: M").
+  3. Ürün sayfası "Kargo Bedava" derken sepet kargo ücreti alıyordu. Artık sepetteki tüm ürünler kargo bedavaysa
+     standart kargo ücretsiz (birim testi eklendi).
+  4. `routeRules` içindeki `proxy` alanı Nuxt 3 tip tanımında yok; tip denetimi bunu yakaladı.
