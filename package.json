@@ -15,7 +15,8 @@
     "test": "vitest run",
     "test:unit": "vitest run --project unit",
     "test:api": "vitest run --project api",
-    "test:components": "vitest run --project components"
+    "test:components": "vitest run --project components",
+    "seed": "tsx scripts/seed-firebase.ts"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",

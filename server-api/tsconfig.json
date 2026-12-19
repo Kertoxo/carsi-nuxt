@@ -11,5 +11,5 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["src/**/*.ts", "../types/**/*.ts"]
+  "include": ["src/**/*.ts", "../types/**/*.ts", "../scripts/**/*.ts"]
 }
