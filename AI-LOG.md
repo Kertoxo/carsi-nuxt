@@ -133,3 +133,10 @@ gereksinim yorumu, doğrulama ve son karar öğrenciye (Mert Ali Akpınar) aitti
   Hata artık konsola da yazılıyor (sessizce "yapılandırılmadı"ya dönmüyor).
 - **Ders:** Emülatörsüz geliştirilen akışlar gerçek servisle hiç çalıştırılmamıştı; testlerin hepsi geçse de
   bu hata ancak gerçek yapılandırmayla ortaya çıktı.
+
+## 17 · 2026-12-19 · Claude · API'ye tek kökenden erişim (proxy)
+- **Belirti:** Uçtan uca testte tarayıcı `localhost:3001`'e yapılan sepet fiyatı isteğini engelledi
+  ("Sepet fiyatları alınamadı"). Sayfa 3000'de, API 3001'de olduğu için her istek ayrı kökene gidiyordu.
+- **Düzeltme:** `routeRules` içinde `'/api/**': { proxy: … }`. Artık tarayıcı ve SSR `/api/...` adresini çağırıyor,
+  Nuxt isteği Express'e aktarıyor. `Authorization` başlığı da aktarılıyor (curl ile doğrulandı).
+  Tek köken olduğu için CORS ayarına gerek kalmıyor, yayına alırken tek adres yeterli.

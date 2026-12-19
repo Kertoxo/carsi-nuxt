@@ -31,7 +31,9 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       // Express katalog API'si (server-api/). Tarayıcı ve SSR aynı adresi kullanır.
-      apiBase: 'http://localhost:3001/api',
+      // Tarayıcı ve SSR aynı kökenden çağırır: /api/** Nuxt tarafından Express'e (API_ORIGIN) aktarılır.
+      // Böylece CORS gerekmez ve site tek adresten çalışır.
+      apiBase: '/api',
       // Kanonik bağlantılar ve paylaşım için sitenin tam adresi (NUXT_PUBLIC_SITE_URL)
       siteUrl: 'http://localhost:3000',
       firebase: {
@@ -77,6 +79,9 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Express API'ye vekil (proxy): /api/products → http://localhost:3001/api/products
+    '/api/**': { proxy: `${process.env.API_ORIGIN ?? 'http://localhost:3001'}/api/**` },
+
     // --- SSR: SEO gerekli, içerik sık değişir ---
     '/': {},
     '/kategori/**': {},

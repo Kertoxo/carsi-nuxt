@@ -154,7 +154,7 @@ hızlı bakış (quick view), bildirim (toast), sipariş iptal onayı, çark son
 
 ## 5. Express API uçları
 
-Taban adres: `http://localhost:3001/api`. Yanıt biçimi `{ data }`, hata biçimi `{ error: { code, message, details? } }`.
+Taban adres: `http://localhost:3001/api`. Site bu uçlara kendi kökeninden `/api/**` olarak erişir; Nuxt `routeRules` vekili istekleri Express'e aktarır, bu yüzden CORS'a gerek kalmaz. Yanıt biçimi `{ data }`, hata biçimi `{ error: { code, message, details? } }`.
 
 | # | Uç | Açıklama |
 |---|---|---|
