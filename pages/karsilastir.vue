@@ -101,7 +101,10 @@ useSeoMeta({
 .cmp__table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 14px; }
 .cmp__table th, .cmp__table td { padding: 10px 14px; border-bottom: 1px solid var(--c-border); text-align: left; vertical-align: top; }
 .cmp__table tbody th { width: 170px; color: var(--c-text-2); font-weight: 600; background: var(--c-bg-2); }
-.cmp__prod { position: relative; font-weight: 400; width: 22%; }
+.cmp__table { table-layout: fixed; }
+.cmp__table thead th:first-child { width: 170px; }
+.cmp__prod { position: relative; font-weight: 400; }
+.cmp__prod > a:first-of-type { display: block; max-width: 180px; }
 .cmp__prod > * + * { margin-top: 8px; }
 .cmp__x { position: absolute; top: 6px; right: 6px; z-index: 1; }
 .cmp__name { display: block; font-size: 13px; }
