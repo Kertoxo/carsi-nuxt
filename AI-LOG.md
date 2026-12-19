@@ -122,3 +122,14 @@ gereksinim yorumu, doğrulama ve son karar öğrenciye (Mert Ali Akpınar) aitti
 - **Bulgu:** Trendyol turuncusu (#f27a1a) beyaz zeminde metin olarak 2,77:1 kontrast veriyor (WCAG AA için 4,5 gerekir).
 - **Karar (benim):** Marka turuncusu dolgu, kenar ve düğmelerde kalsın. Metinde koyu turuncu (#b04f05, 5,3:1) kullanılsın.
   Turuncu düğme üstündeki beyaz yazı Trendyol'daki gibi bırakıldı; bilinen ve gerekçeli tek kontrast uyarısı bu.
+
+## 16 · 2026-12-19 · Claude · Gerçek Firebase ile ilk deneme: "yapılandırılmadı" uyarısı
+- **Belirti:** `.env` doğru doldurulmuş olmasına rağmen kayıt sayfası "Firebase yapılandırılmadı" diyordu.
+- **İnceleme:** Yapılandırma tarayıcıya doğru geliyordu. Hata yutulan bir istisnadaymış:
+  `Component auth has not been registered yet`. `firebase-admin`, `@firebase/app` paketinin daha yeni bir sürümünü
+  (0.16.8) `node_modules`'un en üstüne çıkarmış. `firebase` paketi ise kendi içinde 0.16.2'yi tutuyordu.
+  `firebase/app` bir kopyayı, `firebase/auth` öbürünü kullanınca Auth bileşeni uygulamaya hiç kaydolmuyordu.
+- **Düzeltme:** `package.json` → `overrides` ile `@firebase/*` çekirdek paketleri tek sürüme sabitlendi.
+  Hata artık konsola da yazılıyor (sessizce "yapılandırılmadı"ya dönmüyor).
+- **Ders:** Emülatörsüz geliştirilen akışlar gerçek servisle hiç çalıştırılmamıştı; testlerin hepsi geçse de
+  bu hata ancak gerçek yapılandırmayla ortaya çıktı.

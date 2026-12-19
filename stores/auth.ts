@@ -52,7 +52,8 @@ export const useAuthStore = defineStore('auth', () => {
         ready.value = true
         onChange(user.value)
       })
-    }).catch(() => {
+    }).catch((e: unknown) => {
+      console.error('[auth] Firebase başlatılamadı:', e)
       available.value = false
       ready.value = true
       onChange(null)
