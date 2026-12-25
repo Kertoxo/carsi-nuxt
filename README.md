@@ -36,7 +36,7 @@ Ayrı ayrı çalıştırmak için: `npm run api` (http://localhost:3001/api) ve 
 | `npm run api:typecheck` | Express API tip denetimi |
 | `npm test` | Tüm Vitest testleri (87 test) |
 | `npm run seed` | Firebase'e örnek kullanıcı, adres ve sipariş yazar |
-| `npm run build` | SSR üretim derlemesi → `node .output/server/index.mjs` |
+| `npm run build` | SSR üretim derlemesi → `node .output/server/index.mjs` (**önce `npm run api` ile API'yi açın**, statik sayfalar build sırasında üretilir) |
 | `npm run generate` | Statik çıktı → `.output/public` (**API çalışıyor olmalı**, katalog verisi build sırasında çekilir) |
 
 ### Örnek kullanıcı ve sipariş (Firebase)
