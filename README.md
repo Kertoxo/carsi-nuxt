@@ -263,7 +263,7 @@ mimariye taşındı (bkz. `AI-LOG.md`).
 
 ## 12. Teslim notu
 
-Depo özeldir (private). Değerlendirme için öğretim üyesi GitHub'da **Settings → Collaborators** üzerinden eklenir.
+Depo herkese açıktır (public): https://github.com/Kertoxo/carsi-nuxt. Gizli anahtarlar depoda ve geçmişinde yoktur, `.env` dosyası paylaşılmaz.
 
 ## 13. Yapay zekâ kullanımı
 
